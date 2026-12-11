@@ -66,6 +66,14 @@ powershell -ExecutionPolicy Bypass -File guard.ps1 -CheckOnly -NoWait
 настройки визуала, статистика использования). Файл: `translations/2.9.1-extra.json`.
 Словари upstream покрывают остальные ключи; после слияния перевод полный.
 
+### OpenChamber 2.9.2-canary
+
+Для сборки **2.9.2-canary.20261210.53** добавлены все 849 новых ключей: 723 переведены
+через публичный MyMemory API и памяти переводов (`translations/2.9.2-canary.json`),
+126 ключей кластера учётной записи и синхронизации переведены вручную
+(`translations/2.9.2-canary-manual.json`). Также исправлены 119 английских строк,
+унаследованных от upstream. Покрытие словарей новой сборки — 100 %.
+
 ### Файлы
 
 | Путь | Что / What |
@@ -148,6 +156,13 @@ For OpenChamber **2.9.1** every key from `openchamber-web-2.9.1.tgz` was checked
 **73 new keys** were added (shared-link dialogs, notifications, provider accounts,
 visual settings, usage stats) in `translations/2.9.1-extra.json`. Combined with the
 upstream dictionaries, the translation is complete.
+
+### OpenChamber 2.9.2-canary
+
+Build **2.9.2-canary.20261210.53** adds 849 new keys: 723 translated via the public
+MyMemory API and translation memory (`translations/2.9.2-canary.json`), plus 126 account
+and sync keys translated manually (`translations/2.9.2-canary-manual.json`). Another 119
+inherited English strings were fixed. The new build's dictionaries are 100 % covered.
 
 ### Files
 
