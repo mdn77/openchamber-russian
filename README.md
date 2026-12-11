@@ -4,7 +4,7 @@
 
 ![OpenChamber 2.9.2-canary](https://img.shields.io/badge/OpenChamber-2.9.2--canary-blue)
 ![RU coverage](https://img.shields.io/badge/RU-100%25-success)
-![Keys](https://img.shields.io/badge/keys-12%20321-blue)
+![Keys](https://img.shields.io/badge/keys-11%20728-blue)
 ![No personal secrets](https://img.shields.io/badge/secrets-none-green)
 
 ## Русский
@@ -59,6 +59,9 @@ powershell -ExecutionPolicy Bypass -File guard.ps1 -CheckOnly -NoWait
 Сторож не закрывает приложение насильно: если OpenChamber запущен, он дождётся выхода
 и починит перевод сразу после закрытия. `repair.cmd` делает принудительный ремонт сейчас.
 
+Сторож также сверяет хеш словаря с репозиторием: если перевод в репозитории изменился,
+приложение будет переведено на новую версию словаря при следующем закрытии.
+
 ### Что автоматизировано
 
 - `.github/workflows/auto-translate.yml` каждые 6 часов:
@@ -67,13 +70,24 @@ powershell -ExecutionPolicy Bypass -File guard.ps1 -CheckOnly -NoWait
      `openchamber/openchamber/releases/tag/canary` и находит новые английские ключи;
   3. переводит их по памяти существующих переводов, а при отсутствии — через публичный
      MyMemory API (без ключа), пишет результат в `translations/auto.json`;
-  4. коммитит изменения в `main`.
+  4. вычищает ключи, которых больше нет в сборке;
+  5. проверяет, что все `{плейсхолдеры}` подстановки сохранились;
+  6. коммитит изменения в `main`.
 
 Строки из `translations/auto.json` — машинные, их стоит проверить владельцу.
 Ручные переводы лежат в `translations/2.9.1-extra.json`, `translations/2.9.2-canary*.json`.
 
 Репозиторий полностью самостоятелен: он не синхронизируется с чужими словарями и не
 отправляет запросов в сторонние переводческие репозитории.
+
+### Где берётся английский словарь
+
+Canary-релиз не содержит веб-тарбола (`openchamber-web-*.tgz`) — только готовые
+установщики, а их полезная нагрузка сжата. Поэтому словарь читается из **macOS-архива**
+canary-релиза: там лежат несжатые веб-ассеты сборки.
+
+Итог: `tools/auto_translate.py` всегда сверяется с той же сборкой, что и установленное
+приложение, а не с более старым стабильным релизом.
 
 ### Точность версии 2.9.1
 
@@ -87,7 +101,9 @@ powershell -ExecutionPolicy Bypass -File guard.ps1 -CheckOnly -NoWait
 через публичный MyMemory API и память переводов (`translations/2.9.2-canary.json`),
 126 ключей кластера учётной записи и синхронизации переведены вручную
 (`translations/2.9.2-canary-manual.json`). Также исправлены 119 английских строк.
-Покрытие словарей сборки — **100 %** (12 321 ключ).
+Покрытие словарей сборки — **100 %** (11 728 ключей). Ключи, которых больше нет
+в сборке, автоматически вычищаются; проверка `tools/verify.py` следит за покрытием
+и за сохранностью `{плейсхолдеров}`.
 
 ### Файлы
 
@@ -100,8 +116,10 @@ powershell -ExecutionPolicy Bypass -File guard.ps1 -CheckOnly -NoWait
 | `translations/2.9.2-canary.json` | переводы 2.9.2-canary / 2.9.2-canary translations |
 | `translations/2.9.2-canary-manual.json` | ручные переводы аккаунта и синхронизации / manual account & sync translations |
 | `translations/auto.json` | машинные переводы (на проверку) / auto translations to review |
+| `translations/live_keys.json` | ключи текущей сборки / keys of the current build |
 | `tools/auto_translate.py` | поиск и перевод новых ключей / find + translate new keys |
-| `tools/merge_translations.py` | слияние JSON в TS / merge JSON into TS |
+| `tools/merge_translations.py` | слияние JSON в TS и чистка / merge JSON into TS + prune |
+| `tools/verify.py` | проверка покрытия и плейсхолдеров / coverage + placeholder check |
 | `guard/` | локальная защита от обновлений / local update guard |
 | `install*.ps1`, `uninstall*.ps1`, `*.cmd` | установщик / installer |
 
@@ -161,6 +179,9 @@ powershell -ExecutionPolicy Bypass -File guard.ps1 -CheckOnly -NoWait
 The guard never kills a running app: if OpenChamber is open, it waits for exit and repairs
 the translation right after closing. `repair.cmd` forces a repair immediately.
 
+The guard also compares the dictionary hash against the repository: when the published
+translation changes, the app is moved to the new dictionary the next time it closes.
+
 ### Automation
 
 - `.github/workflows/auto-translate.yml` runs every 6 hours:
@@ -169,7 +190,9 @@ the translation right after closing. `repair.cmd` forces a repair immediately.
      `openchamber/openchamber/releases/tag/canary` page and finds new English keys;
   3. translates them from the existing translation memory, else via the public MyMemory API
      (no key), writing to `translations/auto.json`;
-  4. commits the result to `main`.
+  4. prunes keys the current build no longer uses;
+  5. checks that every `{placeholder}` survived the translation;
+  6. commits the result to `main`.
 
 Strings in `translations/auto.json` are machine-generated and should be reviewed by the
 owner. Manual translations live in `translations/2.9.1-extra.json` and
@@ -177,6 +200,15 @@ owner. Manual translations live in `translations/2.9.1-extra.json` and
 
 The repository is fully self-contained: it does not sync from third-party dictionaries and
 makes no requests to other translation repositories.
+
+### Where the English dictionary comes from
+
+The canary release ships no web tarball (`openchamber-web-*.tgz`) — only installers, whose
+payloads are compressed. The dictionary is therefore read from the **macOS archive** of the
+canary release, where the uncompressed web assets live.
+
+As a result `tools/auto_translate.py` always compares against the same build the installed
+app runs, not against an older stable release.
 
 ### 2.9.1 accuracy
 
@@ -190,7 +222,8 @@ Build **2.9.2-canary.20261210.53** adds 849 new keys: 723 translated via the pub
 MyMemory API and translation memory (`translations/2.9.2-canary.json`), plus 126 account
 and sync keys translated manually (`translations/2.9.2-canary-manual.json`). Another 119
 inherited English strings were fixed. Dictionary coverage of the build is **100 %**
-(12 321 keys).
+(11 728 keys). Keys the build dropped are pruned automatically, and `tools/verify.py`
+guards both coverage and `{placeholder}` integrity.
 
 ### Files
 
@@ -203,8 +236,10 @@ inherited English strings were fixed. Dictionary coverage of the build is **100 
 | `translations/2.9.2-canary.json` | 2.9.2-canary translations |
 | `translations/2.9.2-canary-manual.json` | manual account & sync translations |
 | `translations/auto.json` | machine translations to review |
+| `translations/live_keys.json` | keys of the current build |
 | `tools/auto_translate.py` | find + translate new keys |
-| `tools/merge_translations.py` | merge JSON into TS dictionaries |
+| `tools/merge_translations.py` | merge JSON into TS + prune dead keys |
+| `tools/verify.py` | coverage + placeholder check |
 | `guard/` | local update guard |
 | `install*.ps1`, `uninstall*.ps1`, `*.cmd` | installer |
 
