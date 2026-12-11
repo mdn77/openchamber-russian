@@ -914,10 +914,14 @@ Get-ChildItem -LiteralPath $assets -Filter 'ru-*.js' -ErrorAction SilentlyContin
 }
 
 if ($appVersion -ne 'unknown') {
+  # Hash of the source dictionaries, so the guard can tell when the repo ships
+  # a newer translation than the one currently installed.
+  $dictHash = Compute-ShortHash -content (($entries.Keys | Sort-Object) -join '|')
   $stampObj = [pscustomobject]@{
     appVersion = $appVersion
     chunk      = $ruFileName
     keys       = $entries.Count
+    dictHash   = $dictHash
     date       = (Get-Date).ToString('o')
     core       = (Split-Path -Leaf $coreFile)
     intl       = if ($sameFile) { $null } else { (Split-Path -Leaf $intlFile) }

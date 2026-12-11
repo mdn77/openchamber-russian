@@ -90,7 +90,39 @@ function Get-PatchState {
     $tips = Read-Text -Path (Join-Path $Assets $stamp.tips)
     if ($tips -notmatch 'ru:\(\)=>Promise\.resolve\(') { return @{ Healthy = $false; Reason = 'tips map lost' } }
   }
+  # A newer translation in the repository means the installed chunk is stale.
+  if ($stamp.dictHash) {
+    $remote = Get-RemoteDictHash
+    if ($remote -and $remote -ne $stamp.dictHash) {
+      return @{ Healthy = $false; Reason = ("translation outdated: installed {0}, repo {1}" -f $stamp.dictHash, $remote); Stamp = $stamp }
+    }
+  }
   return @{ Healthy = $true; Reason = 'ok'; Stamp = $stamp }
+}
+
+function Get-RemoteDictHash {
+  # Hash of the translation keys currently published in the repository. Used to
+  # notice that the repo carries a newer translation than the installed one.
+  try {
+    $url = "$sourceBase/translations/live_keys.json?$([DateTimeOffset]::UtcNow.ToUnixTimeSeconds())"
+    $req = [System.Net.HttpWebRequest]::Create($url)
+    $req.Method = 'GET'
+    $req.UserAgent = 'openchamber-ru-guard'
+    $req.Timeout = 20000
+    $resp = $req.GetResponse()
+    $reader = New-Object System.IO.StreamReader($resp.GetResponseStream(), [System.Text.Encoding]::UTF8)
+    $body = $reader.ReadToEnd()
+    $reader.Close()
+    $resp.Close()
+    $keys = ($body | ConvertFrom-Json)
+    $joined = ($keys | Sort-Object) -join '|'
+    $sha = [System.Security.Cryptography.SHA256]::Create()
+    $bytes = [System.Text.Encoding]::UTF8.GetBytes($joined)
+    $hash = $sha.ComputeHash($bytes)
+    return (-join ($hash | ForEach-Object { $_.ToString('x2') })).Substring(0, 8)
+  } catch {
+    return $null
+  }
 }
 
 function Get-BusyReasons {
