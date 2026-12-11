@@ -1,9 +1,13 @@
 name: Auto-translate OpenChamber / Автоперевод OpenChamber
 
-# RU: работает по расписанию и вручную. Сливает ручные переводы, находит новые
-#     ключи в последнем_canary-релизе OpenChamber и добавляет их. Без личных ключей.
-# EN: runs on a schedule and manually. Merges manual translations, finds new keys
-#     in the latest canary OpenChamber release and adds them. No personal secrets.
+# RU: работает по расписанию и вручную. Берёт английский словарь из актуального
+#     canary-релиза OpenChamber (macOS zip — единственный источник без установки),
+#     сливает ручные переводы, переводит новые ключи и вычищает устаревшие.
+#     Без личных ключей.
+# EN: runs on a schedule and manually. Reads the English dictionary from the
+#     current canary release (macOS zip — the only source that needs no install),
+#     merges manual translations, translates new keys and prunes obsolete ones.
+#     No personal secrets.
 on:
   schedule:
     - cron: "17 */6 * * *"
@@ -35,6 +39,9 @@ jobs:
 
       - name: Merge automatic translations / Слияние автопереводов
         run: python tools/merge_translations.py
+
+      - name: Verify dictionary / Проверка словаря
+        run: python tools/verify.py
 
       - name: Commit changes / Коммит изменений
         run: |

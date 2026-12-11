@@ -1,0 +1,5502 @@
+{
+ "settings.account.machine.owner": [
+  "{name}"
+ ],
+ "settings.account.testServer": [
+  "{host}"
+ ],
+ "settings.account.machines.refused.notEnrolled": [
+  "{machine}"
+ ],
+ "settings.account.machines.refused.notMember": [
+  "{machine}"
+ ],
+ "settings.account.machines.refused.badProof": [
+  "{machine}"
+ ],
+ "settings.account.machines.routeRefused": [
+  "{machine}"
+ ],
+ "settings.account.signOutConfirm.title": [
+  "{email}"
+ ],
+ "settings.account.flow.description": [
+  "{host}"
+ ],
+ "settings.account.managedBy": [
+  "{org}"
+ ],
+ "settings.account.avatarAlt": [
+  "{name}"
+ ],
+ "settings.account.toast.signedOut": [
+  "{email}"
+ ],
+ "settings.account.toast.signedOutOffline": [
+  "{email}"
+ ],
+ "settings.account.toast.signedOutRemotely": [
+  "{email}"
+ ],
+ "settings.account.storage.link.check": [
+  "{code}",
+  "{device}"
+ ],
+ "settings.account.storage.code.check": [
+  "{code}"
+ ],
+ "settings.account.storage.requests.matchWaiting": [
+  "{device}"
+ ],
+ "settings.account.storage.requests.matchPick": [
+  "{device}"
+ ],
+ "settings.account.storage.requests.ask": [
+  "{device}"
+ ],
+ "settings.account.storage.kind.more": [
+  "{kind}"
+ ],
+ "settings.account.storage.kind.remove.title": [
+  "{kind}"
+ ],
+ "settings.account.storage.kind.remove.message": [
+  "{kind}"
+ ],
+ "settings.account.storage.conflict.title": [
+  "{title}"
+ ],
+ "settings.account.storage.conflict.part": [
+  "{count}",
+  "{index}"
+ ],
+ "settings.account.storage.items.waiting": [
+  "{count}"
+ ],
+ "settings.account.storage.items.skipped": [
+  "{count}"
+ ],
+ "settings.account.storage.kindState.confirmDeletes": [
+  "{count}"
+ ],
+ "settings.account.storage.otherAccount": [
+  "{email}"
+ ],
+ "settings.account.storage.code.expires": [
+  "{time}"
+ ],
+ "settings.account.storage.status.syncedAt": [
+  "{time}"
+ ],
+ "settings.account.storage.status.error": [
+  "{message}"
+ ],
+ "settings.account.storage.requests.codeLabel": [
+  "{device}"
+ ],
+ "settings.account.storage.requests.approved": [
+  "{device}"
+ ],
+ "settings.account.storage.requests.finishThere": [
+  "{device}"
+ ],
+ "settings.account.storage.kindState.error": [
+  "{message}"
+ ],
+ "settings.account.storage.toast.failed": [
+  "{message}"
+ ],
+ "settings.account.signIns.machines": [
+  "{machines}"
+ ],
+ "settings.account.signIns.machineCount": [
+  "{count}"
+ ],
+ "settings.account.signIns.dialogTitle": [
+  "{provider}"
+ ],
+ "settings.desktopServer.status.running": [
+  "{time}"
+ ],
+ "settings.extensions.request.invalidResponse": [
+  "{status}"
+ ],
+ "settings.extensions.remove.aria": [
+  "{name}"
+ ],
+ "settings.extensions.dialog.reinstallDescription": [
+  "{name}"
+ ],
+ "settings.extensions.toast.added": [
+  "{name}"
+ ],
+ "settings.extensions.toast.reinstalled": [
+  "{name}"
+ ],
+ "settings.extensions.toast.removed": [
+  "{name}"
+ ],
+ "settings.extensions.toast.hostTooOld": [
+  "{version}"
+ ],
+ "settings.extensions.service.permissions": [
+  "{list}"
+ ],
+ "settings.extensions.review.aria": [
+  "{name}"
+ ],
+ "settings.extensions.dialog.approveTitle": [
+  "{name}"
+ ],
+ "settings.extensions.dialog.approveDescription": [
+  "{name}",
+  "{version}"
+ ],
+ "settings.extensions.service.providesQuota": [
+  "{list}"
+ ],
+ "settings.extensions.service.sessionEvents": [
+  "{list}"
+ ],
+ "settings.extensions.service.waits": [
+  "{list}"
+ ],
+ "settings.extensions.toast.approved": [
+  "{name}"
+ ],
+ "settings.extensions.service.socket.path": [
+  "{id}"
+ ],
+ "settings.extensions.service.socket.path.aria": [
+  "{id}"
+ ],
+ "settings.extensions.service.socket.resolved": [
+  "{path}"
+ ],
+ "settings.extensions.service.socket.save.aria": [
+  "{id}"
+ ],
+ "settings.extensions.service.socket.clear.aria": [
+  "{id}"
+ ],
+ "settings.extensions.service.socket.edit.aria": [
+  "{id}"
+ ],
+ "settings.extensions.service.socket.cancel.aria": [
+  "{id}"
+ ],
+ "settings.extensions.toast.socketSaved": [
+  "{name}"
+ ],
+ "settings.extensions.actions.enable.aria": [
+  "{name}"
+ ],
+ "settings.extensions.actions.disable.aria": [
+  "{name}"
+ ],
+ "settings.extensions.toast.enabled": [
+  "{name}"
+ ],
+ "settings.extensions.toast.disabled": [
+  "{name}"
+ ],
+ "settings.extensions.update.badge": [
+  "{version}"
+ ],
+ "settings.extensions.update.action.aria": [
+  "{name}",
+  "{version}"
+ ],
+ "settings.extensions.toast.updated": [
+  "{name}",
+  "{version}"
+ ],
+ "settings.extensions.toast.updateFailed": [
+  "{name}"
+ ],
+ "settings.extensions.grid.actionsAria": [
+  "{name}"
+ ],
+ "settings.extensions.folders.remove.aria": [
+  "{folder}"
+ ],
+ "settings.integrations.guests.toast.connected": [
+  "{name}"
+ ],
+ "settings.integrations.guests.toast.disconnected": [
+  "{name}"
+ ],
+ "settings.integrations.guests.toast.startFailed": [
+  "{name}"
+ ],
+ "settings.integrations.guests.toast.disconnectFailed": [
+  "{name}"
+ ],
+ "settings.integrations.guests.toast.saveFailed": [
+  "{name}"
+ ],
+ "settings.integrations.guests.toast.authorizationFailed": [
+  "{name}"
+ ],
+ "settings.integrations.channels.description": [
+  "{name}"
+ ],
+ "settings.integrations.channels.account": [
+  "{account}",
+  "{instance}"
+ ],
+ "settings.integrations.channels.invalid.hint": [
+  "{name}"
+ ],
+ "settings.integrations.channels.invalid.movedHint": [
+  "{name}"
+ ],
+ "settings.integrations.channels.toast.tokenRefused": [
+  "{name}"
+ ],
+ "settings.integrations.channels.toast.unsupportedInstance": [
+  "{name}"
+ ],
+ "settings.integrations.channels.toast.unavailable": [
+  "{name}"
+ ],
+ "settings.integrations.channels.toast.connectFailed": [
+  "{name}"
+ ],
+ "settings.sourceControl.provider.description.pullRequest": [
+  "{provider}"
+ ],
+ "settings.sourceControl.provider.description.mergeRequest": [
+  "{provider}"
+ ],
+ "settings.sourceControl.provider.description.change": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.description": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.toast.connected": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.toast.disconnected": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.toast.startConnectFailed": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.toast.disconnectFailed": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.toast.authorizationFailed": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.avatarAlt": [
+  "{name}",
+  "{provider}"
+ ],
+ "settings.integrations.tracker.updateApp": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.extension.description": [
+  "{name}"
+ ],
+ "settings.integrations.tracker.field.token.info": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.field.redirectUri.info": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.account.instance": [
+  "{instance}"
+ ],
+ "settings.integrations.tracker.invalid.hint": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.toast.tokenRefused": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.toast.unsupportedInstance": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.toast.unavailable": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.toast.accountMismatch": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.toast.connectFailed": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.mapping.defaultProject.info": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.mapping.defaultProject.aria": [
+  "{provider}"
+ ],
+ "settings.integrations.linear.mapping.teams.aria": [
+  "{team}"
+ ],
+ "settings.integrations.tracker.mapping.containers.aria": [
+  "{team}"
+ ],
+ "settings.integrations.tracker.mapping.loadFailed": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.sessionComments.aria": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.sessionComments.loadFailed": [
+  "{provider}"
+ ],
+ "settings.integrations.thirdParty.status.installedVersion": [
+  "{version}"
+ ],
+ "settings.integrations.thirdParty.status.updateAvailable": [
+  "{version}"
+ ],
+ "settings.integrations.thirdParty.toast.installed": [
+  "{name}"
+ ],
+ "settings.integrations.thirdParty.toast.updated": [
+  "{name}"
+ ],
+ "settings.integrations.thirdParty.toast.removed": [
+  "{name}"
+ ],
+ "settings.integrations.extensionCatalog.dialog.remove.description": [
+  "{name}"
+ ],
+ "settings.integrations.extensionCatalog.toast.enabled": [
+  "{name}"
+ ],
+ "settings.integrations.extensionCatalog.toast.enableFailed": [
+  "{name}"
+ ],
+ "contextPanel.plugin.actionRunning": [
+  "{action}"
+ ],
+ "settings.extensions.updates.notice.one": [
+  "{name}"
+ ],
+ "settings.extensions.updates.notice.many": [
+  "{count}"
+ ],
+ "settings.extensions.toast.updatedAll": [
+  "{count}"
+ ],
+ "settings.extensions.toast.updatedSome": [
+  "{count}",
+  "{total}"
+ ],
+ "sessions.sidebar.session.guestMark.label": [
+  "{name}",
+  "{text}"
+ ],
+ "chat.guestLink.open": [
+  "{identifier}",
+  "{name}"
+ ],
+ "chat.guestLink.attach": [
+  "{identifier}",
+  "{name}"
+ ],
+ "chat.guestLink.noProject": [
+  "{name}"
+ ],
+ "chat.guestLink.miniChat": [
+  "{name}"
+ ],
+ "chat.guestLink.otherProject": [
+  "{name}"
+ ],
+ "settings.extensions.opencodePlugin.addToGlobal.aria": [
+  "{name}"
+ ],
+ "settings.extensions.opencodePlugin.added": [
+  "{path}"
+ ],
+ "settings.extensions.opencodePlugin.inGlobal": [
+  "{path}"
+ ],
+ "settings.extensions.opencodePlugin.toast.failedReason": [
+  "{reason}"
+ ],
+ "settings.extensions.service.runsAlone": [
+  "{list}"
+ ],
+ "settings.extensions.service.needsConfiguration": [
+  "{message}"
+ ],
+ "chat.composer.extensionMention.failed": [
+  "{extension}",
+  "{title}"
+ ],
+ "settings.view.nav.machinePickerHint": [
+  "{machine}"
+ ],
+ "settings.view.nav.libraryMachinePickerHint": [
+  "{machine}"
+ ],
+ "settings.machineUnavailable.offline.title": [
+  "{machine}"
+ ],
+ "settings.machineUnavailable.offline.description": [
+  "{machine}"
+ ],
+ "settings.machineUnavailable.outdated.title": [
+  "{machine}"
+ ],
+ "settings.machineUnavailable.outdated.description": [
+  "{machine}"
+ ],
+ "settings.machineUnavailable.forbidden.title": [
+  "{machine}"
+ ],
+ "settings.machineUnavailable.forbidden.description": [
+  "{machine}"
+ ],
+ "settings.machineUnavailable.checkout.title": [
+  "{machine}"
+ ],
+ "settings.machineUnavailable.failed.title": [
+  "{machine}"
+ ],
+ "settings.machineUnavailable.failed.description": [
+  "{machine}"
+ ],
+ "settings.machines.route.direct": [
+  "{address}"
+ ],
+ "settings.machines.route.ssh": [
+  "{address}"
+ ],
+ "settings.machines.route.active": [
+  "{route}"
+ ],
+ "settings.machines.actions": [
+  "{name}"
+ ],
+ "settings.machines.removeTitle": [
+  "{name}"
+ ],
+ "settings.machines.removedWithoutRevocation": [
+  "{name}"
+ ],
+ "settings.machines.renewed": [
+  "{name}"
+ ],
+ "settings.sourceControl.ssh.confirmFingerprint": [
+  "{fingerprint}"
+ ],
+ "settings.themeImport.delete": [
+  "{name}"
+ ],
+ "settings.themeImport.success": [
+  "{name}"
+ ],
+ "settings.providers.page.quotaCredentials.saved": [
+  "{provider}"
+ ],
+ "settings.view.actions.closeSettingsWithShortcut": [
+  "{shortcut}"
+ ],
+ "settings.snippets.sidebar.total": [
+  "{count}"
+ ],
+ "settings.snippets.sidebar.actions.more": [
+  "{name}"
+ ],
+ "settings.snippets.sidebar.dialog.deleteDescription": [
+  "{name}"
+ ],
+ "settings.promptTemplates.sidebar.total": [
+  "{count}"
+ ],
+ "settings.openchamber.tunnel.note.startModeAndGenerateLink": [
+  "{mode}"
+ ],
+ "settings.openchamber.tunnel.notAvailable.dependencyNotFound": [
+  "{dependency}"
+ ],
+ "settings.openchamber.tunnel.actions.removePresetAria": [
+  "{name}"
+ ],
+ "settings.openchamber.tunnel.session.redeemedAt": [
+  "{time}"
+ ],
+ "settings.openchamber.tunnel.session.expiresIn": [
+  "{remaining}"
+ ],
+ "settings.openchamber.tunnel.session.inactiveWithReason": [
+  "{reason}"
+ ],
+ "settings.openchamber.tunnel.toast.replacedTunnelSingleManySessions": [
+  "{invalidatedSessionCount}"
+ ],
+ "settings.openchamber.tunnel.toast.replacedTunnelManyLinksSingleSession": [
+  "{revokedBootstrapCount}"
+ ],
+ "settings.openchamber.tunnel.toast.replacedTunnelManyMany": [
+  "{invalidatedSessionCount}",
+  "{revokedBootstrapCount}"
+ ],
+ "settings.remoteInstances.sidebar.total": [
+  "{count}"
+ ],
+ "settings.sourceControl.token.scopes": [
+  "{scopes}"
+ ],
+ "settings.remoteInstances.relay.status.clientsOne": [
+  "{count}"
+ ],
+ "settings.remoteInstances.relay.status.clientsMany": [
+  "{count}"
+ ],
+ "settings.remoteInstances.page.patternDialog.descriptionWithHost": [
+  "{host}"
+ ],
+ "settings.openchamber.appLinks.removeAria": [
+  "{scheme}"
+ ],
+ "settings.files.reset.description": [
+  "{files}"
+ ],
+ "settings.common.status.saveFailedReason": [
+  "{reason}"
+ ],
+ "settings.projects.appearance.colorSwatchAria": [
+  "{color}"
+ ],
+ "settings.projects.team.description.ok": [
+  "{path}"
+ ],
+ "settings.projects.team.description.missing": [
+  "{path}"
+ ],
+ "settings.projects.worktrees.commandAria": [
+  "{position}"
+ ],
+ "settings.projects.worktrees.teardownCommandAria": [
+  "{position}"
+ ],
+ "settings.projects.shared.invalid": [
+  "{path}",
+  "{reason}"
+ ],
+ "settings.projects.actions.field.iconAria": [
+  "{icon}"
+ ],
+ "settings.projects.actions.field.overrideUrlVariables": [
+  "{branch}",
+  "{worktree}"
+ ],
+ "settings.openchamber.about.canaryVersion": [
+  "{date}",
+  "{version}"
+ ],
+ "settings.openchamber.about.actions.updateOpenChamberToVersion": [
+  "{version}"
+ ],
+ "settings.openchamber.about.updateBanner.available": [
+  "{version}"
+ ],
+ "settings.openchamber.about.updateBanner.appAvailable": [
+  "{version}"
+ ],
+ "settings.openchamber.about.updateBanner.serverAvailable": [
+  "{version}"
+ ],
+ "settings.openchamber.about.actions.updateServerToVersion": [
+  "{version}"
+ ],
+ "settings.openchamber.about.actions.updateDesktopToVersion": [
+  "{version}"
+ ],
+ "settings.openchamber.about.actions.updateAppToVersion": [
+  "{version}"
+ ],
+ "settings.openchamber.about.actions.downloadAppVersion": [
+  "{version}"
+ ],
+ "settings.openchamber.about.actions.updateOpenCodeToVersion": [
+  "{version}"
+ ],
+ "settings.openchamber.about.serviceManagerUpdate": [
+  "{version}"
+ ],
+ "settings.openchamber.about.manualInstallUpdate": [
+  "{version}"
+ ],
+ "settings.openchamber.about.openCode.installedVersion": [
+  "{version}"
+ ],
+ "settings.openchamber.about.openCode.manualUpdate": [
+  "{version}"
+ ],
+ "settings.openchamber.about.native.serverOpenChamberVersion": [
+  "{version}"
+ ],
+ "settings.openchamber.about.native.serverOpenCodeVersion": [
+  "{version}"
+ ],
+ "settings.openchamber.about.native.appVersion": [
+  "{version}"
+ ],
+ "settings.agents.sidebar.total": [
+  "{count}"
+ ],
+ "settings.agents.page.permissionsEditor.ruleCount": [
+  "{count}"
+ ],
+ "settings.agents.page.permissionsEditor.effectiveHint": [
+  "{action}"
+ ],
+ "settings.agents.page.permissionsEditor.keyAria": [
+  "{key}"
+ ],
+ "settings.agents.page.permissionsEditor.patternActionAria": [
+  "{key}"
+ ],
+ "settings.agents.page.permissions.globalSummary": [
+  "{summary}"
+ ],
+ "settings.agents.page.permissions.rulesSummary": [
+  "{summary}"
+ ],
+ "settings.behavior.page.warning.description": [
+  "{path}"
+ ],
+ "settings.commands.sidebar.total": [
+  "{count}"
+ ],
+ "settings.skills.sidebar.total": [
+  "{count}"
+ ],
+ "settings.skills.page.switch.offByRule": [
+  "{path}",
+  "{rule}"
+ ],
+ "settings.skills.page.switch.offByRuleNoFile": [
+  "{rule}"
+ ],
+ "settings.skills.page.switch.keptOnByRule": [
+  "{path}",
+  "{rule}"
+ ],
+ "settings.skills.page.switch.keptOnByRuleNoFile": [
+  "{rule}"
+ ],
+ "settings.skills.page.subtitle.skillLocation": [
+  "{location}"
+ ],
+ "settings.skills.page.subtitle.mcpSkill": [
+  "{server}"
+ ],
+ "settings.skills.catalog.shared.toast.foundSkills": [
+  "{count}"
+ ],
+ "settings.skills.catalog.conflicts.count": [
+  "{count}"
+ ],
+ "settings.skills.catalog.conflicts.installedIn": [
+  "{scope}",
+  "{source}"
+ ],
+ "settings.skills.catalog.installSkill.toast.skipped": [
+  "{skills}"
+ ],
+ "settings.skills.catalog.add.scanResult": [
+  "{count}"
+ ],
+ "settings.skills.catalog.installFromRepo.badge.installed": [
+  "{scope}",
+  "{source}"
+ ],
+ "settings.skills.catalog.installFromRepo.selectedCount": [
+  "{selected}",
+  "{total}"
+ ],
+ "settings.skills.catalog.installFromRepo.toast.installedCount": [
+  "{count}"
+ ],
+ "settings.skills.catalog.page.source.skillsCount": [
+  "{count}"
+ ],
+ "settings.skills.catalog.page.source.stars": [
+  "{count}"
+ ],
+ "settings.skills.catalog.page.source.updated": [
+  "{time}"
+ ],
+ "settings.skills.catalog.page.toast.deleted": [
+  "{count}"
+ ],
+ "settings.skills.catalog.page.foundCount": [
+  "{count}"
+ ],
+ "settings.skills.catalog.page.badge.installed": [
+  "{scope}"
+ ],
+ "settings.openchamber.passkeys.item.lastUsed": [
+  "{time}"
+ ],
+ "settings.openchamber.passkeys.item.added": [
+  "{time}"
+ ],
+ "settings.openchamber.messageSearch.status.offWithFile": [
+  "{size}"
+ ],
+ "settings.openchamber.messageSearch.status.indexing": [
+  "{done}",
+  "{size}",
+  "{total}"
+ ],
+ "settings.openchamber.messageSearch.status.ready": [
+  "{messages}",
+  "{sessions}",
+  "{size}"
+ ],
+ "settings.openchamber.sessionWork.field.autoDoneDays": [
+  "{count}"
+ ],
+ "settings.openchamber.sessionRetention.manualCleanup.eligibleArchiveNow": [
+  "{count}"
+ ],
+ "settings.openchamber.sessionRetention.manualCleanup.eligibleDeleteNow": [
+  "{count}"
+ ],
+ "settings.openchamber.sessionRetention.toast.archivedCount": [
+  "{count}"
+ ],
+ "settings.openchamber.sessionRetention.toast.deletedCount": [
+  "{count}"
+ ],
+ "settings.openchamber.sessionRetention.toast.failedArchiveCount": [
+  "{count}"
+ ],
+ "settings.openchamber.sessionRetention.toast.failedDeleteCount": [
+  "{count}"
+ ],
+ "settings.openchamber.tools.browserProvider.toast.reset": [
+  "{name}"
+ ],
+ "settings.plugins.registry.banner.updateAvailable.description": [
+  "{current}",
+  "{latest}"
+ ],
+ "settings.plugins.registry.banner.updateAvailable.action": [
+  "{latest}"
+ ],
+ "settings.plugins.toast.updatedToLatest": [
+  "{version}"
+ ],
+ "settings.plugins.status.loadedVersion": [
+  "{version}"
+ ],
+ "settings.plugins.status.failed.ref": [
+  "{ref}"
+ ],
+ "settings.plugins.update.toast.done": [
+  "{name}"
+ ],
+ "settings.plugins.update.toast.failed": [
+  "{name}"
+ ],
+ "settings.openchamber.keyboardShortcuts.warning.contextualPrefix": [
+  "{action}"
+ ],
+ "settings.openchamber.keyboardShortcuts.dialog.title": [
+  "{action}"
+ ],
+ "settings.openchamber.keyboardShortcuts.error.prefixConflict": [
+  "{action}"
+ ],
+ "settings.openchamber.keyboardShortcuts.error.exactConflict": [
+  "{action}"
+ ],
+ "settings.projects.sidebar.total": [
+  "{count}"
+ ],
+ "settings.projects.page.closeDialog.title": [
+  "{name}"
+ ],
+ "settings.usage.sidebar.total": [
+  "{count}"
+ ],
+ "settings.usage.page.header.providerUsage": [
+  "{provider}"
+ ],
+ "settings.usage.page.header.lastUpdated": [
+  "{time}"
+ ],
+ "settings.usage.page.header.lastUpdatedWithPlan": [
+  "{plan}",
+  "{time}"
+ ],
+ "settings.usage.page.header.lastUpdatedWithAccount": [
+  "{account}",
+  "{time}"
+ ],
+ "settings.usage.page.window.giftResetExpires": [
+  "{time}"
+ ],
+ "settings.usage.pace.predictionTooltip": [
+  "{prediction}"
+ ],
+ "settings.usage.pace.wait": [
+  "{duration}"
+ ],
+ "settings.usage.pace.prediction": [
+  "{prediction}"
+ ],
+ "settings.usage.pace.rate": [
+  "{rate}"
+ ],
+ "settings.usage.card.resetsAt": [
+  "{time}"
+ ],
+ "settings.usage.card.resetsIn": [
+  "{duration}"
+ ],
+ "settings.remoteInstances.page.empty.noInstancesWithImports": [
+  "{count}"
+ ],
+ "settings.openchamber.worktrees.list.deleteWorktreeAria": [
+  "{name}"
+ ],
+ "settings.providers.connect.showAll": [
+  "{count}"
+ ],
+ "settings.providers.page.logo.toast.uploadFailed": [
+  "{reason}"
+ ],
+ "settings.providers.page.logo.toast.removeFailed": [
+  "{reason}"
+ ],
+ "settings.providers.page.custom.field.canonical.inherited": [
+  "{path}",
+  "{provider}"
+ ],
+ "settings.providers.page.custom.discovery.counts": [
+  "{matching}",
+  "{selected}",
+  "{total}"
+ ],
+ "settings.providers.page.custom.discovery.importSelected": [
+  "{count}"
+ ],
+ "settings.providers.page.custom.discovery.contextValue": [
+  "{value}"
+ ],
+ "settings.providers.page.custom.discovery.outputValue": [
+  "{value}"
+ ],
+ "settings.providers.page.auth.oauthMethodFallback": [
+  "{index}"
+ ],
+ "settings.providers.page.auth.oauth.promptRequired": [
+  "{field}"
+ ],
+ "settings.providers.page.toast.customProviderSaved": [
+  "{provider}"
+ ],
+ "settings.mcp.page.header.transport": [
+  "{type}"
+ ],
+ "settings.mcp.page.status.projectScopedTo": [
+  "{directory}"
+ ],
+ "settings.mcp.page.connection.previewArgs": [
+  "{count}"
+ ],
+ "settings.mcp.page.toast.authorizationCompletedFor": [
+  "{name}"
+ ],
+ "settings.mcp.page.toast.importedVariablesCount": [
+  "{count}"
+ ],
+ "settings.mcp.page.toast.pastedArgumentsCount": [
+  "{count}"
+ ],
+ "settings.openchamber.git.optionAria": [
+  "{option}"
+ ],
+ "settings.sourceControl.field.aliases.invalid": [
+  "{alias}"
+ ],
+ "settings.sourceControl.field.aliases.taken": [
+  "{alias}"
+ ],
+ "settings.sourceControl.cli.use": [
+  "{cli}"
+ ],
+ "settings.sourceControl.cli.enable": [
+  "{cli}"
+ ],
+ "settings.sourceControl.cli.disable": [
+  "{cli}"
+ ],
+ "settings.sourceControl.provider.updateApp": [
+  "{provider}"
+ ],
+ "settings.sourceControl.token.rejected": [
+  "{provider}"
+ ],
+ "settings.sourceControl.cli.label": [
+  "{cli}"
+ ],
+ "settings.sourceControl.cli.info": [
+  "{cli}"
+ ],
+ "settings.github.page.avatarAlt.withLogin": [
+  "{login}"
+ ],
+ "settings.notifications.page.template.defaults.completion.title": [
+  "{agent_name}"
+ ],
+ "settings.notifications.page.template.defaults.completion.message": [
+  "{model_name}"
+ ],
+ "settings.notifications.page.template.defaults.error.message": [
+  "{last_message}"
+ ],
+ "settings.notifications.page.template.defaults.question.message": [
+  "{last_message}"
+ ],
+ "settings.notifications.page.template.defaults.subtask.title": [
+  "{agent_name}"
+ ],
+ "settings.notifications.page.template.defaults.subtask.message": [
+  "{model_name}"
+ ],
+ "settings.notifications.page.summary.maxLengthHint": [
+  "{last_message}"
+ ],
+ "settings.voice.page.stt.modelDownloadingProgress": [
+  "{percent}"
+ ],
+ "settings.voice.page.providerKey.needsApproval": [
+  "{provider}",
+  "{server}"
+ ],
+ "settings.voice.page.providerKey.unavailable": [
+  "{provider}"
+ ],
+ "settings.voice.page.providerKey.changed": [
+  "{provider}",
+  "{server}"
+ ],
+ "settings.voice.page.preview.voiceLine": [
+  "{voiceName}"
+ ],
+ "settings.openchamber.visual.field.userMessageRenderingAria": [
+  "{option}"
+ ],
+ "settings.openchamber.visual.field.mermaidRenderingAria": [
+  "{option}"
+ ],
+ "settings.openchamber.visual.field.diffLayoutAria": [
+  "{option}"
+ ],
+ "settings.openchamber.visual.field.queueMessagesByDefaultTooltip": [
+  "{modifier}"
+ ],
+ "settings.openchamber.visual.field.largeTextPasteOptionAria": [
+  "{option}"
+ ],
+ "settings.openchamber.visual.field.documentAttachOptionAria": [
+  "{option}"
+ ],
+ "chat.message.userText.showMoreHidden": [
+  "{count}"
+ ],
+ "chat.message.userText.promptedBy": [
+  "{title}"
+ ],
+ "settings.magicPrompts.page.error.loadFailed": [
+  "{reason}"
+ ],
+ "settings.magicPrompts.page.error.projectInvalid": [
+  "{reason}"
+ ],
+ "settings.magicPrompts.page.error.globalInvalid": [
+  "{reason}"
+ ],
+ "settings.openchamber.visual.field.followUpBehaviorAria": [
+  "{option}"
+ ],
+ "settings.sourceControl.instance.label": [
+  "{provider}"
+ ],
+ "settings.sourceControl.instance.otherProvider": [
+  "{provider}"
+ ],
+ "settings.sourceControl.actions.connect": [
+  "{provider}"
+ ],
+ "settings.sourceControl.device.waiting": [
+  "{provider}"
+ ],
+ "settings.sourceControl.actions.openProvider": [
+  "{provider}"
+ ],
+ "settings.sourceControl.accounts.connectedCount": [
+  "{count}"
+ ],
+ "settings.mcp.page.advanced.summary.startup": [
+  "{value}"
+ ],
+ "settings.mcp.page.advanced.summary.catalog": [
+  "{value}"
+ ],
+ "settings.mcp.page.advanced.summary.execution": [
+  "{value}"
+ ],
+ "settings.openchamber.visual.field.fileEditorVimMappingsInvalid": [
+  "{lines}"
+ ],
+ "settings.agents.page.field.colorSwatchAria": [
+  "{color}"
+ ],
+ "settings.agents.sidebar.actions.enableAria": [
+  "{name}"
+ ],
+ "settings.agents.sidebar.toast.agentDisabled": [
+  "{name}"
+ ],
+ "settings.agents.sidebar.toast.agentEnabled": [
+  "{name}"
+ ],
+ "chat.chatInput.actions.linkTrackerItem": [
+  "{provider}"
+ ],
+ "chat.workStatus.linkedIssues.openTrackerItem": [
+  "{identifier}",
+  "{provider}"
+ ],
+ "session.newWorktree.actions.startFromTrackerItem": [
+  "{provider}"
+ ],
+ "machineWork.send.title": [
+  "{project}"
+ ],
+ "machineWork.send.titleTo": [
+  "{machine}",
+  "{project}"
+ ],
+ "machineWork.send.submit": [
+  "{machine}"
+ ],
+ "machineWork.send.insecureRoute": [
+  "{machine}"
+ ],
+ "machineWork.send.keyChanged": [
+  "{machine}"
+ ],
+ "machineWork.send.exists": [
+  "{machine}"
+ ],
+ "machineWork.send.alreadyKept": [
+  "{machine}"
+ ],
+ "machineWork.send.preparing": [
+  "{machine}"
+ ],
+ "chat.chatInput.machines.startsInWorktree": [
+  "{machine}"
+ ],
+ "machineWork.send.sending": [
+  "{machine}"
+ ],
+ "settings.machines.route.relay": [
+  "{address}"
+ ],
+ "machineWork.accountMachines.refused": [
+  "{name}"
+ ],
+ "machineWork.account.matchPick": [
+  "{code}"
+ ],
+ "machineWork.account.title": [
+  "{name}"
+ ],
+ "machineWork.account.signedIn": [
+  "{email}"
+ ],
+ "machineWork.account.confirmThere": [
+  "{name}"
+ ],
+ "machineWork.consent.body": [
+  "{email}",
+  "{hub}"
+ ],
+ "machineWork.consent.bodyNoEmail": [
+  "{hub}"
+ ],
+ "machineWork.account.held": [
+  "{count}"
+ ],
+ "machineWork.send.cloneHint": [
+  "{machine}",
+  "{repository}"
+ ],
+ "machineWork.send.ready": [
+  "{machine}"
+ ],
+ "machineWork.send.readyWithFiles": [
+  "{machine}"
+ ],
+ "machineWork.send.keptFile": [
+  "{files}",
+  "{machine}"
+ ],
+ "machineWork.send.keptFiles": [
+  "{count}",
+  "{files}",
+  "{machine}"
+ ],
+ "machineWork.move.titleTo": [
+  "{machine}"
+ ],
+ "machineWork.move.noCheckout": [
+  "{machine}",
+  "{repository}"
+ ],
+ "machineWork.move.newFiles": [
+  "{machine}"
+ ],
+ "machineWork.move.push": [
+  "{branch}"
+ ],
+ "machineWork.moved.text": [
+  "{machine}"
+ ],
+ "references.picker.thread.resolvedReplies": [
+  "{count}"
+ ],
+ "chat.chatInput.actions.linkRepositoryItem.mergeRequest": [
+  "{provider}"
+ ],
+ "chat.chatInput.actions.linkRepositoryItem.change": [
+  "{provider}"
+ ],
+ "references.picker.preview.commentsLatest": [
+  "{shown}",
+  "{total}"
+ ],
+ "chat.chatInput.actions.linkRepositoryItem.pullRequest": [
+  "{provider}"
+ ],
+ "references.picker.title.repository.attach": [
+  "{provider}"
+ ],
+ "references.picker.title.repository.worktree": [
+  "{provider}"
+ ],
+ "references.picker.title.tracker.attach": [
+  "{provider}"
+ ],
+ "references.picker.title.tracker.worktree": [
+  "{provider}"
+ ],
+ "references.picker.filter.labels.limit": [
+  "{count}"
+ ],
+ "references.picker.empty.notConnected.pullRequest": [
+  "{provider}"
+ ],
+ "references.picker.empty.notConnected.mergeRequest": [
+  "{provider}"
+ ],
+ "references.picker.empty.notConnected.change": [
+  "{provider}"
+ ],
+ "references.picker.empty.tracker.notConnected": [
+  "{provider}"
+ ],
+ "references.picker.error.load": [
+  "{error}"
+ ],
+ "references.picker.error.refresh": [
+  "{error}"
+ ],
+ "references.picker.error.attachFailed": [
+  "{error}",
+  "{items}"
+ ],
+ "references.picker.actions.attachCount": [
+  "{count}"
+ ],
+ "references.picker.row.selectAria": [
+  "{id}"
+ ],
+ "references.picker.footer.selected": [
+  "{count}"
+ ],
+ "references.picker.preview.subIssuesMore": [
+  "{count}"
+ ],
+ "references.picker.tracker.childrenDone": [
+  "{done}",
+  "{total}"
+ ],
+ "references.picker.tracker.childrenMany": [
+  "{count}"
+ ],
+ "references.picker.preview.checksFailed": [
+  "{failed}",
+  "{total}"
+ ],
+ "references.picker.preview.checksPending": [
+  "{pending}",
+  "{total}"
+ ],
+ "references.picker.preview.review.dismissMessage": [
+  "{reviewer}"
+ ],
+ "references.picker.preview.commitsPlural": [
+  "{count}"
+ ],
+ "references.picker.preview.stateMenuAria": [
+  "{state}"
+ ],
+ "session.newWorktree.discussionNumber": [
+  "{number}"
+ ],
+ "references.picker.discussion.upvotesTitle": [
+  "{count}"
+ ],
+ "sourceBoard.discussion.toast.answerFailed": [
+  "{reference}"
+ ],
+ "sourceBoard.discussion.toast.unanswerFailed": [
+  "{reference}"
+ ],
+ "sessions.sidebar.session.menu.markUnreadShortcut": [
+  "{modifier}"
+ ],
+ "rightSidebar.contextNotesTodo.memory.unseenTitle": [
+  "{count}"
+ ],
+ "rightSidebar.contextNotesTodo.search.placeholderInProject": [
+  "{project}"
+ ],
+ "rightSidebar.contextNotesTodo.plans.progress.title": [
+  "{done}",
+  "{total}"
+ ],
+ "rightSidebar.contextNotesTodo.todo.waitingFor": [
+  "{todos}"
+ ],
+ "settings.routing.loadError": [
+  "{error}"
+ ],
+ "settings.routing.category.enabledAria": [
+  "{name}"
+ ],
+ "settings.routing.category.restore": [
+  "{name}"
+ ],
+ "settings.jevAccess.via": [
+  "{provider}"
+ ],
+ "settings.classification.status.fallback": [
+  "{provider}"
+ ],
+ "settings.classification.source.openProvider": [
+  "{provider}"
+ ],
+ "settings.classification.source.custom.description": [
+  "{url}"
+ ],
+ "settings.classification.custom.pinned": [
+  "{model}",
+  "{url}"
+ ],
+ "settings.classification.test.ok": [
+  "{model}",
+  "{ms}",
+  "{provider}"
+ ],
+ "settings.classification.test.timeout": [
+  "{provider}"
+ ],
+ "settings.classification.test.unparsable": [
+  "{provider}"
+ ],
+ "settings.classification.test.network": [
+  "{error}",
+  "{provider}"
+ ],
+ "settings.classification.test.keyRejected": [
+  "{provider}",
+  "{status}"
+ ],
+ "settings.classification.test.http": [
+  "{provider}",
+  "{status}"
+ ],
+ "settings.classification.test.failed": [
+  "{error}"
+ ],
+ "settings.sessions.permissions.explain.safetyVia": [
+  "{provider}"
+ ],
+ "contextPanel.plugin.actionFailed": [
+  "{action}",
+  "{name}"
+ ],
+ "chat.workStatus.linkedIssues.openGuest": [
+  "{id}"
+ ],
+ "session.newWorktree.actions.startFromGuest": [
+  "{name}"
+ ],
+ "chat.toolPart.cardOpenFailed": [
+  "{name}"
+ ],
+ "contextRail.surface.plugin.badgeAriaSingle": [
+  "{count}",
+  "{label}"
+ ],
+ "contextRail.surface.plugin.badgeAriaPlural": [
+  "{count}",
+  "{label}"
+ ],
+ "contextRail.surface.plugin.badgeTooltipSingle": [
+  "{count}"
+ ],
+ "contextRail.surface.plugin.badgeTooltipPlural": [
+  "{count}"
+ ],
+ "contextRail.surface.plugin.listeningAria": [
+  "{label}"
+ ],
+ "chat.chatInput.toast.guestCommandNothing": [
+  "{name}"
+ ],
+ "chat.chatInput.toast.guestCommandFailed": [
+  "{command}",
+  "{reason}"
+ ],
+ "chat.chatInput.toast.guestCommandUnavailable": [
+  "{name}"
+ ],
+ "chat.chatInput.toast.guestNotOnPhone": [
+  "{name}"
+ ],
+ "contextPanel.surface.canvasAria": [
+  "{name}"
+ ],
+ "filesView.artifact.image.previous": [
+  "{name}"
+ ],
+ "filesView.artifact.image.next": [
+  "{name}"
+ ],
+ "filesView.artifact.table.rowsSingle": [
+  "{columns}",
+  "{rows}"
+ ],
+ "filesView.artifact.table.rowsPlural": [
+  "{columns}",
+  "{rows}"
+ ],
+ "filesView.artifact.table.truncated": [
+  "{shown}",
+  "{total}"
+ ],
+ "filesView.artifact.binary.descriptionWithType": [
+  "{extension}"
+ ],
+ "filesView.artifact.pdf.pagesSingle": [
+  "{pages}"
+ ],
+ "filesView.artifact.pdf.pagesPlural": [
+  "{pages}"
+ ],
+ "filesView.artifact.pdf.pageLabel": [
+  "{name}",
+  "{page}"
+ ],
+ "filesView.artifact.state.readFailed": [
+  "{name}"
+ ],
+ "filesView.artifact.office.slidesSingle": [
+  "{slides}"
+ ],
+ "filesView.artifact.office.slidesPlural": [
+  "{slides}"
+ ],
+ "filesView.artifact.office.externalResultsSingle": [
+  "{count}"
+ ],
+ "filesView.artifact.office.externalResultsPlural": [
+  "{count}"
+ ],
+ "filesView.artifact.table.sortBy": [
+  "{column}"
+ ],
+ "filesView.artifact.table.resizeColumn": [
+  "{column}"
+ ],
+ "filesView.artifact.table.selectionSum": [
+  "{value}"
+ ],
+ "filesView.artifact.table.selectionAverage": [
+  "{value}"
+ ],
+ "filesView.artifact.table.selectionCount": [
+  "{count}"
+ ],
+ "filesView.artifact.table.selected": [
+  "{place}"
+ ],
+ "filesView.artifact.notebook.cells": [
+  "{count}"
+ ],
+ "filesView.artifact.archive.files": [
+  "{count}"
+ ],
+ "filesView.export.saved": [
+  "{name}"
+ ],
+ "filesView.artifact.table.filtered": [
+  "{shown}",
+  "{total}"
+ ],
+ "diffView.document.truncated": [
+  "{shown}",
+  "{total}"
+ ],
+ "sidebarFilesTree.contentSearch.limit": [
+  "{count}"
+ ],
+ "sidebarFilesTree.contentSearch.failed": [
+  "{message}"
+ ],
+ "filesView.editor.importNotFound": [
+  "{path}"
+ ],
+ "filesView.editor.importLookupFailed": [
+  "{path}"
+ ],
+ "chat.htmlRender.answered": [
+  "{summary}"
+ ],
+ "chat.mcpApp.title": [
+  "{server}"
+ ],
+ "chat.mcpApp.loading": [
+  "{server}"
+ ],
+ "chat.mcpApp.failed": [
+  "{server}"
+ ],
+ "chat.mcpApp.messageAdded": [
+  "{server}"
+ ],
+ "contextPanel.browser.auth.title": [
+  "{site}"
+ ],
+ "sessionAuth.account.browser.expires": [
+  "{time}"
+ ],
+ "chat.uiBlock.chosenCount": [
+  "{count}",
+  "{total}"
+ ],
+ "chat.uiBlock.note.addTo": [
+  "{question}"
+ ],
+ "chat.uiBlock.note.on": [
+  "{question}"
+ ],
+ "chat.uiBlock.progress.ofTotal": [
+  "{max}",
+  "{value}"
+ ],
+ "chat.uiBlock.chart.changeSince": [
+  "{change}",
+  "{label}"
+ ],
+ "chat.uiBlock.unusedNames": [
+  "{names}"
+ ],
+ "updateDialog.canary.version": [
+  "{date}",
+  "{version}"
+ ],
+ "updateDialog.canary.night": [
+  "{date}"
+ ],
+ "updateDialog.canary.build": [
+  "{date}",
+  "{version}"
+ ],
+ "updateDialog.changelog.changeCountPlural": [
+  "{count}"
+ ],
+ "updateDialog.changelog.showMore": [
+  "{count}"
+ ],
+ "updateDialog.idle.countingOne": [
+  "{seconds}"
+ ],
+ "updateDialog.idle.counting": [
+  "{seconds}"
+ ],
+ "machineUpdate.actionNamed": [
+  "{machine}"
+ ],
+ "machineUpdate.tooltip": [
+  "{current}",
+  "{latest}",
+  "{machine}"
+ ],
+ "machineUpdate.status.available": [
+  "{current}",
+  "{latest}"
+ ],
+ "machineUpdate.status.installing": [
+  "{machine}"
+ ],
+ "machineUpdate.status.restarting": [
+  "{machine}"
+ ],
+ "machineUpdate.status.queued": [
+  "{machine}"
+ ],
+ "machineUpdate.onMachineOnce": [
+  "{machine}"
+ ],
+ "machineUpdate.blocked.enterprise": [
+  "{machine}"
+ ],
+ "machineUpdate.blocked.openCode": [
+  "{machine}",
+  "{version}"
+ ],
+ "machineUpdate.blocked.onMachine": [
+  "{latest}",
+  "{machine}"
+ ],
+ "machineUpdate.failure.install": [
+  "{machine}"
+ ],
+ "machineUpdate.failure.installVersion": [
+  "{machine}",
+  "{version}"
+ ],
+ "machineUpdate.failure.unchanged": [
+  "{machine}",
+  "{version}"
+ ],
+ "machineUpdate.failure.timeout": [
+  "{machine}"
+ ],
+ "machineUpdate.failure.request": [
+  "{machine}"
+ ],
+ "machineUpdate.toast.updated": [
+  "{machine}",
+  "{version}"
+ ],
+ "machineUpdate.toast.updatedNoVersion": [
+  "{machine}"
+ ],
+ "machineUpdate.toast.failed": [
+  "{machine}"
+ ],
+ "machineUpdate.confirm.title": [
+  "{machine}"
+ ],
+ "machineUpdate.confirm.busyOne": [
+  "{machine}"
+ ],
+ "machineUpdate.confirm.busyMany": [
+  "{count}",
+  "{machine}"
+ ],
+ "settings.openchamber.about.releaseNotes.current": [
+  "{version}"
+ ],
+ "settings.openchamber.about.releaseNotes.since": [
+  "{version}"
+ ],
+ "settings.openchamber.about.releaseNotes.app.current": [
+  "{version}"
+ ],
+ "settings.openchamber.about.releaseNotes.app.since": [
+  "{version}"
+ ],
+ "settings.openchamber.about.releaseNotes.server.current": [
+  "{version}"
+ ],
+ "settings.openchamber.about.releaseNotes.server.since": [
+  "{version}"
+ ],
+ "settings.themePackage.success": [
+  "{name}"
+ ],
+ "settings.themePackage.replace.title": [
+  "{name}"
+ ],
+ "settings.themePackage.link.title": [
+  "{host}"
+ ],
+ "settings.themePackage.export": [
+  "{name}"
+ ],
+ "updateDialog.error.checkServerError": [
+  "{status}"
+ ],
+ "updateDialog.error.checkFailed": [
+  "{detail}"
+ ],
+ "chat.secretRun.title": [
+  "{program}"
+ ],
+ "chat.secretRun.reused": [
+  "{labels}"
+ ],
+ "chat.container.readOnlyFolderMissingBannerOnMachine": [
+  "{machine}",
+  "{name}"
+ ],
+ "sessions.folderGone.markOnMachine": [
+  "{machine}"
+ ],
+ "sessions.folderGone.panelBody": [
+  "{name}"
+ ],
+ "sessions.folderGone.panelBodyOnMachine": [
+  "{machine}",
+  "{name}"
+ ],
+ "chat.folderMissing.textOnMachine": [
+  "{machine}",
+  "{name}"
+ ],
+ "chat.sessionNotice.commandFailed": [
+  "{command}"
+ ],
+ "chat.sessionNotice.moved": [
+  "{folder}"
+ ],
+ "chat.sessionNotice.pullRequest.title": [
+  "{number}"
+ ],
+ "chat.sessionNotice.mergeRequest.title": [
+  "{number}"
+ ],
+ "chat.sessionNotice.change.title": [
+  "{number}"
+ ],
+ "chat.sessionNotice.pullRequest.checksFailedNames": [
+  "{names}"
+ ],
+ "chat.sessionNotice.pullRequest.activityNames": [
+  "{names}"
+ ],
+ "chat.sessionNotice.pullRequest.queueRemovedWithReason": [
+  "{reason}"
+ ],
+ "chat.sessionNotice.pageAnswer.answered": [
+  "{summary}",
+  "{title}"
+ ],
+ "chat.sessionNotice.pageAnswer.declined": [
+  "{title}"
+ ],
+ "chat.sessionNotice.pageAnswer.notDrawn": [
+  "{title}"
+ ],
+ "chat.sessionNotice.codemode.completedExit": [
+  "{code}"
+ ],
+ "chat.sessionNotice.codemode.completedSignal": [
+  "{signal}"
+ ],
+ "chat.sessionNotice.codemode.signal": [
+  "{signal}"
+ ],
+ "chat.sessionNotice.codemode.killed": [
+  "{reason}"
+ ],
+ "chat.sessionNotice.codemode.fullOutput": [
+  "{path}"
+ ],
+ "usageStats.refresh.updated": [
+  "{time}"
+ ],
+ "usageStats.refresh.failed": [
+  "{time}"
+ ],
+ "usageStats.metric.subagents": [
+  "{count}"
+ ],
+ "usageStats.metric.tokensBreakdown": [
+  "{cache}",
+  "{input}",
+  "{output}"
+ ],
+ "usageStats.activity.barLabel": [
+  "{count}",
+  "{date}"
+ ],
+ "usageStats.activity.tokenBarLabel": [
+  "{count}",
+  "{date}"
+ ],
+ "usageStats.activity.tokenBarLoading": [
+  "{date}"
+ ],
+ "usageStats.activity.tokenBarFailed": [
+  "{date}"
+ ],
+ "usageStats.activity.tokensProgress": [
+  "{loaded}",
+  "{total}"
+ ],
+ "usageStats.activity.tokensPartial": [
+  "{failed}",
+  "{total}"
+ ],
+ "usageStats.tokens.legendValue": [
+  "{share}",
+  "{value}"
+ ],
+ "usageStats.tools.rowStats": [
+  "{count}",
+  "{duration}"
+ ],
+ "usageStats.tools.rowStatsNoDuration": [
+  "{count}"
+ ],
+ "chat.webSearch.provider": [
+  "{provider}"
+ ],
+ "settings.webSearch.state.projectOverride": [
+  "{path}"
+ ],
+ "settings.webSearch.keys.fromEnv": [
+  "{name}"
+ ],
+ "settings.webSearch.keys.envHint": [
+  "{names}"
+ ],
+ "settings.webSearch.keys.inputAria": [
+  "{provider}"
+ ],
+ "settings.webSearch.toast.keySaved": [
+  "{provider}"
+ ],
+ "settings.webSearch.keys.fieldAria": [
+  "{field}",
+  "{provider}"
+ ],
+ "settings.webSearch.toast.connected": [
+  "{provider}"
+ ],
+ "settings.webSearch.toast.connectFailed": [
+  "{provider}"
+ ],
+ "settings.webSearch.card.actions": [
+  "{provider}"
+ ],
+ "settings.webSearch.detail.needsKey": [
+  "{provider}"
+ ],
+ "settings.webSearch.detail.needsSetup": [
+  "{provider}"
+ ],
+ "settings.webSearch.mode.missingDescription": [
+  "{provider}"
+ ],
+ "settings.webSearch.mode.providerDescription": [
+  "{provider}"
+ ],
+ "settings.webSearch.keys.fieldExample": [
+  "{example}"
+ ],
+ "settings.webSearch.keys.envHintForm": [
+  "{names}"
+ ],
+ "chat.workStatus.warming.remaining": [
+  "{time}"
+ ],
+ "chat.toast.sessionCost.title": [
+  "{threshold}"
+ ],
+ "mobile.instances.heartbeat.latency": [
+  "{ms}"
+ ],
+ "mobile.instances.heartbeat.latencyAria": [
+  "{ms}"
+ ],
+ "settings.machineUnavailable.outdated.usageDescription": [
+  "{machine}"
+ ],
+ "settings.machineUnavailable.forbidden.usageDescription": [
+  "{machine}"
+ ],
+ "settings.usage.sidebar.machinePickerHint": [
+  "{machine}"
+ ],
+ "settings.usage.page.state.setUpOnMachine": [
+  "{machine}"
+ ],
+ "opencode.proxy.unsupportedNode.description": [
+  "{version}"
+ ],
+ "chat.workStatus.usageAccounts.cooldown": [
+  "{time}"
+ ],
+ "chat.workStatus.usageAccounts.sampledAt": [
+  "{time}"
+ ],
+ "settings.openchamber.defaults.compaction.keepDefault": [
+  "{count}"
+ ],
+ "settings.openchamber.defaults.compaction.tokens": [
+  "{count}"
+ ],
+ "chat.workStatus.usageSource.readFrom": [
+  "{source}"
+ ],
+ "chat.workStatus.usageSource.unknownAccount": [
+  "{source}"
+ ],
+ "openCodeStatusDialog.heapSnapshot.written": [
+  "{path}"
+ ],
+ "settings.usage.consoleBudgets.kind.vendors": [
+  "{vendors}"
+ ],
+ "settings.usage.consoleBudgets.kind.vendorsEach": [
+  "{vendors}"
+ ],
+ "settings.usage.consoleBudgets.kind.vendorsPrice": [
+  "{price}",
+  "{vendors}"
+ ],
+ "settings.usage.consoleBudgets.kind.vendorsPriceEach": [
+  "{price}",
+  "{vendors}"
+ ],
+ "settings.usage.consoleBudgets.kind.price": [
+  "{price}"
+ ],
+ "settings.usage.consoleBudgets.kind.priceEach": [
+  "{price}"
+ ],
+ "settings.usage.consoleBudgets.kind.modelsMore": [
+  "{count}",
+  "{models}"
+ ],
+ "settings.usage.consoleBudgets.kind.modelsEach": [
+  "{models}"
+ ],
+ "settings.usage.consoleBudgets.kind.modelsEachMore": [
+  "{count}",
+  "{models}"
+ ],
+ "settings.usage.consoleBudgets.sharing.everyone": [
+  "{workspace}"
+ ],
+ "settings.usage.consoleBudgets.left": [
+  "{amount}"
+ ],
+ "settings.usage.consoleBudgets.spentOf": [
+  "{limit}",
+  "{spent}"
+ ],
+ "settings.openchamber.tools.imageModel.unavailable": [
+  "{model}"
+ ],
+ "chat.sharePage.status.openedAt": [
+  "{time}"
+ ],
+ "chat.sharePage.status.openedOn": [
+  "{date}"
+ ],
+ "chat.sharePage.status.answeredAt": [
+  "{time}"
+ ],
+ "chat.sharePage.status.answeredOn": [
+  "{date}"
+ ],
+ "chat.sharePage.expires": [
+  "{time}"
+ ],
+ "chat.sharePage.recipientActions": [
+  "{label}"
+ ],
+ "chat.sharePage.cancelConfirm.title": [
+  "{label}"
+ ],
+ "chat.sharePage.cancelConfirm.message": [
+  "{label}"
+ ],
+ "chat.sharePage.resendConfirm.title": [
+  "{label}"
+ ],
+ "chat.sharePage.resent": [
+  "{label}"
+ ],
+ "chat.sharePage.waiting.sentAt": [
+  "{time}"
+ ],
+ "chat.sharePage.waiting.sentOn": [
+  "{date}"
+ ],
+ "chat.sharePage.answer.title": [
+  "{label}",
+  "{summary}"
+ ],
+ "chat.sharePage.answer.titleUntitled": [
+  "{label}"
+ ],
+ "chat.sharedPage.list.waitingCount": [
+  "{count}"
+ ],
+ "chat.sharedPage.chip.label": [
+  "{host}"
+ ],
+ "chat.sharedPage.pin.digit": [
+  "{n}"
+ ],
+ "chat.sharedPage.pin.wrong": [
+  "{count}"
+ ],
+ "chat.sharedPage.panel.answered": [
+  "{summary}"
+ ],
+ "chat.sharePage.account.resendConfirm.title": [
+  "{label}"
+ ],
+ "chat.sharePage.account.resent": [
+  "{label}"
+ ],
+ "chat.sharePage.account.cancelConfirm.title": [
+  "{label}"
+ ],
+ "chat.sharePage.account.cancelConfirm.message": [
+  "{label}"
+ ],
+ "chat.sharePage.contact.keysChanged": [
+  "{email}"
+ ],
+ "chat.sharedPage.account.from": [
+  "{label}"
+ ],
+ "chat.sharedPage.notice.body": [
+  "{label}"
+ ],
+ "shareDocument.plan.commentLabel": [
+  "{number}"
+ ],
+ "shareDocument.plan.summaryOne": [
+  "{excerpt}",
+  "{step}"
+ ],
+ "shareDocument.plan.summaryMany": [
+  "{count}",
+  "{excerpt}",
+  "{steps}"
+ ],
+ "chat.sharedPage.draft.problem.summaryTooLong": [
+  "{limit}"
+ ],
+ "chat.sharedPage.draft.problem.dataTooLarge": [
+  "{limit}"
+ ],
+ "rightSidebar.contextNotesTodo.memory.dream.tidied": [
+  "{date}"
+ ],
+ "rightSidebar.contextNotesTodo.memory.dream.nothing": [
+  "{date}"
+ ],
+ "rightSidebar.contextNotesTodo.memory.dream.failed": [
+  "{date}"
+ ],
+ "rightSidebar.contextNotesTodo.memory.dream.undone": [
+  "{date}"
+ ],
+ "rightSidebar.contextNotesTodo.memory.dream.merged": [
+  "{count}"
+ ],
+ "rightSidebar.contextNotesTodo.memory.dream.removed": [
+  "{count}"
+ ],
+ "rightSidebar.contextNotesTodo.memory.dream.rewritten": [
+  "{count}"
+ ],
+ "rightSidebar.contextNotesTodo.memory.toDocs.summary": [
+  "{count}"
+ ],
+ "settings.openchamber.externalPlugin.inGlobal": [
+  "{path}"
+ ],
+ "settings.openchamber.externalPlugin.notLoaded": [
+  "{path}"
+ ],
+ "settings.openchamber.externalPlugin.added": [
+  "{path}"
+ ],
+ "settings.openchamber.externalPlugin.toast.addFailedReason": [
+  "{reason}"
+ ],
+ "settings.openchamber.externalPlugin.toast.removed": [
+  "{path}"
+ ],
+ "settings.openchamber.externalPlugin.toast.removeFailedReason": [
+  "{reason}"
+ ],
+ "settings.openchamber.externalPlugin.toast.configReadOnly": [
+  "{path}"
+ ],
+ "settings.openchamber.opencodeCli.sharedServiceSwitchFailed": [
+  "{reason}"
+ ],
+ "settings.enterprise.managedBy": [
+  "{organization}"
+ ],
+ "chat.toolPart.openchamber.action.secretRunFailed": [
+  "{code}"
+ ],
+ "chat.toolPart.openchamber.secretRun.notSaved": [
+  "{names}"
+ ],
+ "chat.toolPart.openchamber.lead.strandClosed": [
+  "{id}"
+ ],
+ "chat.toolPart.openchamber.lead.digestItemClosed": [
+  "{id}"
+ ],
+ "chat.toolPart.openchamber.lead.briefSize": [
+  "{length}",
+  "{limit}"
+ ],
+ "chat.toolPart.openchamber.lead.dropped": [
+  "{items}"
+ ],
+ "chat.toolPart.openchamber.lead.answeredRemoved": [
+  "{ids}"
+ ],
+ "chat.toolPart.openchamber.workflow.agentsDone": [
+  "{count}",
+  "{done}"
+ ],
+ "chat.toolPart.openchamber.workflow.reused": [
+  "{count}"
+ ],
+ "chat.waits.timer": [
+  "{minutes}"
+ ],
+ "chat.waits.script": [
+  "{minutes}"
+ ],
+ "chat.waits.remaining": [
+  "{minutes}"
+ ],
+ "chat.waits.timerFired": [
+  "{minutes}"
+ ],
+ "chat.toolPart.openchamber.browser.scrollPosition": [
+  "{max}",
+  "{position}"
+ ],
+ "chat.toolPart.openchamber.list.more": [
+  "{count}"
+ ],
+ "chat.toolPart.opencode.schedule.in": [
+  "{value}"
+ ],
+ "chat.toolPart.opencode.schedule.at": [
+  "{value}"
+ ],
+ "chat.toolPart.opencode.schedule.every": [
+  "{value}"
+ ],
+ "chat.toolPart.opencode.schedule.cron": [
+  "{value}"
+ ],
+ "chat.toolPart.opencode.automation.event": [
+  "{value}"
+ ],
+ "chat.toolPart.opencode.automation.subagent": [
+  "{value}"
+ ],
+ "chat.toolPart.opencode.mcp.binary": [
+  "{type}"
+ ],
+ "chat.agentStatus.usingTool": [
+  "{name}"
+ ],
+ "chat.agentStatus.retry.in": [
+  "{time}"
+ ],
+ "chat.agentStatus.retry.attempt": [
+  "{attempt}"
+ ],
+ "chat.agentStatus.retry.inAttempt": [
+  "{attempt}",
+  "{time}"
+ ],
+ "chat.agentStatus.limit.today": [
+  "{time}"
+ ],
+ "chat.agentStatus.limit.later": [
+  "{date}",
+  "{time}"
+ ],
+ "mobile.androidWidget.updated": [
+  "{time}"
+ ],
+ "snippets.name.taken": [
+  "{name}"
+ ],
+ "snippets.name.savedAs": [
+  "{name}"
+ ],
+ "snippets.toast.saved": [
+  "{name}"
+ ],
+ "snippets.quickCreate.description": [
+  "{name}"
+ ],
+ "settings.snippets.page.field.aliasRemove": [
+  "{alias}"
+ ],
+ "settings.snippets.sidebar.dialog.discardDescription": [
+  "{name}"
+ ],
+ "chat.snippetAutocomplete.action.create": [
+  "{name}"
+ ],
+ "chat.snippetAutocomplete.action.saveDraft": [
+  "{name}"
+ ],
+ "sessions.sidebar.bulkActions.markedDoneSingle": [
+  "{count}"
+ ],
+ "sessions.sidebar.bulkActions.markedDonePlural": [
+  "{count}"
+ ],
+ "sessions.sidebar.bulkActions.failedMarkDoneSingle": [
+  "{count}"
+ ],
+ "sessions.sidebar.bulkActions.failedMarkDonePlural": [
+  "{count}"
+ ],
+ "sessions.sidebar.work.openAria": [
+  "{label}"
+ ],
+ "sessions.sidebar.work.menu.label": [
+  "{label}"
+ ],
+ "sessions.sidebar.draft.attachmentsSingle": [
+  "{count}"
+ ],
+ "sessions.sidebar.draft.attachmentsPlural": [
+  "{count}"
+ ],
+ "sessions.sidebar.draft.openAria": [
+  "{label}"
+ ],
+ "chat.draftTarget.drafts.triggerSingle": [
+  "{count}"
+ ],
+ "chat.draftTarget.drafts.triggerPlural": [
+  "{count}"
+ ],
+ "sessions.sidebar.group.machineNamed": [
+  "{machine}"
+ ],
+ "settings.machines.addProject": [
+  "{machine}"
+ ],
+ "sessions.sidebar.machines.remoteOpen": [
+  "{machine}"
+ ],
+ "sessions.sidebar.machines.remoteOffline": [
+  "{machine}"
+ ],
+ "chat.chatInput.machines.unavailable": [
+  "{machine}"
+ ],
+ "chat.chatInput.machines.unavailableShort": [
+  "{machine}"
+ ],
+ "chat.chatInput.machines.worktreeQuickOn": [
+  "{machine}"
+ ],
+ "chat.chatInput.machines.worktreeCustomOn": [
+  "{machine}"
+ ],
+ "contextPanel.browser.machineLoopback.title": [
+  "{machine}",
+  "{url}"
+ ],
+ "contextPanel.browser.machineTunnelFailedHint": [
+  "{machine}",
+  "{url}"
+ ],
+ "chat.chatInput.machines.currentBranch": [
+  "{branch}"
+ ],
+ "contextPanel.browser.machinePreviewOnlyOnHub.title": [
+  "{machine}"
+ ],
+ "contextPanel.browser.machinePreviewOnlyOnHub.hint": [
+  "{hub}"
+ ],
+ "chat.dispatchedSession.onMachine": [
+  "{machine}"
+ ],
+ "chat.dispatchedSession.autoChoseMachine": [
+  "{machine}"
+ ],
+ "sessions.sidebar.session.fromHub": [
+  "{hub}"
+ ],
+ "settings.machines.slotsEditTitle": [
+  "{name}"
+ ],
+ "chat.chatInput.machines.autoPicked": [
+  "{machine}"
+ ],
+ "settings.machines.satellite.unbind": [
+  "{project}"
+ ],
+ "settings.machines.satellite.signIn": [
+  "{host}",
+  "{machine}"
+ ],
+ "sessions.sidebar.group.empty.machineFolderFailed": [
+  "{machine}"
+ ],
+ "settings.machines.slotsEditInfo": [
+  "{name}"
+ ],
+ "settings.machines.slots.running": [
+  "{busy}",
+  "{total}"
+ ],
+ "settings.machines.slots.idle": [
+  "{total}"
+ ],
+ "settings.machines.slots.canRunMany": [
+  "{count}"
+ ],
+ "settings.machines.add.addressHelp": [
+  "{machine}"
+ ],
+ "settings.machines.openTabUnavailable": [
+  "{name}"
+ ],
+ "settings.machines.devices.usesSince": [
+  "{time}"
+ ],
+ "settings.machines.devices.revoke": [
+  "{name}"
+ ],
+ "settings.machines.satellite.readyMany": [
+  "{count}"
+ ],
+ "settings.machines.offline": [
+  "{name}"
+ ],
+ "settings.machines.revoked": [
+  "{name}"
+ ],
+ "settings.machines.removalPending": [
+  "{name}"
+ ],
+ "settings.machines.error.account_access_revoked": [
+  "{machine}"
+ ],
+ "settings.machines.updateForSessions": [
+  "{name}"
+ ],
+ "sessions.sidebar.sections.removeCondition": [
+  "{name}"
+ ],
+ "sessions.sidebar.sections.deletePinList": [
+  "{name}"
+ ],
+ "sessions.sidebar.sections.edit": [
+  "{name}"
+ ],
+ "sessions.sidebar.sections.delete": [
+  "{name}"
+ ],
+ "sessions.sidebar.sections.show": [
+  "{name}"
+ ],
+ "sessions.sidebar.sections.handle": [
+  "{name}"
+ ],
+ "sessions.sidebar.sections.matchWorksSingle": [
+  "{count}"
+ ],
+ "sessions.sidebar.sections.matchWorksPlural": [
+  "{count}"
+ ],
+ "sessions.sidebar.sections.matchProjectsSingle": [
+  "{count}"
+ ],
+ "sessions.sidebar.sections.matchProjectsPlural": [
+  "{count}"
+ ],
+ "sessions.sidebar.dialogs.worktreeDelete.descriptionOneLinkedKept": [
+  "{count}"
+ ],
+ "sessions.sidebar.dialogs.worktreeDelete.descriptionManyLinkedKept": [
+  "{count}"
+ ],
+ "mobile.projectEdit.deleteWorktreeKeepNote": [
+  "{count}"
+ ],
+ "sessions.archive.worktree.restoreAria": [
+  "{label}"
+ ],
+ "sessions.archive.worktree.deleteTitle": [
+  "{label}"
+ ],
+ "sessions.archive.worktree.deleteAria": [
+  "{label}"
+ ],
+ "sessions.mergedCleanup.toast.archivedTitle": [
+  "{number}"
+ ],
+ "sessions.mergedCleanup.toast.mr.archivedTitle": [
+  "{number}"
+ ],
+ "chat.workflow.proposedBy": [
+  "{title}"
+ ],
+ "chat.container.readOnlyFolderMissingBanner": [
+  "{name}"
+ ],
+ "chat.container.readOnlyFolderOutsideBanner": [
+  "{name}"
+ ],
+ "sessions.sidebar.work.menu.takeOverMany": [
+  "{count}"
+ ],
+ "sessions.operatorChildren.done.descriptionMany": [
+  "{count}"
+ ],
+ "chat.emptyState.leadDraftTitleWithProject": [
+  "{project}"
+ ],
+ "chat.leadDigest.needsYouMany": [
+  "{count}"
+ ],
+ "chat.leadDigest.question.from": [
+  "{session}"
+ ],
+ "chat.leadDigest.track.waitingFor": [
+  "{what}"
+ ],
+ "chat.leadDigest.track.elapsed": [
+  "{elapsed}"
+ ],
+ "chat.leadDigest.track.elapsedOf": [
+  "{elapsed}",
+  "{minutes}"
+ ],
+ "chat.leadDigest.summary.asksYou": [
+  "{count}"
+ ],
+ "chat.leadDigest.summary.working": [
+  "{count}"
+ ],
+ "chat.leadDigest.summary.waiting": [
+  "{count}"
+ ],
+ "chat.leadDigest.summary.needsLead": [
+  "{count}"
+ ],
+ "chat.leadDigest.summary.failed": [
+  "{count}"
+ ],
+ "chat.leadDigest.summary.done": [
+  "{count}"
+ ],
+ "chat.message.context.leadReturn": [
+  "{count}",
+  "{duration}"
+ ],
+ "chat.message.context.leadReturnAtLeast": [
+  "{count}",
+  "{duration}"
+ ],
+ "sessions.sidebar.session.menu.handToNamedLead": [
+  "{title}"
+ ],
+ "chat.sessionNotice.leadAnswer": [
+  "{answer}",
+  "{question}"
+ ],
+ "chat.sessionNotice.leadHandover": [
+  "{title}"
+ ],
+ "sessions.scheduledTasks.dialog.runsOn.device": [
+  "{device}"
+ ],
+ "chat.draftAttachmentNote.tooLarge": [
+  "{file}"
+ ],
+ "chat.draftAttachmentNote.machineBound": [
+  "{file}"
+ ],
+ "search.omni.searchIn.trigger": [
+  "{value}"
+ ],
+ "search.omni.result.authorPrefix": [
+  "{author}"
+ ],
+ "search.omni.result.moreMatchesCount": [
+  "{count}"
+ ],
+ "search.omni.result.showArchived": [
+  "{count}"
+ ],
+ "search.omni.result.moreMatchesAria": [
+  "{title}"
+ ],
+ "overview.heavyRunSlots": [
+  "{total}",
+  "{used}"
+ ],
+ "overview.count.waitingMany": [
+  "{count}"
+ ],
+ "overview.count.runningMany": [
+  "{count}"
+ ],
+ "overview.count.doneMany": [
+  "{count}"
+ ],
+ "overview.count.workingMany": [
+  "{count}"
+ ],
+ "overview.count.stalledMany": [
+  "{count}"
+ ],
+ "overview.count.cleanupMany": [
+  "{count}"
+ ],
+ "overview.action.removeAllCount": [
+  "{count}"
+ ],
+ "overview.reviews.summary": [
+  "{count}"
+ ],
+ "overview.losses.uncommittedMany": [
+  "{count}"
+ ],
+ "overview.action.removeHintNoSessions": [
+  "{name}"
+ ],
+ "overview.action.removeHintOne": [
+  "{name}"
+ ],
+ "overview.action.removeHintMany": [
+  "{count}",
+  "{name}"
+ ],
+ "overview.bulk.leftOut": [
+  "{count}"
+ ],
+ "overview.bulkDone.titleMany": [
+  "{count}"
+ ],
+ "overview.bulkRemove.titleMany": [
+  "{count}"
+ ],
+ "overview.removeRisky.title": [
+  "{name}"
+ ],
+ "overview.toast.doneFailed": [
+  "{title}"
+ ],
+ "overview.toast.removed": [
+  "{name}"
+ ],
+ "overview.toast.busy": [
+  "{name}"
+ ],
+ "overview.toast.changed": [
+  "{name}"
+ ],
+ "overview.toast.inUse": [
+  "{name}"
+ ],
+ "overview.toast.unknown": [
+  "{name}"
+ ],
+ "overview.toast.removeFailed": [
+  "{name}"
+ ],
+ "contextPanel.browser.spaceTunnelFailedHint": [
+  "{url}"
+ ],
+ "contextPanel.browser.spaceLoopback.title": [
+  "{url}"
+ ],
+ "spaces.draft.modelNeedsKeyAgain": [
+  "{provider}"
+ ],
+ "spaces.draft.modelNotGranted": [
+  "{provider}"
+ ],
+ "spaces.modelPicker.giveAgain": [
+  "{provider}"
+ ],
+ "spaces.modelPicker.modelRefused": [
+  "{model}"
+ ],
+ "spaces.create.access.sourceAria": [
+  "{provider}"
+ ],
+ "spaces.create.access.loginOnly": [
+  "{name}"
+ ],
+ "spaces.create.place.keysOnMachine": [
+  "{machine}"
+ ],
+ "spaces.create.start.filesPlural": [
+  "{count}"
+ ],
+ "spaces.create.network.removeDomain": [
+  "{domain}"
+ ],
+ "spaces.create.access.envNameAria": [
+  "{provider}"
+ ],
+ "spaces.create.access.storedIsLogin": [
+  "{name}"
+ ],
+ "spaces.create.access.storedIsLoginLocked": [
+  "{name}"
+ ],
+ "spaces.create.access.login": [
+  "{name}"
+ ],
+ "spaces.create.access.keyAria": [
+  "{provider}"
+ ],
+ "spaces.create.access.customLoopbackOnMachine": [
+  "{machine}"
+ ],
+ "spaces.group.failed": [
+  "{reason}"
+ ],
+ "spaces.group.removeFailed": [
+  "{reason}"
+ ],
+ "spaces.group.accessMissing": [
+  "{provider}",
+  "{reason}"
+ ],
+ "spaces.group.access.needsAgain": [
+  "{provider}"
+ ],
+ "spaces.group.access.loginNeedsAgain": [
+  "{name}"
+ ],
+ "spaces.group.state.unreachableMachine": [
+  "{machine}"
+ ],
+ "spaces.group.actionFailed.start": [
+  "{reason}"
+ ],
+ "spaces.group.actionFailed.stop": [
+  "{reason}"
+ ],
+ "spaces.group.actionFailed.restart": [
+  "{reason}"
+ ],
+ "spaces.group.actionFailed.restartOpenCode": [
+  "{reason}"
+ ],
+ "spaces.group.actionFailed.remove": [
+  "{reason}"
+ ],
+ "spaces.actions.menuAria": [
+  "{label}"
+ ],
+ "spaces.apply.summary.single": [
+  "{size}"
+ ],
+ "spaces.apply.summary.plural": [
+  "{count}",
+  "{size}"
+ ],
+ "spaces.apply.morePaths": [
+  "{count}"
+ ],
+ "spaces.apply.changes.sinceLastPlural": [
+  "{count}"
+ ],
+ "spaces.apply.refused.ignoredInTheWay": [
+  "{path}"
+ ],
+ "spaces.apply.refused.nameNotAllowed": [
+  "{path}"
+ ],
+ "spaces.apply.refused.caseOnlyRename": [
+  "{other}",
+  "{path}"
+ ],
+ "spaces.apply.done.branch": [
+  "{branch}"
+ ],
+ "spaces.apply.done.changesPlural": [
+  "{count}"
+ ],
+ "spaces.access.title": [
+  "{name}"
+ ],
+ "spaces.access.model.grantedFromEnv": [
+  "{name}"
+ ],
+ "spaces.access.model.grantedLogin": [
+  "{name}"
+ ],
+ "spaces.access.model.loginNeedsAgain": [
+  "{name}"
+ ],
+ "spaces.access.model.loginExpired": [
+  "{name}"
+ ],
+ "spaces.access.model.loginSignedOut": [
+  "{name}"
+ ],
+ "spaces.access.blocked.since": [
+  "{time}"
+ ],
+ "spaces.access.blocked.empty": [
+  "{time}"
+ ],
+ "spaces.access.blocked.countSingle": [
+  "{time}"
+ ],
+ "spaces.access.blocked.countPlural": [
+  "{count}",
+  "{time}"
+ ],
+ "spaces.access.reason.port": [
+  "{port}"
+ ],
+ "spaces.failure.dockerNotRunningOn": [
+  "{machine}"
+ ],
+ "spaces.failure.dockerMissingOn": [
+  "{machine}"
+ ],
+ "spaces.failure.loginNotFound": [
+  "{name}"
+ ],
+ "spaces.failure.loginExpired": [
+  "{name}"
+ ],
+ "spaces.failure.loginNotSupported": [
+  "{name}"
+ ],
+ "spaces.setup.memory.colima": [
+  "{size}"
+ ],
+ "spaces.setup.memory.desktop": [
+  "{size}"
+ ],
+ "spaces.setup.memory.other": [
+  "{size}"
+ ],
+ "spaces.failure.unexpected": [
+  "{message}"
+ ],
+ "settings.openchamber.spaces.turnOff.stopsPlural": [
+  "{count}"
+ ],
+ "settings.openchamber.spaces.switchFailed": [
+  "{reason}"
+ ],
+ "spaces.group.actionFailed.setup": [
+  "{reason}"
+ ],
+ "spaces.group.setup.running": [
+  "{command}",
+  "{current}",
+  "{total}"
+ ],
+ "spaces.group.setup.failed": [
+  "{command}"
+ ],
+ "spaces.group.setup.timedOut": [
+  "{command}"
+ ],
+ "spaces.setup.output.description": [
+  "{name}"
+ ],
+ "spaces.setup.output.notFound": [
+  "{name}",
+  "{program}"
+ ],
+ "spaces.setup.output.command": [
+  "{current}",
+  "{total}"
+ ],
+ "spaces.setup.output.readFailed": [
+  "{reason}"
+ ],
+ "spaces.sharedTrust.description": [
+  "{path}"
+ ],
+ "spaces.page.title": [
+  "{project}"
+ ],
+ "spaces.page.loadFailed": [
+  "{reason}"
+ ],
+ "settings.openchamber.spaces.places.readFailed": [
+  "{reason}"
+ ],
+ "settings.openchamber.spaces.places.lastSeenPlural": [
+  "{count}"
+ ],
+ "settings.openchamber.spaces.places.dockerRunning": [
+  "{version}"
+ ],
+ "settings.openchamber.spaces.places.dockerRunningColima": [
+  "{version}"
+ ],
+ "settings.openchamber.spaces.places.dockerRunningDesktop": [
+  "{version}"
+ ],
+ "settings.openchamber.spaces.places.spaceCount": [
+  "{running}",
+  "{stopped}"
+ ],
+ "settings.openchamber.spaces.places.disk.total": [
+  "{size}"
+ ],
+ "settings.openchamber.spaces.places.cleanUp.freeUp": [
+  "{size}"
+ ],
+ "settings.openchamber.spaces.places.disk.readFailed": [
+  "{reason}"
+ ],
+ "settings.openchamber.spaces.places.cleanUp.frees": [
+  "{size}"
+ ],
+ "settings.openchamber.spaces.places.cleanUp.freed": [
+  "{size}"
+ ],
+ "settings.openchamber.spaces.places.cleanUp.failed": [
+  "{reason}"
+ ],
+ "spaces.close.stoppedSingle": [
+  "{project}"
+ ],
+ "spaces.close.stoppedPlural": [
+  "{count}",
+  "{project}"
+ ],
+ "sourceBoard.references.open": [
+  "{reference}"
+ ],
+ "sourceBoard.reply.toast.threadStarted": [
+  "{reference}"
+ ],
+ "sourceBoard.thread.toast.replyFailed": [
+  "{reference}"
+ ],
+ "sourceBoard.thread.toast.resolveFailed": [
+  "{reference}"
+ ],
+ "sourceBoard.thread.toast.unresolveFailed": [
+  "{reference}"
+ ],
+ "sourceBoard.across.note.other": [
+  "{count}"
+ ],
+ "sourceBoard.across.reason.unsupportedProvider": [
+  "{provider}"
+ ],
+ "sourceBoard.across.reason.noRepo": [
+  "{provider}"
+ ],
+ "sourceBoard.across.reason.disconnected": [
+  "{provider}"
+ ],
+ "sourceBoard.across.reason.invalidAccount": [
+  "{provider}"
+ ],
+ "sourceBoard.list.repository.pullRequest": [
+  "{provider}"
+ ],
+ "sourceBoard.list.repository.mergeRequest": [
+  "{provider}"
+ ],
+ "sourceBoard.list.repository.change": [
+  "{provider}"
+ ],
+ "sourceBoard.list.tracker": [
+  "{provider}"
+ ],
+ "sourceBoard.merge.confirmTitle.pullRequest": [
+  "{reference}"
+ ],
+ "sourceBoard.merge.confirmTitle.mergeRequest": [
+  "{reference}"
+ ],
+ "sourceBoard.merge.confirmTitle.change": [
+  "{reference}"
+ ],
+ "sourceBoard.merge.method.merge": [
+  "{base}"
+ ],
+ "sourceBoard.merge.method.squash": [
+  "{base}"
+ ],
+ "sourceBoard.merge.method.submit": [
+  "{base}"
+ ],
+ "sourceBoard.merge.method.rebase": [
+  "{base}"
+ ],
+ "sourceBoard.toast.merged": [
+  "{reference}"
+ ],
+ "sourceBoard.toast.notMerged": [
+  "{reference}"
+ ],
+ "sourceBoard.toast.mergeFailed": [
+  "{reference}"
+ ],
+ "sourceBoard.toast.markedReady": [
+  "{reference}"
+ ],
+ "sourceBoard.toast.markReadyFailed": [
+  "{reference}"
+ ],
+ "sourceBoard.toast.markedDraft": [
+  "{reference}"
+ ],
+ "sourceBoard.toast.markDraftFailed": [
+  "{reference}"
+ ],
+ "sourceBoard.error.attachFailed": [
+  "{item}"
+ ],
+ "sourceBoard.tracker.statusAria": [
+  "{status}"
+ ],
+ "sourceBoard.reply.commentShortcut": [
+  "{shortcut}"
+ ],
+ "sourceBoard.reply.toast.commented": [
+  "{reference}"
+ ],
+ "sourceBoard.reply.toast.commentFailed": [
+  "{reference}"
+ ],
+ "sourceBoard.reply.toast.approved": [
+  "{reference}"
+ ],
+ "sourceBoard.reply.toast.changesRequested": [
+  "{reference}"
+ ],
+ "sourceBoard.reply.toast.reviewFailed": [
+  "{reference}"
+ ],
+ "sourceBoard.rebase.confirmTitle": [
+  "{base}",
+  "{reference}"
+ ],
+ "sourceBoard.actions.branchUpdated": [
+  "{reference}"
+ ],
+ "sourceBoard.actions.rebased": [
+  "{reference}"
+ ],
+ "sourceBoard.actions.branchUpdateFailed": [
+  "{reference}"
+ ],
+ "sourceBoard.actions.rebaseFailed": [
+  "{reference}"
+ ],
+ "sourceBoard.base.failed": [
+  "{reference}"
+ ],
+ "sourceBoard.assignees.saveFailed": [
+  "{reference}"
+ ],
+ "sourceBoard.toast.closed": [
+  "{reference}"
+ ],
+ "sourceBoard.toast.reopened": [
+  "{reference}"
+ ],
+ "sourceBoard.toast.closeFailed": [
+  "{reference}"
+ ],
+ "sourceBoard.toast.reopenFailed": [
+  "{reference}"
+ ],
+ "sourceBoard.toast.labelsFailed": [
+  "{reference}"
+ ],
+ "sourceBoard.toast.reviewersFailed": [
+  "{reference}"
+ ],
+ "sourceBoard.checks.title": [
+  "{reference}"
+ ],
+ "sourceBoard.checks.loadFailed": [
+  "{error}"
+ ],
+ "sourceBoard.list.toggleAria": [
+  "{item}"
+ ],
+ "sourceBoard.merge.queuePosition": [
+  "{position}"
+ ],
+ "sourceBoard.toast.autoMerge": [
+  "{reference}"
+ ],
+ "sourceBoard.toast.mergeCancelled": [
+  "{reference}"
+ ],
+ "sourceBoard.toast.mergeCancelFailed": [
+  "{reference}"
+ ],
+ "stacks.preview.position": [
+  "{position}",
+  "{size}"
+ ],
+ "stacks.merge.alsoBelow.one": [
+  "{reference}"
+ ],
+ "stacks.merge.alsoBelow.other": [
+  "{count}",
+  "{references}"
+ ],
+ "stacks.toast.mergedWithBelow.one": [
+  "{reference}"
+ ],
+ "stacks.toast.mergedWithBelow.other": [
+  "{count}",
+  "{reference}"
+ ],
+ "stacks.create.stacksOn": [
+  "{reference}"
+ ],
+ "stacks.toast.createdNotStackedDescription": [
+  "{base}"
+ ],
+ "sourceBoard.toast.mergeQueued": [
+  "{reference}"
+ ],
+ "sourceBoard.toast.mergeRunning": [
+  "{reference}"
+ ],
+ "review.fileMark.one": [
+  "{count}"
+ ],
+ "review.fileMark.other": [
+  "{count}"
+ ],
+ "review.card.replies.one": [
+  "{count}"
+ ],
+ "review.card.replies.other": [
+  "{count}"
+ ],
+ "review.range.line": [
+  "{line}"
+ ],
+ "review.submit.buttonWithCount": [
+  "{count}"
+ ],
+ "review.submit.send.other": [
+  "{count}"
+ ],
+ "review.discard.message.one": [
+  "{count}"
+ ],
+ "review.discard.message.other": [
+  "{count}"
+ ],
+ "review.toast.submitted": [
+  "{reference}"
+ ],
+ "review.toast.addFailed": [
+  "{reference}"
+ ],
+ "review.toast.updateFailed": [
+  "{reference}"
+ ],
+ "review.toast.deleteFailed": [
+  "{reference}"
+ ],
+ "review.toast.submitFailed": [
+  "{reference}"
+ ],
+ "review.toast.discardFailed": [
+  "{reference}"
+ ],
+ "review.board.draft.one": [
+  "{count}"
+ ],
+ "review.board.draft.other": [
+  "{count}"
+ ],
+ "session.newWorktree.actions.startFromRepository.change": [
+  "{provider}"
+ ],
+ "gitView.change.actions.openOnProviderAria": [
+  "{provider}"
+ ],
+ "gitView.change.history.closed": [
+  "{number}"
+ ],
+ "gitView.change.history.merged": [
+  "{base}",
+  "{number}"
+ ],
+ "gitView.change.comparison.diffUnavailable": [
+  "{provider}"
+ ],
+ "gitView.change.walkthroughScope": [
+  "{number}"
+ ],
+ "sessions.mergedCleanup.toast.change.archivedTitle": [
+  "{number}"
+ ],
+ "sessions.mergedCleanup.toast.change.failedTitle": [
+  "{name}",
+  "{number}"
+ ],
+ "chat.message.context.changeComment": [
+  "{label}"
+ ],
+ "chat.message.context.changeCheck": [
+  "{label}"
+ ],
+ "chat.workStatus.change.countSingle": [
+  "{count}"
+ ],
+ "chat.workStatus.change.countPlural": [
+  "{count}"
+ ],
+ "sourceBoard.vote.valueAria": [
+  "{label}",
+  "{value}"
+ ],
+ "sourceBoard.vote.byUser": [
+  "{user}",
+  "{value}"
+ ],
+ "sourceBoard.vote.toast.voted": [
+  "{reference}"
+ ],
+ "sourceBoard.vote.toast.failed": [
+  "{reference}"
+ ],
+ "sourceBoard.submit.needs": [
+  "{requirements}"
+ ],
+ "sourceBoard.submit.alsoBelow.other": [
+  "{count}"
+ ],
+ "sourceBoard.submit.confirmTitleWithChain.one": [
+  "{reference}"
+ ],
+ "sourceBoard.submit.confirmTitleWithChain.other": [
+  "{count}",
+  "{reference}"
+ ],
+ "sourceBoard.toast.submitted": [
+  "{reference}"
+ ],
+ "sourceBoard.toast.notSubmitted": [
+  "{reference}"
+ ],
+ "sourceBoard.toast.submitFailed": [
+  "{reference}"
+ ],
+ "references.picker.preview.revision.number": [
+  "{number}"
+ ],
+ "references.picker.preview.revision.latest": [
+  "{number}"
+ ],
+ "references.picker.preview.topic": [
+  "{topic}"
+ ],
+ "gitView.change.push.uploadPatchset": [
+  "{number}"
+ ],
+ "gitView.change.changeId.missingMany": [
+  "{count}"
+ ],
+ "settings.sourceControl.field.username.info": [
+  "{provider}"
+ ],
+ "settings.sourceControl.field.httpPassword.info": [
+  "{provider}"
+ ],
+ "settings.sourceControl.field.httpPassword.rejected": [
+  "{provider}"
+ ],
+ "commandPalette.item.runProjectAction": [
+  "{name}"
+ ],
+ "commandPalette.item.stopProjectAction": [
+  "{name}"
+ ],
+ "settings.environment.editor.replaceAria": [
+  "{name}"
+ ],
+ "settings.environment.editor.newValueAria": [
+  "{name}"
+ ],
+ "settings.environment.editor.removeAria": [
+  "{name}"
+ ],
+ "settings.projects.environment.status.appliedPlural": [
+  "{count}"
+ ],
+ "settings.projects.environment.status.exitCode": [
+  "{code}"
+ ],
+ "settings.projects.repository.shared": [
+  "{projects}"
+ ],
+ "settings.providers.enterpriseManagedBy": [
+  "{organization}"
+ ],
+ "settings.providers.disabled.toast.disabled": [
+  "{provider}"
+ ],
+ "settings.providers.disabled.toast.enabled": [
+  "{provider}"
+ ],
+ "settings.providers.remove.confirm.title": [
+  "{provider}"
+ ],
+ "settings.providers.remove.toast.removed": [
+  "{provider}"
+ ],
+ "settings.providers.remove.toast.failed": [
+  "{provider}"
+ ],
+ "settings.providers.remove.toast.notInConfig": [
+  "{provider}"
+ ],
+ "settings.providers.grid.noMatches": [
+  "{query}"
+ ],
+ "settings.providers.card.models": [
+  "{count}"
+ ],
+ "settings.providers.card.status.accounts": [
+  "{count}"
+ ],
+ "settings.providers.page.configuredIn": [
+  "{sources}"
+ ],
+ "chat.limitFailover.toast.account": [
+  "{from}",
+  "{provider}",
+  "{to}"
+ ],
+ "chat.limitFailover.toast.accountBorrowed": [
+  "{from}",
+  "{provider}",
+  "{to}"
+ ],
+ "chat.limitFailover.toast.accountUnknown": [
+  "{provider}",
+  "{to}"
+ ],
+ "chat.limitFailover.toast.accountBorrowedUnknown": [
+  "{provider}",
+  "{to}"
+ ],
+ "chat.limitFailover.toast.model": [
+  "{fallback}",
+  "{model}"
+ ],
+ "settings.providers.accounts.useAria": [
+  "{account}"
+ ],
+ "settings.providers.accounts.menuAria": [
+  "{account}"
+ ],
+ "settings.providers.accounts.method.keyAdded": [
+  "{date}"
+ ],
+ "settings.providers.accounts.method.oauthAdded": [
+  "{date}"
+ ],
+ "settings.providers.accounts.method.externalAdded": [
+  "{date}"
+ ],
+ "settings.providers.accounts.signInAria": [
+  "{account}"
+ ],
+ "settings.providers.accounts.checkRenewAria": [
+  "{account}"
+ ],
+ "settings.providers.accounts.signInAgainFor": [
+  "{account}"
+ ],
+ "settings.providers.accounts.toast.switched": [
+  "{account}"
+ ],
+ "settings.mcp.grid.actionsAria": [
+  "{name}"
+ ],
+ "settings.mcp.grid.noMatches": [
+  "{query}"
+ ],
+ "settings.plugins.grid.actionsAria": [
+  "{name}"
+ ],
+ "settings.common.sidebar.noMatches": [
+  "{query}"
+ ],
+ "settings.plugins.grid.noMatches": [
+  "{query}"
+ ],
+ "integrationsCatalog.action.installNamed": [
+  "{name}"
+ ],
+ "integrationsCatalog.empty.noMatches": [
+  "{query}"
+ ],
+ "integrationsCatalog.install.success": [
+  "{name}"
+ ],
+ "integrationsCatalog.install.failed": [
+  "{name}"
+ ],
+ "integrationsCatalog.uninstall.title": [
+  "{name}"
+ ],
+ "integrationsCatalog.uninstall.description": [
+  "{name}"
+ ],
+ "integrationsCatalog.uninstall.success": [
+  "{name}"
+ ],
+ "integrationsCatalog.uninstall.failed": [
+  "{name}"
+ ],
+ "integrationsCatalog.uninstall.pluginDetail": [
+  "{spec}"
+ ],
+ "integrationsCatalog.uninstall.skillDetail": [
+  "{name}"
+ ],
+ "integrationsCatalog.uninstall.extensionDetail": [
+  "{name}"
+ ],
+ "integrationsCatalog.plugin.confirm.title": [
+  "{name}"
+ ],
+ "integrationsCatalog.plugin.confirm.description": [
+  "{spec}"
+ ],
+ "integrationsCatalog.plugin.confirm.license": [
+  "{license}"
+ ],
+ "diffFind.countAria": [
+  "{current}",
+  "{total}"
+ ],
+ "diffFind.failedCount": [
+  "{count}"
+ ],
+ "diffView.reviewed.progress": [
+  "{reviewed}",
+  "{total}"
+ ],
+ "walkthrough.stop.collapseAria": [
+  "{title}"
+ ],
+ "walkthrough.stop.expandAria": [
+  "{title}"
+ ],
+ "gitView.repositories.showFilesAria": [
+  "{name}"
+ ],
+ "gitView.repositories.hideFilesAria": [
+  "{name}"
+ ],
+ "gitView.repositories.changedFilesSingle": [
+  "{count}"
+ ],
+ "gitView.repositories.changedFilesPlural": [
+  "{count}"
+ ],
+ "gitView.repositories.moreWithoutChangesSingle": [
+  "{count}"
+ ],
+ "gitView.repositories.moreWithoutChangesPlural": [
+  "{count}"
+ ],
+ "gitView.repositories.withoutChangesSingle": [
+  "{count}"
+ ],
+ "gitView.repositories.withoutChangesPlural": [
+  "{count}"
+ ],
+ "gitView.repositories.resultIn": [
+  "{message}",
+  "{name}"
+ ],
+ "gitView.repositories.revertFileInDescription": [
+  "{name}",
+  "{path}"
+ ],
+ "gitView.repositories.revertAllIn": [
+  "{name}"
+ ],
+ "gitView.repositories.revertAllInDescriptionSingle": [
+  "{count}",
+  "{name}"
+ ],
+ "gitView.repositories.revertAllInDescriptionPlural": [
+  "{count}",
+  "{name}"
+ ],
+ "gitView.repositories.stageAllIn": [
+  "{name}"
+ ],
+ "gitView.commit.titleInRepository": [
+  "{name}"
+ ],
+ "usageStats.history.costAndEstimate": [
+  "{cost}",
+  "{estimate}"
+ ],
+ "usageStats.history.estimate": [
+  "{estimate}"
+ ],
+ "usageStats.history.syncFailed": [
+  "{error}"
+ ],
+ "usageStats.history.saved": [
+  "{time}"
+ ],
+ "usageStats.history.barLabel": [
+  "{date}",
+  "{value}"
+ ],
+ "usageStats.history.unpricedHint": [
+  "{tokens}"
+ ],
+ "usageStats.history.rowValue": [
+  "{cost}",
+  "{tokens}"
+ ],
+ "chat.exchange.earlier": [
+  "{count}"
+ ],
+ "chat.exchange.hiddenSteps": [
+  "{count}"
+ ],
+ "chat.exchange.subagentFinished": [
+  "{title}"
+ ],
+ "chat.exchange.subagentFailed": [
+  "{title}"
+ ],
+ "chat.exchange.subagentStopped": [
+  "{title}"
+ ],
+ "chat.activityGroup.step": [
+  "{count}"
+ ],
+ "chat.activityGroup.steps": [
+  "{count}"
+ ],
+ "chat.activityGroup.showEarlier": [
+  "{count}"
+ ],
+ "chat.workflow.report.completed": [
+  "{name}"
+ ],
+ "chat.workflow.report.failed": [
+  "{name}"
+ ],
+ "chat.workflow.report.stopped": [
+  "{name}"
+ ],
+ "chat.workflow.report.declined": [
+  "{name}"
+ ],
+ "chat.workStatus.workflow.openAgent": [
+  "{name}"
+ ],
+ "workflows.panel.summary.agents": [
+  "{done}",
+  "{total}"
+ ],
+ "workflows.panel.summary.tokens": [
+  "{tokens}"
+ ],
+ "workflows.panel.delete.title": [
+  "{name}"
+ ],
+ "workflows.panel.saved.runAria": [
+  "{name}"
+ ],
+ "workflows.panel.saved.confirmTitle": [
+  "{name}"
+ ],
+ "workflows.panel.triggers.switchAria": [
+  "{name}"
+ ],
+ "workflows.panel.triggers.cron": [
+  "{cron}"
+ ],
+ "workflows.panel.triggers.cronZone": [
+  "{cron}",
+  "{zone}"
+ ],
+ "workflows.panel.triggers.event": [
+  "{source}"
+ ],
+ "workflows.panel.triggers.next": [
+  "{time}"
+ ],
+ "workflows.panel.triggers.lastStarted": [
+  "{time}"
+ ],
+ "workflows.panel.triggers.lastSkipped": [
+  "{reason}",
+  "{time}"
+ ],
+ "workflows.panel.triggers.lastFailed": [
+  "{reason}",
+  "{time}"
+ ],
+ "workflows.panel.triggers.confirmTitle": [
+  "{name}"
+ ],
+ "workflows.panel.triggers.lastQueued": [
+  "{reason}",
+  "{time}"
+ ],
+ "chat.workStatus.workflow.openRun": [
+  "{name}"
+ ],
+ "workflows.panel.nav.showMore": [
+  "{count}"
+ ],
+ "workflows.panel.nav.noMatches": [
+  "{query}"
+ ],
+ "workflows.panel.progress.script": [
+  "{message}"
+ ],
+ "workflows.panel.live.count": [
+  "{count}",
+  "{total}"
+ ],
+ "workflows.panel.args.required": [
+  "{name}"
+ ],
+ "workflows.panel.args.number": [
+  "{name}"
+ ],
+ "workflows.panel.args.integer": [
+  "{name}"
+ ],
+ "workflows.panel.args.choice": [
+  "{name}"
+ ],
+ "workflows.panel.runDialog.againTitle": [
+  "{name}"
+ ],
+ "workflows.panel.runDialog.versionSame": [
+  "{path}"
+ ],
+ "workflows.panel.runDialog.versionChanged": [
+  "{path}"
+ ],
+ "workflows.panel.runDialog.versionMissing": [
+  "{path}"
+ ],
+ "workflows.panel.savedPage.phases": [
+  "{phases}"
+ ],
+ "workflows.panel.savedPage.args": [
+  "{names}"
+ ],
+ "workflows.panel.new.editTitle": [
+  "{name}"
+ ],
+ "workflows.panel.new.timezone": [
+  "{zone}"
+ ],
+ "workflows.panel.new.sessionEditTitle": [
+  "{name}"
+ ],
+ "workflows.panel.new.visibleEdit": [
+  "{name}"
+ ],
+ "workflows.panel.webhook.trigger": [
+  "{service}"
+ ],
+ "workflows.panel.webhook.triggerEvents": [
+  "{events}",
+  "{service}"
+ ],
+ "workflows.panel.webhook.warning": [
+  "{service}"
+ ],
+ "workflows.panel.webhook.warningReadOnly": [
+  "{service}"
+ ],
+ "workflows.panel.webhook.addressHint": [
+  "{service}"
+ ],
+ "workflows.panel.webhook.secretFromService": [
+  "{service}"
+ ],
+ "workflows.panel.webhook.relayError": [
+  "{error}"
+ ],
+ "workflows.panel.webhook.githubUpdate": [
+  "{repository}"
+ ],
+ "workflows.panel.webhook.githubDone": [
+  "{repository}"
+ ],
+ "workflows.panel.webhook.rotateTitle": [
+  "{name}"
+ ],
+ "workflows.panel.webhook.rotateMessageGitHub": [
+  "{repository}"
+ ],
+ "workflows.panel.webhook.log": [
+  "{count}"
+ ],
+ "chat.workStatus.subagent.activity.silent": [
+  "{time}"
+ ],
+ "chat.workStatus.subagent.contextAria": [
+  "{percent}"
+ ],
+ "subagents.panel.summary": [
+  "{done}",
+  "{total}"
+ ],
+ "chat.workStatus.guestView.pointNow": [
+  "{value}"
+ ],
+ "chat.workStatus.guestView.pointAgo": [
+  "{seconds}",
+  "{value}"
+ ],
+ "contextTooltips.diff.branchCompared": [
+  "{branch}"
+ ],
+ "contextTooltips.diff.commitShown": [
+  "{hash}"
+ ],
+ "contextTooltips.tracker.openOnHost": [
+  "{host}"
+ ],
+ "contextTooltips.tracker.mergeInto": [
+  "{branch}"
+ ],
+ "contextTooltips.tracker.submitTo": [
+  "{branch}"
+ ],
+ "contextTooltips.terminalBrowser.quickKeys.holdModifier": [
+  "{key}"
+ ],
+ "contextTooltips.terminalBrowser.quickKeys.releaseModifier": [
+  "{key}"
+ ],
+ "contextTooltips.chat.messageTime": [
+  "{time}"
+ ],
+ "quota.value.requests": [
+  "{count}"
+ ],
+ "quota.value.spent": [
+  "{spent}"
+ ],
+ "opencodeCompatibility.outdatedLocal": [
+  "{minimum}",
+  "{version}"
+ ],
+ "opencodeCompatibility.outdatedExternal": [
+  "{minimum}",
+  "{version}"
+ ],
+ "opencodeCompatibility.local": [
+  "{version}"
+ ],
+ "opencodeCompatibility.external": [
+  "{version}"
+ ],
+ "pullRequestComparison.diffUnavailable": [
+  "{provider}"
+ ],
+ "commitComparison.branchDividerSingle": [
+  "{base}",
+  "{branch}"
+ ],
+ "commitComparison.branchDividerPlural": [
+  "{base}",
+  "{branch}",
+  "{count}"
+ ],
+ "chat.liveActivity.changedFile": [
+  "{count}"
+ ],
+ "chat.liveActivity.changedFiles": [
+  "{count}"
+ ],
+ "chat.liveActivity.ranCommand": [
+  "{count}"
+ ],
+ "chat.liveActivity.ranCommands": [
+  "{count}"
+ ],
+ "chat.liveActivity.usedSubagent": [
+  "{count}"
+ ],
+ "chat.liveActivity.usedSubagents": [
+  "{count}"
+ ],
+ "gitView.publish.description": [
+  "{branch}"
+ ],
+ "chat.message.terminalContext": [
+  "{end}",
+  "{start}",
+  "{terminal}"
+ ],
+ "chat.message.context.codeComment": [
+  "{end}",
+  "{file}",
+  "{start}"
+ ],
+ "chat.message.context.codeCommentLine": [
+  "{file}",
+  "{line}"
+ ],
+ "chat.message.context.codeCommentFile": [
+  "{file}"
+ ],
+ "chat.message.context.fileQuote": [
+  "{file}"
+ ],
+ "chat.message.context.browserAnnotation": [
+  "{page}"
+ ],
+ "chat.message.context.prComment": [
+  "{label}"
+ ],
+ "chat.message.context.mrComment": [
+  "{label}"
+ ],
+ "chat.message.context.prCheck": [
+  "{label}"
+ ],
+ "chat.message.context.mrCheck": [
+  "{label}"
+ ],
+ "chat.chatInput.terminalContext": [
+  "{end}",
+  "{start}",
+  "{terminal}"
+ ],
+ "chat.chatInput.context.more": [
+  "{count}"
+ ],
+ "mobile.connect.notice.unreachable": [
+  "{label}"
+ ],
+ "mobile.connect.notice.relayLimit": [
+  "{label}"
+ ],
+ "mobile.connect.notice.authExpired": [
+  "{label}"
+ ],
+ "mobile.connect.welcome.scanHint": [
+  "{computer}",
+  "{phone}"
+ ],
+ "mobile.instances.actionsAria": [
+  "{label}"
+ ],
+ "mobile.instances.confirmDeleteAria": [
+  "{label}"
+ ],
+ "mobile.sessions.newChatCta": [
+  "{project}"
+ ],
+ "mobile.sessions.showArchived": [
+  "{count}"
+ ],
+ "mobile.sessions.editProjectAria": [
+  "{label}"
+ ],
+ "mobile.sessions.newSessionInProjectAria": [
+  "{label}"
+ ],
+ "mobile.sessions.dragHandleAria": [
+  "{label}"
+ ],
+ "mobile.sessions.moveUpAria": [
+  "{label}"
+ ],
+ "mobile.sessions.moveDownAria": [
+  "{label}"
+ ],
+ "mobile.sessions.removeProjectAria": [
+  "{label}"
+ ],
+ "mobile.sessions.confirmRemoveProjectAria": [
+  "{label}"
+ ],
+ "mobile.sessions.toast.projectRemoved": [
+  "{label}"
+ ],
+ "mobile.sessions.archiveSessionAria": [
+  "{title}"
+ ],
+ "mobile.sessions.cancelArchiveAria": [
+  "{title}"
+ ],
+ "mobile.sessions.renameSessionAria": [
+  "{title}"
+ ],
+ "mobile.sessions.deleteSessionAria": [
+  "{title}"
+ ],
+ "mobile.sessions.confirmDeleteSessionAria": [
+  "{title}"
+ ],
+ "mobile.projectEdit.deleteWorktreeAria": [
+  "{label}"
+ ],
+ "mobile.projectEdit.deleteWorktreeConfirm": [
+  "{name}"
+ ],
+ "mobile.projectEdit.deleteWorktreeArchiveNote": [
+  "{count}"
+ ],
+ "mobile.sessions.showMore": [
+  "{count}"
+ ],
+ "mobile.sessions.project.sessionsPlural": [
+  "{count}"
+ ],
+ "mobile.files.backToParentAria": [
+  "{name}"
+ ],
+ "mobile.changes.branchLabel": [
+  "{branch}"
+ ],
+ "sessions.scheduledTasks.dialog.actions.editAria": [
+  "{taskName}"
+ ],
+ "sessions.scheduledTasks.dialog.actions.deleteAria": [
+  "{taskName}"
+ ],
+ "sessions.scheduledTasks.dialog.schedule.daily": [
+  "{time}"
+ ],
+ "sessions.scheduledTasks.dialog.schedule.dailyWithTimezone": [
+  "{timezone}",
+  "{time}"
+ ],
+ "sessions.scheduledTasks.dialog.schedule.weekly": [
+  "{days}",
+  "{time}"
+ ],
+ "sessions.scheduledTasks.dialog.schedule.weeklyWithTimezone": [
+  "{days}",
+  "{timezone}",
+  "{time}"
+ ],
+ "sessions.scheduledTasks.dialog.schedule.once": [
+  "{date}",
+  "{time}"
+ ],
+ "sessions.scheduledTasks.dialog.schedule.onceWithTimezone": [
+  "{date}",
+  "{timezone}",
+  "{time}"
+ ],
+ "sessions.scheduledTasks.dialog.schedule.cron": [
+  "{cron}"
+ ],
+ "sessions.scheduledTasks.dialog.schedule.cronWithTimezone": [
+  "{cron}",
+  "{timezone}"
+ ],
+ "sessions.scheduledTasks.dialog.relativeTime.inMinutes": [
+  "{count}"
+ ],
+ "sessions.scheduledTasks.dialog.relativeTime.minutesAgo": [
+  "{count}"
+ ],
+ "sessions.scheduledTasks.dialog.relativeTime.inDuration": [
+  "{duration}"
+ ],
+ "sessions.scheduledTasks.dialog.relativeTime.durationAgo": [
+  "{duration}"
+ ],
+ "sessions.scheduledTasks.dialog.lastRun.isolatedBranch": [
+  "{branch}"
+ ],
+ "sessions.scheduledTasks.dialog.taskToggle.enableAria": [
+  "{taskName}"
+ ],
+ "sessions.scheduledTasks.dialog.taskToggle.pauseAria": [
+  "{taskName}"
+ ],
+ "sessions.scheduledTasks.dialog.loopFile.note": [
+  "{file}"
+ ],
+ "sessions.scheduledTasks.editor.target.subagentOf": [
+  "{parent}"
+ ],
+ "multirun.launcher.toast.partialFailure": [
+  "{failed}"
+ ],
+ "multirun.modelMultiSelect.validation.minOnly": [
+  "{min}"
+ ],
+ "multirun.modelMultiSelect.validation.minToMax": [
+  "{max}",
+  "{min}"
+ ],
+ "sessions.sidebar.header.search.matchCountSingle": [
+  "{count}"
+ ],
+ "sessions.sidebar.header.search.matchCountPlural": [
+  "{count}"
+ ],
+ "sessions.sidebar.project.selectAria": [
+  "{project}"
+ ],
+ "sessions.worktreesPage.title": [
+  "{project}"
+ ],
+ "sessions.archivePage.countSingle": [
+  "{count}"
+ ],
+ "sessions.archivePage.countPlural": [
+  "{count}"
+ ],
+ "sessions.archivePage.deleteProjectAria": [
+  "{label}"
+ ],
+ "sessions.archivePage.deleteSessionAria": [
+  "{title}"
+ ],
+ "sessions.archivePage.restoreSessionAria": [
+  "{title}"
+ ],
+ "header.sourceControl.connectedWithLogin": [
+  "{login}",
+  "{provider}"
+ ],
+ "header.sourceControl.connected": [
+  "{provider}"
+ ],
+ "header.sourceControl.avatarWithLogin": [
+  "{login}"
+ ],
+ "header.sourceControl.avatar": [
+  "{provider}"
+ ],
+ "header.sourceControl.accountsTitle": [
+  "{provider}"
+ ],
+ "sessions.sidebar.bulkActions.selectedCount": [
+  "{count}"
+ ],
+ "sessions.sidebar.bulkActions.deletedSingle": [
+  "{count}"
+ ],
+ "sessions.sidebar.bulkActions.deletedPlural": [
+  "{count}"
+ ],
+ "sessions.sidebar.bulkActions.failedDeleteSingle": [
+  "{count}"
+ ],
+ "sessions.sidebar.bulkActions.failedDeletePlural": [
+  "{count}"
+ ],
+ "sessions.sidebar.bulkActions.archivedSingle": [
+  "{count}"
+ ],
+ "sessions.sidebar.bulkActions.archivedPlural": [
+  "{count}"
+ ],
+ "sessions.sidebar.bulkActions.failedArchiveSingle": [
+  "{count}"
+ ],
+ "sessions.sidebar.bulkActions.failedArchivePlural": [
+  "{count}"
+ ],
+ "sessions.sidebar.bulkActions.restoredSingle": [
+  "{count}"
+ ],
+ "sessions.sidebar.bulkActions.restoredPlural": [
+  "{count}"
+ ],
+ "sessions.sidebar.bulkActions.failedRestoreSingle": [
+  "{count}"
+ ],
+ "sessions.sidebar.bulkActions.failedRestorePlural": [
+  "{count}"
+ ],
+ "chat.backgroundShells.count": [
+  "{count}"
+ ],
+ "chat.backgroundShells.stopAria": [
+  "{command}"
+ ],
+ "chat.backgroundShells.elapsed": [
+  "{duration}"
+ ],
+ "chat.backgroundWork.count": [
+  "{count}"
+ ],
+ "sessions.sidebar.session.export.skippedSubtaskSingle": [
+  "{count}"
+ ],
+ "sessions.sidebar.session.export.skippedSubtaskMany": [
+  "{count}"
+ ],
+ "sessions.sidebar.session.export.dialog.descriptionSingle": [
+  "{count}"
+ ],
+ "sessions.sidebar.session.export.dialog.descriptionMany": [
+  "{count}"
+ ],
+ "sessions.sidebar.session.status.activeFor": [
+  "{duration}"
+ ],
+ "sessions.sidebar.session.status.lastTurnDuration": [
+  "{duration}"
+ ],
+ "sessions.sidebar.dialogs.deleteSessions.singleDescription": [
+  "{count}"
+ ],
+ "sessions.sidebar.dialogs.deleteSessions.pluralDescription": [
+  "{count}"
+ ],
+ "sessions.sidebar.dialogs.archiveSessions.singleDescription": [
+  "{count}"
+ ],
+ "sessions.sidebar.dialogs.archiveSessions.pluralDescription": [
+  "{count}"
+ ],
+ "sessions.sidebar.dialogs.deleteResult.singleFailedToDelete": [
+  "{count}"
+ ],
+ "sessions.sidebar.dialogs.deleteResult.manyFailedToDelete": [
+  "{count}"
+ ],
+ "sessions.sidebar.dialogs.deleteResult.removedFromDate": [
+  "{dateLabel}"
+ ],
+ "sessions.sidebar.dialogs.worktreeDelete.descriptionOneLinked": [
+  "{count}"
+ ],
+ "sessions.sidebar.dialogs.worktreeDelete.descriptionManyLinked": [
+  "{count}"
+ ],
+ "sessions.sidebar.dialogs.sessionDelete.descriptionOneWithDate": [
+  "{dateLabel}"
+ ],
+ "sessions.sidebar.dialogs.sessionDelete.descriptionMany": [
+  "{count}"
+ ],
+ "sessions.sidebar.dialogs.sessionDelete.descriptionManyWithDate": [
+  "{count}",
+  "{dateLabel}"
+ ],
+ "sessions.sidebar.dialogs.sessionList.more": [
+  "{count}"
+ ],
+ "sessions.sidebar.session.rename.error": [
+  "{detail}"
+ ],
+ "sessions.sidebar.session.action.upstreamErrorWithRef": [
+  "{name}",
+  "{ref}",
+  "{status}"
+ ],
+ "sessions.sidebar.session.action.upstreamError": [
+  "{message}",
+  "{status}"
+ ],
+ "sessions.sidebar.group.pr.checksPassed": [
+  "{success}",
+  "{total}"
+ ],
+ "sessions.sidebar.group.pr.failingCount": [
+  "{count}"
+ ],
+ "sessions.sidebar.group.pr.pendingCount": [
+  "{count}"
+ ],
+ "sessions.sidebar.group.pr.mergeState": [
+  "{state}"
+ ],
+ "sessions.sidebar.group.showMoreSingle": [
+  "{count}"
+ ],
+ "sessions.sidebar.group.showMorePlural": [
+  "{count}"
+ ],
+ "sessions.sidebar.group.expandAria": [
+  "{label}"
+ ],
+ "sessions.sidebar.group.collapseAria": [
+  "{label}"
+ ],
+ "sessions.sidebar.group.actions.deleteArchivedInGroupAria": [
+  "{label}"
+ ],
+ "sessions.sidebar.group.actions.newDraftInGroupAria": [
+  "{label}"
+ ],
+ "sessions.sidebar.grouping.projectRootWithBranch": [
+  "{branch}"
+ ],
+ "sessions.sidebar.folderItem.expandAria": [
+  "{folderName}"
+ ],
+ "sessions.sidebar.folderItem.collapseAria": [
+  "{folderName}"
+ ],
+ "sessions.sidebar.folderItem.newSessionAria": [
+  "{folderName}"
+ ],
+ "sessions.sidebar.folderItem.draftDestination": [
+  "{folderName}"
+ ],
+ "sessions.sidebar.folderItem.newSubfolderAria": [
+  "{folderName}"
+ ],
+ "sessions.sidebar.folderItem.renameAria": [
+  "{folderName}"
+ ],
+ "sessions.sidebar.folderItem.deleteArchivedInFolderAria": [
+  "{folderName}"
+ ],
+ "sessions.sidebar.folderItem.deleteFolderAria": [
+  "{folderName}"
+ ],
+ "sessions.sidebar.sessionDialogs.worktree.removingTitle": [
+  "{name}"
+ ],
+ "sessions.mergedCleanup.toast.failedTitle": [
+  "{name}",
+  "{number}"
+ ],
+ "sessions.mergedCleanup.toast.mr.failedTitle": [
+  "{name}",
+  "{number}"
+ ],
+ "sessions.sidebar.session.restore.relocatedDescription": [
+  "{project}"
+ ],
+ "gitView.branch.branchToMergeInto": [
+  "{branch}"
+ ],
+ "gitView.changes.collapseDirectoryAria": [
+  "{path}"
+ ],
+ "gitView.changes.expandDirectoryAria": [
+  "{path}"
+ ],
+ "gitView.changes.revertAllDescriptionPlural": [
+  "{count}"
+ ],
+ "gitView.changes.revertAllDescriptionSingle": [
+  "{count}"
+ ],
+ "gitView.changes.revertDirectoryAria": [
+  "{path}"
+ ],
+ "gitView.changes.revertDirectoryDescriptionPlural": [
+  "{count}",
+  "{path}"
+ ],
+ "gitView.changes.revertDirectoryDescriptionSingle": [
+  "{count}",
+  "{path}"
+ ],
+ "gitView.changes.revertFileAria": [
+  "{path}"
+ ],
+ "gitView.changes.selectFileAria": [
+  "{path}"
+ ],
+ "gitView.changes.stageDirectoryAria": [
+  "{path}"
+ ],
+ "gitView.changes.stageFileAria": [
+  "{path}"
+ ],
+ "gitView.changes.toggleDirectorySelectionAria": [
+  "{path}"
+ ],
+ "gitView.changes.unstageDirectoryAria": [
+  "{path}"
+ ],
+ "gitView.changes.unstageFileAria": [
+  "{path}"
+ ],
+ "gitView.branch.unpushedPlural": [
+  "{count}"
+ ],
+ "gitView.dirtySwitch.descriptionSingle": [
+  "{branch}"
+ ],
+ "gitView.dirtySwitch.descriptionPlural": [
+  "{branch}",
+  "{count}"
+ ],
+ "gitView.dirtySwitch.committedNotPushed": [
+  "{branch}"
+ ],
+ "gitView.conflict.abortOperation": [
+  "{operation}"
+ ],
+ "gitView.conflict.detectedDescription": [
+  "{operation}"
+ ],
+ "gitView.conflict.detectedTitle": [
+  "{operation}"
+ ],
+ "gitView.conflict.errorLoadingDetails": [
+  "{message}"
+ ],
+ "gitView.empty.pullBehindPlural": [
+  "{count}"
+ ],
+ "gitView.empty.pullBehindSingle": [
+  "{count}"
+ ],
+ "gitView.identity.unavailableHost": [
+  "{host}"
+ ],
+ "gitView.header.openRepository": [
+  "{provider}"
+ ],
+ "gitView.header.removeRemoteAria": [
+  "{name}"
+ ],
+ "gitView.header.removeRemoteTitle": [
+  "{name}"
+ ],
+ "gitView.header.upstreamTooltip": [
+  "{target}"
+ ],
+ "gitView.header.upstreamTooltipTracking": [
+  "{target}",
+  "{tracking}"
+ ],
+ "gitView.history.actions.conflictToastDescription": [
+  "{files}"
+ ],
+ "gitView.history.largeDiffTitle": [
+  "{count}"
+ ],
+ "gitView.integrate.commitsMovedDescriptionPlural": [
+  "{branch}",
+  "{count}"
+ ],
+ "gitView.integrate.commitsMovedDescriptionSingle": [
+  "{branch}",
+  "{count}"
+ ],
+ "gitView.operation.inProgressTitle": [
+  "{operation}"
+ ],
+ "gitView.operation.inProgressTitleManyConflicts": [
+  "{count}",
+  "{operation}"
+ ],
+ "gitView.operation.inProgressTitleOneConflict": [
+  "{count}",
+  "{operation}"
+ ],
+ "gitView.operation.mergeInProgressWithHead": [
+  "{head}"
+ ],
+ "gitView.operation.mergingMessage": [
+  "{message}"
+ ],
+ "gitView.operation.rebasingOnto": [
+  "{headName}",
+  "{onto}"
+ ],
+ "gitView.stash.confirmButton": [
+  "{operation}"
+ ],
+ "gitView.stash.description": [
+  "{operation}"
+ ],
+ "gitView.stash.restoreAfterOperation": [
+  "{operation}"
+ ],
+ "gitView.stashes.actions.stashCurrentWithCount": [
+  "{count}"
+ ],
+ "gitView.stashes.confirm.drop": [
+  "{name}"
+ ],
+ "gitView.stashes.fileCount": [
+  "{count}"
+ ],
+ "gitView.stashes.itemNumber": [
+  "{number}"
+ ],
+ "gitView.sync.fetchFromRemote": [
+  "{name}"
+ ],
+ "gitView.sync.pullTooltipBehind": [
+  "{count}"
+ ],
+ "gitView.sync.pushTooltipAhead": [
+  "{count}"
+ ],
+ "gitView.sync.syncChangesTooltip": [
+  "{ahead}",
+  "{behind}"
+ ],
+ "gitView.sync.syncChangesWithCounts": [
+  "{ahead}",
+  "{behind}"
+ ],
+ "gitView.sync.syncCounts": [
+  "{ahead}",
+  "{behind}"
+ ],
+ "gitView.pr.actions.openOnProvider": [
+  "{provider}"
+ ],
+ "gitView.pr.actions.openOnProviderAria": [
+  "{provider}"
+ ],
+ "gitView.pr.checks.failedAnnotationsShown": [
+  "{shown}",
+  "{total}"
+ ],
+ "gitView.pr.providerNotConnected": [
+  "{provider}"
+ ],
+ "gitView.pr.history.merged": [
+  "{base}",
+  "{number}"
+ ],
+ "gitView.pr.history.closed": [
+  "{number}"
+ ],
+ "gitView.toast.appliedIdentity": [
+  "{name}"
+ ],
+ "gitView.toast.cannotCheckout": [
+  "{reason}"
+ ],
+ "gitView.toast.cannotCreateBranch": [
+  "{reason}"
+ ],
+ "gitView.toast.cannotRenameBranch": [
+  "{reason}"
+ ],
+ "gitView.toast.checkedOut": [
+  "{name}"
+ ],
+ "gitView.toast.checkoutFailed": [
+  "{name}"
+ ],
+ "gitView.toast.createdBranch": [
+  "{name}"
+ ],
+ "gitView.toast.fetchedFromRemote": [
+  "{name}"
+ ],
+ "gitView.toast.pulledFromRemote": [
+  "{name}"
+ ],
+ "gitView.toast.mergedIntoBranch": [
+  "{branch}",
+  "{currentBranch}"
+ ],
+ "gitView.toast.pushedToUpstream": [
+  "{name}"
+ ],
+ "gitView.toast.rebasedOntoBranch": [
+  "{branch}",
+  "{currentBranch}"
+ ],
+ "gitView.toast.removedRemote": [
+  "{name}"
+ ],
+ "gitView.toast.renameBranchFailed": [
+  "{newName}",
+  "{oldName}"
+ ],
+ "gitView.toast.renamedBranch": [
+  "{newName}",
+  "{oldName}"
+ ],
+ "gitView.toast.revertedFile": [
+  "{path}"
+ ],
+ "gitView.toast.revertedFilesPlural": [
+  "{count}"
+ ],
+ "gitView.toast.revertedFilesSingle": [
+  "{count}"
+ ],
+ "gitView.toast.revertedSomePlural": [
+  "{failed}",
+  "{success}"
+ ],
+ "gitView.toast.revertedSomeSingle": [
+  "{failed}",
+  "{success}"
+ ],
+ "gitView.toast.syncActionFailed": [
+  "{action}"
+ ],
+ "gitView.pr.unpushed.many": [
+  "{count}"
+ ],
+ "gitView.mr.actions.openOnProviderAria": [
+  "{provider}"
+ ],
+ "gitView.mr.history.closed": [
+  "{number}"
+ ],
+ "gitView.mr.history.merged": [
+  "{base}",
+  "{number}"
+ ],
+ "gitView.mr.comparison.diffUnavailable": [
+  "{provider}"
+ ],
+ "gitView.mr.walkthroughScope": [
+  "{number}"
+ ],
+ "contextRail.configure.reorder": [
+  "{label}"
+ ],
+ "contextRail.configure.position": [
+  "{count}",
+  "{label}",
+  "{position}"
+ ],
+ "contextRail.surface.git.changesCountAriaSingle": [
+  "{count}",
+  "{label}"
+ ],
+ "contextRail.surface.git.changesCountAriaPlural": [
+  "{count}",
+  "{label}"
+ ],
+ "contextRail.surface.git.changesCountTooltipSingle": [
+  "{count}"
+ ],
+ "contextRail.surface.git.changesCountTooltipPlural": [
+  "{count}"
+ ],
+ "walkthrough.missing.language": [
+  "{requested}",
+  "{shown}"
+ ],
+ "walkthrough.missing.model": [
+  "{model}"
+ ],
+ "walkthrough.scope.pullRequest": [
+  "{number}"
+ ],
+ "walkthrough.stale.banner": [
+  "{count}"
+ ],
+ "walkthrough.stop.stalePartial": [
+  "{count}"
+ ],
+ "walkthrough.uncovered.title": [
+  "{count}"
+ ],
+ "walkthrough.toc.moreFiles": [
+  "{count}"
+ ],
+ "walkthrough.toc.uncovered": [
+  "{count}"
+ ],
+ "walkthrough.blocked.contextTooSmall.description": [
+  "{available}",
+  "{model}",
+  "{required}"
+ ],
+ "walkthrough.blocked.contextTooSmall.descriptionRefused": [
+  "{model}"
+ ],
+ "walkthrough.blocked.structuredOutput.description": [
+  "{model}"
+ ],
+ "walkthrough.blocked.outputExhausted.description": [
+  "{model}"
+ ],
+ "walkthrough.blocked.contextTooSmall.descriptionUnknownModel": [
+  "{available}",
+  "{required}"
+ ],
+ "contextPanel.browser.remoteLoopback.title": [
+  "{url}"
+ ],
+ "contextPanel.browser.tunnelFailedHint": [
+  "{url}"
+ ],
+ "contextPanel.tab.closeTabAria": [
+  "{label}"
+ ],
+ "contextPanel.actions.backToPanel": [
+  "{panel}"
+ ],
+ "contextPanel.iframe.sessionChatTitle": [
+  "{sessionID}"
+ ],
+ "sidebarFilesTree.toast.uploadFailedTooLarge": [
+  "{limit}",
+  "{name}"
+ ],
+ "sidebarFilesTree.toast.uploadFailedPermission": [
+  "{name}"
+ ],
+ "sidebarFilesTree.toast.uploadFailedOutsideWorkspace": [
+  "{name}"
+ ],
+ "sidebarFilesTree.toast.uploadFailedFolderMissing": [
+  "{name}"
+ ],
+ "sidebarFilesTree.toast.uploadFailedUnknown": [
+  "{name}"
+ ],
+ "sidebarFilesTree.toast.uploadFailedAndMoreSingle": [
+  "{count}"
+ ],
+ "sidebarFilesTree.toast.uploadFailedAndMorePlural": [
+  "{count}"
+ ],
+ "sidebarFilesTree.drop.target": [
+  "{path}"
+ ],
+ "sidebarFilesTree.drop.uploading": [
+  "{path}"
+ ],
+ "sidebarFilesTree.drop.moveTarget": [
+  "{path}"
+ ],
+ "sidebarFilesTree.dialog.uploadConflicts.description": [
+  "{path}"
+ ],
+ "sidebarFilesTree.toast.nameTaken": [
+  "{folder}",
+  "{name}"
+ ],
+ "sidebarFilesTree.dialog.createFile.description": [
+  "{path}"
+ ],
+ "sidebarFilesTree.dialog.createFolder.description": [
+  "{path}"
+ ],
+ "sidebarFilesTree.dialog.rename.description": [
+  "{name}"
+ ],
+ "sidebarFilesTree.dialog.delete.description": [
+  "{name}"
+ ],
+ "sidebarFilesTree.dialog.move.description": [
+  "{folder}",
+  "{name}"
+ ],
+ "filesView.dialog.createFile.description": [
+  "{path}"
+ ],
+ "filesView.dialog.createFolder.description": [
+  "{path}"
+ ],
+ "filesView.dialog.rename.description": [
+  "{name}"
+ ],
+ "filesView.dialog.delete.description": [
+  "{name}"
+ ],
+ "filesView.editor.saveNowTitle": [
+  "{shortcut}"
+ ],
+ "filesView.editor.saveNowManualTitle": [
+  "{shortcut}"
+ ],
+ "filesView.preview.find.countAria": [
+  "{current}",
+  "{total}"
+ ],
+ "filesView.toast.openInAppFailed": [
+  "{app}"
+ ],
+ "filesView.editor.copyFilePathTitle": [
+  "{path}"
+ ],
+ "filesView.warning.largeFilePreviewLimited": [
+  "{sizeKb}"
+ ],
+ "filesView.fileEditor.snapshotFailed": [
+  "{editor}"
+ ],
+ "filesView.fileEditor.unsupported": [
+  "{editor}"
+ ],
+ "filesView.fileEditor.tooLarge": [
+  "{editor}"
+ ],
+ "contextUsage.tooltip.usedTokens": [
+  "{tokens}"
+ ],
+ "contextUsage.tooltip.contextLimit": [
+  "{tokens}"
+ ],
+ "contextUsage.tooltip.outputLimit": [
+  "{tokens}"
+ ],
+ "contextUsage.tooltip.cost": [
+  "{cost}"
+ ],
+ "contextSidebar.context.percentUsed": [
+  "{percent}"
+ ],
+ "planView.error.writePlanFileFailed": [
+  "{status}"
+ ],
+ "diffView.change.renamedFrom": [
+  "{from}"
+ ],
+ "diffView.image.originalAlt": [
+  "{path}"
+ ],
+ "diffView.image.modifiedAlt": [
+  "{path}"
+ ],
+ "diffView.fileTree.collapseDirectoryAria": [
+  "{path}"
+ ],
+ "diffView.fileTree.expandDirectoryAria": [
+  "{path}"
+ ],
+ "diffView.submodule.commitChanged": [
+  "{from}",
+  "{to}"
+ ],
+ "diffView.submodule.commitUnchanged": [
+  "{commit}"
+ ],
+ "diffView.submodule.added": [
+  "{commit}"
+ ],
+ "diffView.submodule.removed": [
+  "{commit}"
+ ],
+ "diffView.submodule.notCheckedOut": [
+  "{commit}"
+ ],
+ "diffView.state.largeDiff": [
+  "{count}"
+ ],
+ "diffView.summary.changedFilesSingle": [
+  "{count}"
+ ],
+ "diffView.summary.changedFilesPlural": [
+  "{count}"
+ ],
+ "diffView.branch.empty": [
+  "{base}"
+ ],
+ "gitView.commit.stagedCountSummary": [
+  "{count}"
+ ],
+ "chat.appLink.confirm.description": [
+  "{scheme}"
+ ],
+ "chat.prWatch.title": [
+  "{number}"
+ ],
+ "chat.prWatch.mr.title": [
+  "{number}"
+ ],
+ "chat.prWatch.change.title": [
+  "{number}"
+ ],
+ "chat.prWatch.count": [
+  "{count}"
+ ],
+ "chat.prWatch.mr.count": [
+  "{count}"
+ ],
+ "chat.prWatch.change.count": [
+  "{count}"
+ ],
+ "chat.extensionWait.title": [
+  "{title}"
+ ],
+ "diffView.hunk.stageTitle": [
+  "{index}"
+ ],
+ "diffView.hunk.unstageTitle": [
+  "{index}"
+ ],
+ "diffView.hunk.discardTitle": [
+  "{index}"
+ ],
+ "inlineComment.range.lines": [
+  "{end}",
+  "{start}"
+ ],
+ "inlineComment.input.placeholder": [
+  "{shortcut}"
+ ],
+ "header.services.openWithCurrent": [
+  "{current}"
+ ],
+ "header.services.usageRefreshFailedStale": [
+  "{error}"
+ ],
+ "header.services.remoteUpdate.available": [
+  "{version}"
+ ],
+ "header.actions.planWithShortcut": [
+  "{shortcut}"
+ ],
+ "header.actions.terminalPanelWithShortcut": [
+  "{shortcut}"
+ ],
+ "chat.goal.usage.tokens": [
+  "{used}"
+ ],
+ "chat.goal.usage.tokensWithBudget": [
+  "{budget}",
+  "{used}"
+ ],
+ "chat.goal.usage.turns": [
+  "{turns}"
+ ],
+ "terminalView.stream.processExitedWithCode": [
+  "{exitCode}"
+ ],
+ "terminalView.stream.processExitedWithSignal": [
+  "{signal}"
+ ],
+ "terminalView.error.connectionFailed": [
+  "{message}"
+ ],
+ "directoryExplorerDialog.actions.addSelected": [
+  "{count}"
+ ],
+ "directoryExplorerDialog.browse.willCreate": [
+  "{name}"
+ ],
+ "directoryExplorerDialog.browse.linkTarget": [
+  "{path}"
+ ],
+ "directoryExplorerDialog.toast.addedProjects": [
+  "{count}"
+ ],
+ "aboutDialog.versionLabel": [
+  "{version}"
+ ],
+ "aboutDialog.openChamberVersionLabel": [
+  "{version}"
+ ],
+ "aboutDialog.openCodeVersionLabel": [
+  "{version}"
+ ],
+ "aboutDialog.appVersionLabel": [
+  "{version}"
+ ],
+ "helpDialog.proTips.commandPalette": [
+  "{shortcut}"
+ ],
+ "header.actions.rightSidebarWithShortcut": [
+  "{shortcut}"
+ ],
+ "header.actions.openSessionsWithShortcut": [
+  "{shortcut}"
+ ],
+ "header.actions.newSessionWithShortcut": [
+  "{shortcut}"
+ ],
+ "session.newWorktree.actions.startFromRepository.pullRequest": [
+  "{provider}"
+ ],
+ "session.newWorktree.actions.startFromRepository.mergeRequest": [
+  "{provider}"
+ ],
+ "session.newWorktree.issueNumber": [
+  "{number}"
+ ],
+ "session.newWorktree.fromSource": [
+  "{source}"
+ ],
+ "session.newWorktree.error.attachLinkedFailed": [
+  "{item}"
+ ],
+ "session.newWorktree.toast.worktreeCreatedDescription": [
+  "{target}"
+ ],
+ "session.newWorktree.toast.branchBackup": [
+  "{backup}",
+  "{branch}"
+ ],
+ "chat.fileAttachment.toast.tooLarge": [
+  "{name}",
+  "{size}"
+ ],
+ "chat.fileAttachment.toast.overSendLimit": [
+  "{name}",
+  "{size}"
+ ],
+ "chat.fileAttachment.toast.documentAttachedAsPath": [
+  "{name}"
+ ],
+ "chat.fileAttachment.activeEditor.addFile": [
+  "{name}"
+ ],
+ "chat.changedFiles.actions.openFileTitle": [
+  "{path}"
+ ],
+ "chat.changedFiles.actions.otherFiles": [
+  "{count}"
+ ],
+ "chat.emptyState.draftTitleWithProject": [
+  "{project}"
+ ],
+ "chat.timeline.relative.minutesAgo": [
+  "{count}"
+ ],
+ "chat.timeline.relative.hoursAgo": [
+  "{count}"
+ ],
+ "chat.timeline.relative.daysAgo": [
+  "{count}"
+ ],
+ "chat.statusRow.modelStatus": [
+  "{model}",
+  "{status}"
+ ],
+ "chat.statusRow.summary.activeLeft": [
+  "{active}",
+  "{left}"
+ ],
+ "chat.revert.toast.undo": [
+  "{preview}"
+ ],
+ "chat.queuedMessage.attachments": [
+  "{count}"
+ ],
+ "chat.queuedMessage.sendsAsAgent": [
+  "{agent}"
+ ],
+ "chat.container.returnToParent.titleNamed": [
+  "{title}"
+ ],
+ "chat.questionCard.questionFallback": [
+  "{index}"
+ ],
+ "chat.messageSelection.count": [
+  "{count}"
+ ],
+ "chat.messageBody.tts.readAloudWithProvider": [
+  "{provider}"
+ ],
+ "chat.chatInput.agentStatus.nextMessage": [
+  "{agent}"
+ ],
+ "chat.chatInput.agentStatus.selected": [
+  "{agent}"
+ ],
+ "chat.dictation.downloadingModelProgress": [
+  "{percent}"
+ ],
+ "chat.chatInput.toast.addedFileMentions": [
+  "{count}"
+ ],
+ "chat.chatInput.toast.attachNamedFailed": [
+  "{name}"
+ ],
+ "chat.chatInput.toast.unsupportedAttachmentModalities": [
+  "{files}",
+  "{modalities}",
+  "{model}"
+ ],
+ "chat.chatInput.toast.imagesSentAsPathsForTextModel": [
+  "{files}",
+  "{model}"
+ ],
+ "chat.chatInput.toast.textModelImageSaveFailed": [
+  "{files}"
+ ],
+ "chat.chatInput.toast.imageCopySaveFailed": [
+  "{files}"
+ ],
+ "chat.toolOutputDialog.mermaid.readFileFailedWithStatus": [
+  "{status}"
+ ],
+ "chat.toolOutputDialog.mermaid.loadFailedWithStatus": [
+  "{status}"
+ ],
+ "chat.toolPart.moreErrors": [
+  "{count}"
+ ],
+ "chat.toolPart.moreRows": [
+  "{count}"
+ ],
+ "chat.toolPart.questionsAsked": [
+  "{count}"
+ ],
+ "chat.toolPart.filesCount": [
+  "{count}"
+ ],
+ "chat.toolPart.moreToolCalls": [
+  "{count}"
+ ],
+ "chat.toolPart.openSubtask": [
+  "{type}"
+ ],
+ "chat.permissionToast.actions.approveOnceAriaWithSession": [
+  "{session}"
+ ],
+ "chat.permissionToast.actions.approveAlwaysAriaWithSession": [
+  "{session}"
+ ],
+ "chat.permissionToast.actions.denyAriaWithSession": [
+  "{session}"
+ ],
+ "chat.modelControls.inheritedVariantTooltip": [
+  "{variant}"
+ ],
+ "chat.modelControls.rememberedVariantTooltip": [
+  "{variant}"
+ ],
+ "chat.modelControls.favoriteAgentsCycleHint": [
+  "{shortcut}"
+ ],
+ "chat.modelControls.keyboardHint": [
+  "{thinking}"
+ ],
+ "chat.modelControls.keyboardHintSwitchAgent": [
+  "{shortcut}"
+ ],
+ "chat.modelControls.keyboardHintSwitchThinking": [
+  "{shortcut}"
+ ],
+ "chat.search.position": [
+  "{current}",
+  "{total}"
+ ],
+ "commandPalette.messages.indexing": [
+  "{done}",
+  "{total}"
+ ],
+ "branchPickerDialog.description.localBranchesForProject": [
+  "{project}"
+ ],
+ "openInApp.actions.openInAria": [
+  "{app}"
+ ],
+ "openInApp.toast.sshOpenFailed": [
+  "{app}"
+ ],
+ "openInApp.toast.sshInstanceChanged": [
+  "{app}"
+ ],
+ "openInApp.toast.sshSettingsMismatch": [
+  "{app}",
+  "{settings}"
+ ],
+ "openInApp.toast.sshUnresolved": [
+  "{app}"
+ ],
+ "openInApp.toast.sshUnsupported": [
+  "{app}"
+ ],
+ "projects.sharedTrust.description": [
+  "{path}"
+ ],
+ "projects.opencodeTrust.description": [
+  "{path}"
+ ],
+ "projects.opencodeTrust.kind.package": [
+  "{name}"
+ ],
+ "projects.opencodeTrust.kind.config": [
+  "{path}"
+ ],
+ "projects.opencodeTrust.kind.mcp": [
+  "{name}"
+ ],
+ "projects.opencodeTrust.kind.lsp": [
+  "{name}"
+ ],
+ "projects.opencodeTrust.kind.formatter": [
+  "{name}"
+ ],
+ "projects.opencodeTrust.kind.env": [
+  "{name}"
+ ],
+ "projects.opencodeTrust.kind.file": [
+  "{path}"
+ ],
+ "projects.opencodeTrust.permission.agent": [
+  "{name}"
+ ],
+ "projectActions.actions.runNamedAria": [
+  "{name}"
+ ],
+ "projectActions.actions.stopNamedAria": [
+  "{name}"
+ ],
+ "sessionAuth.error.rateLimitDescriptionSingle": [
+  "{minutes}"
+ ],
+ "sessionAuth.error.rateLimitDescriptionPlural": [
+  "{minutes}"
+ ],
+ "desktopHostSwitcher.status.ping": [
+  "{ms}"
+ ],
+ "desktopHostSwitcher.ssh.connectingTo": [
+  "{host}"
+ ],
+ "desktopHostSwitcher.actions.switchToAria": [
+  "{instance}"
+ ],
+ "desktopHostSwitcher.error.pairingFailed": [
+  "{status}"
+ ],
+ "desktopHostSwitcher.startup.connectingTo": [
+  "{host}"
+ ],
+ "goToLineDialog.helper.currentLineRange": [
+  "{current}",
+  "{max}"
+ ],
+ "goToLineDialog.helper.goToLine": [
+  "{line}"
+ ],
+ "onboarding.remoteConnection.status.connectedSuccessfully": [
+  "{latencyMs}"
+ ],
+ "startup.serverOutdated.description": [
+  "{version}"
+ ],
+ "vscodeLayout.actions.archiveAllSuccess": [
+  "{count}"
+ ],
+ "vscodeLayout.actions.archiveAllError": [
+  "{count}"
+ ],
+ "updateDialog.error.npmPermissionDenied": [
+  "{directory}"
+ ],
+ "updateDialog.desktopHostInstall": [
+  "{version}"
+ ],
+ "updateDialog.openCodeTooOld": [
+  "{current}",
+  "{required}",
+  "{version}"
+ ],
+ "updateDialog.error.installFailed": [
+  "{version}"
+ ],
+ "mobileUpdate.toast.available.description": [
+  "{version}"
+ ],
+ "opencodeUpdate.toast.available.description": [
+  "{version}"
+ ],
+ "opencodeUpdate.toast.available.manualDescription": [
+  "{version}"
+ ],
+ "opencodeUpdate.toast.updated.descriptionWithVersion": [
+  "{version}"
+ ],
+ "memoryDebugPanel.metric.messagesValue": [
+  "{count}"
+ ],
+ "memoryDebugPanel.metric.minutesValue": [
+  "{count}"
+ ],
+ "memoryDebugPanel.metric.msgsValue": [
+  "{count}"
+ ],
+ "memoryDebugPanel.metric.roleMsgsValue": [
+  "{assistant}",
+  "{user}"
+ ],
+ "memoryDebugPanel.metric.countValue": [
+  "{value}"
+ ],
+ "memoryDebugPanel.metric.avgValue": [
+  "{value}"
+ ],
+ "memoryDebugPanel.metric.maxValue": [
+  "{value}"
+ ],
+ "memoryDebugPanel.metric.totalValue": [
+  "{value}"
+ ],
+ "memoryDebugPanel.requests.chartLabel": [
+  "{peak}"
+ ],
+ "memoryDebugPanel.requests.windowHint": [
+  "{seconds}"
+ ],
+ "markdownRenderer.code.run.failed": [
+  "{code}"
+ ],
+ "markdownRenderer.table.toast.downloadedAsFormat": [
+  "{format}"
+ ],
+ "common.date.yesterdayWithTime": [
+  "{time}"
+ ],
+ "common.relative.minutesAgoShort": [
+  "{count}"
+ ],
+ "common.relative.hoursAgoShort": [
+  "{count}"
+ ],
+ "common.relative.daysAgoShort": [
+  "{count}"
+ ],
+ "common.relative.weeksAgoShort": [
+  "{count}"
+ ],
+ "common.relative.yearsAgoShort": [
+  "{count}"
+ ],
+ "common.relative.minutesAgoCompact": [
+  "{count}"
+ ],
+ "common.relative.hoursAgoCompact": [
+  "{count}"
+ ],
+ "common.relative.daysAgoCompact": [
+  "{count}"
+ ],
+ "common.relative.weeksAgoCompact": [
+  "{count}"
+ ],
+ "common.relative.monthsAgoCompact": [
+  "{count}"
+ ],
+ "common.relative.yearsAgoCompact": [
+  "{count}"
+ ],
+ "common.duration.secondsCompact": [
+  "{seconds}"
+ ],
+ "common.duration.minutesSecondsCompact": [
+  "{minutes}",
+  "{seconds}"
+ ],
+ "common.duration.hoursMinutesCompact": [
+  "{hours}",
+  "{minutes}"
+ ],
+ "common.duration.daysHoursCompact": [
+  "{days}",
+  "{hours}"
+ ],
+ "contextFileOpen.failure.tooLarge": [
+  "{name}"
+ ],
+ "contextFileOpen.failure.tooLargeDetail": [
+  "{count}",
+  "{size}"
+ ],
+ "contextFileOpen.failure.tooLargeSize": [
+  "{limit}",
+  "{size}"
+ ],
+ "contextFileOpen.failure.missing": [
+  "{name}"
+ ],
+ "contextFileOpen.failure.unreadable": [
+  "{name}"
+ ],
+ "quota.reset.inDuration": [
+  "{duration}"
+ ],
+ "quota.value.creditsUsed": [
+  "{credits}"
+ ],
+ "chat.workStatus.cost.breakdown": [
+  "{session}",
+  "{subagents}"
+ ],
+ "chat.workStatus.git.changedFileSingle": [
+  "{count}"
+ ],
+ "chat.workStatus.git.changedFilePlural": [
+  "{count}"
+ ],
+ "chat.workStatus.pr.checksFailed": [
+  "{count}"
+ ],
+ "chat.workStatus.pr.checksPending": [
+  "{count}"
+ ],
+ "chat.workStatus.pr.checksPassed": [
+  "{count}"
+ ],
+ "chat.workStatus.mcp.toggle": [
+  "{name}"
+ ],
+ "chat.workStatus.breakdown.pinnedKnowledgeSingle": [
+  "{count}"
+ ],
+ "chat.workStatus.breakdown.pinnedKnowledgePlural": [
+  "{count}"
+ ],
+ "chat.workStatus.action.openSubagent": [
+  "{name}"
+ ],
+ "chat.workStatus.usage.limitReset.model": [
+  "{model}"
+ ],
+ "chat.workStatus.usage.limitReset.until": [
+  "{date}"
+ ],
+ "chat.workStatus.usage.limitReset.confirm.session": [
+  "{provider}"
+ ],
+ "chat.workStatus.usage.limitReset.confirm.weekly": [
+  "{provider}"
+ ],
+ "chat.workStatus.usage.limitReset.confirm.model": [
+  "{model}",
+  "{provider}"
+ ],
+ "chat.workStatus.usage.limitReset.confirm.general": [
+  "{provider}"
+ ],
+ "chat.workStatus.telemetry.previousTurnRate": [
+  "{rate}"
+ ],
+ "chat.workStatus.telemetry.tokens.inOut": [
+  "{input}",
+  "{output}"
+ ],
+ "chat.workStatus.telemetry.tokensDescription": [
+  "{input}",
+  "{output}",
+  "{reasoning}"
+ ],
+ "chat.workStatus.linkedIssues.openOnProvider": [
+  "{provider}",
+  "{reference}"
+ ],
+ "chat.workStatus.breakdown.issueCountSingle": [
+  "{count}"
+ ],
+ "chat.workStatus.breakdown.issueCountPlural": [
+  "{count}"
+ ],
+ "chat.workStatus.breakdown.prCountSingle": [
+  "{count}"
+ ],
+ "chat.workStatus.breakdown.mrCountSingle": [
+  "{count}"
+ ],
+ "chat.workStatus.breakdown.prCountPlural": [
+  "{count}"
+ ],
+ "chat.workStatus.breakdown.mrCountPlural": [
+  "{count}"
+ ],
+ "chat.workStatus.breakdown.skillCountSingle": [
+  "{count}"
+ ],
+ "chat.workStatus.breakdown.skillCountPlural": [
+  "{count}"
+ ],
+ "chat.workStatus.breakdown.mcpCountSingle": [
+  "{count}"
+ ],
+ "chat.workStatus.breakdown.mcpCountPlural": [
+  "{count}"
+ ],
+ "chat.workStatus.breakdown.planCountSingle": [
+  "{count}"
+ ],
+ "chat.workStatus.breakdown.planCountPlural": [
+  "{count}"
+ ],
+ "chat.workStatus.linkedPlans.open": [
+  "{title}"
+ ],
+ "chat.workStatus.loadedSkills.open": [
+  "{name}"
+ ],
+ "chat.workStatus.sections.reorder": [
+  "{label}"
+ ],
+ "chat.workStatus.sections.position": [
+  "{count}",
+  "{label}",
+  "{position}"
+ ],
+ "chat.formCard.connectionLostReason": [
+  "{reason}"
+ ],
+ "chat.formDock.progress": [
+  "{current}",
+  "{total}"
+ ],
+ "chat.formDock.waiting": [
+  "{count}"
+ ],
+ "chat.formDock.stepAria": [
+  "{index}",
+  "{title}"
+ ],
+ "chat.permissionCard.summary.tool": [
+  "{tool}"
+ ],
+ "chat.permissionCard.summary.inPath": [
+  "{path}"
+ ],
+ "chat.permissionDock.stepAria": [
+  "{index}",
+  "{tool}"
+ ],
+ "chat.permissionCard.alwaysAllowPatterns": [
+  "{patterns}"
+ ],
+ "chat.dispatchedSession.completed": [
+  "{title}"
+ ],
+ "chat.dispatchedSession.failed": [
+  "{title}"
+ ],
+ "chat.dispatchedSession.cancelled": [
+  "{title}"
+ ],
+ "chat.dispatchedSession.waiting": [
+  "{title}"
+ ],
+ "chat.dispatchedSession.needsDecision": [
+  "{title}"
+ ],
+ "chat.fileOpenRequest.toast.description": [
+  "{session}"
+ ],
+ "chat.revertPopover.staged": [
+  "{count}"
+ ],
+ "header.services.tooltip.currentInstance": [
+  "{current}",
+  "{toggle}"
+ ],
+ "chat.parallel.fuse.judge": [
+  "{model}"
+ ],
+ "chat.parallel.models.decrement": [
+  "{model}"
+ ],
+ "chat.parallel.models.increment": [
+  "{model}"
+ ],
+ "chat.parallel.runAria": [
+  "{count}"
+ ],
+ "chat.parallel.variant.removeAria": [
+  "{variant}"
+ ],
+ "chat.parallel.variant.runsPlural": [
+  "{count}"
+ ],
+ "chat.parallel.variant.runsSingle": [
+  "{count}"
+ ],
+ "multirun.ask.startPlural": [
+  "{count}"
+ ],
+ "multirun.ask.startSingle": [
+  "{count}"
+ ],
+ "multirun.overview.card.filesPlural": [
+  "{count}"
+ ],
+ "multirun.overview.card.filesSingle": [
+  "{count}"
+ ],
+ "multirun.overview.card.selectAria": [
+  "{name}"
+ ],
+ "multirun.overview.fuse.selected": [
+  "{count}",
+  "{total}"
+ ],
+ "multirun.overview.keep.confirmPlural": [
+  "{count}",
+  "{name}"
+ ],
+ "multirun.overview.keep.confirmSingle": [
+  "{name}"
+ ],
+ "multirun.overview.keep.done": [
+  "{name}"
+ ],
+ "multirun.overview.keep.inUsePlural": [
+  "{count}",
+  "{name}"
+ ],
+ "multirun.overview.keep.inUseSingle": [
+  "{name}",
+  "{other}"
+ ],
+ "multirun.overview.keep.partialPlural": [
+  "{count}",
+  "{name}"
+ ],
+ "multirun.overview.keep.partialSingle": [
+  "{name}"
+ ],
+ "multirun.overview.meta.autoFusion": [
+  "{model}"
+ ],
+ "multirun.overview.meta.progress": [
+  "{done}",
+  "{total}"
+ ],
+ "multirun.overview.meta.runsPlural": [
+  "{count}"
+ ],
+ "multirun.overview.meta.runsSingle": [
+  "{count}"
+ ],
+ "multirun.overview.meta.variants": [
+  "{count}"
+ ],
+ "sessions.sidebar.run.laneCountPlural": [
+  "{count}"
+ ],
+ "sessions.sidebar.run.laneCountSingle": [
+  "{count}"
+ ],
+ "sessions.sidebar.run.openOverviewAria": [
+  "{title}"
+ ],
+ "chat.parallel.models.effortAria": [
+  "{effort}"
+ ],
+ "chat.parallel.settings.openAria": [
+  "{summary}"
+ ],
+ "multirun.overview.card.detachDone": [
+  "{name}"
+ ],
+ "multirun.overview.status.count.permission": [
+  "{count}"
+ ],
+ "multirun.overview.status.count.question": [
+  "{count}"
+ ],
+ "multirun.overview.status.count.working": [
+  "{count}"
+ ],
+ "multirun.overview.status.count.failed": [
+  "{count}"
+ ],
+ "multirun.overview.status.count.stopped": [
+  "{count}"
+ ],
+ "multirun.overview.status.count.notStarted": [
+  "{count}"
+ ],
+ "multirun.overview.status.count.noReply": [
+  "{count}"
+ ],
+ "multirun.overview.status.count.finished": [
+  "{count}"
+ ],
+ "multirun.overview.bar.waiting": [
+  "{count}"
+ ],
+ "gitView.changes.revertFileDescription": [
+  "{path}"
+ ],
+ "diffView.hunk.discardDescription": [
+  "{path}"
+ ],
+ "sessions.sidebar.project.archiveAll.title": [
+  "{project}"
+ ],
+ "sessions.sidebar.project.archiveAll.descriptionSingle": [
+  "{count}"
+ ],
+ "sessions.sidebar.project.archiveAll.descriptionPlural": [
+  "{count}"
+ ],
+ "contextPanel.browser.devServers.hide": [
+  "{port}"
+ ],
+ "contextPanel.browser.devServers.showHiddenSingle": [
+  "{count}"
+ ],
+ "contextPanel.browser.devServers.showHiddenPlural": [
+  "{count}"
+ ],
+ "chat.folderMissing.text": [
+  "{name}"
+ ],
+ "chat.trustPaused.text": [
+  "{name}"
+ ],
+ "sessions.scheduledTasks.dialog.actions.openSessionAria": [
+  "{taskName}"
+ ],
+ "sessions.scheduledTasks.dialog.toast.alreadyRunningSince": [
+  "{time}"
+ ],
+ "chat.promptHistorySearch.attachmentsSingle": [
+  "{count}"
+ ],
+ "chat.promptHistorySearch.attachmentsPlural": [
+  "{count}"
+ ]
+}
