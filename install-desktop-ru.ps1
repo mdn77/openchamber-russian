@@ -881,7 +881,9 @@ if (-not (Test-Path -LiteralPath $ruPath)) {
   $chunkText = [System.IO.File]::ReadAllText($ruPath, [System.Text.Encoding]::UTF8)
   $chunkKeys = ([regex]::Matches($chunkText, '":"')).Count
   if ($chunkKeys -lt 100) { $verifyErrors += 'chunk.too-few-keys' }
-  if ($chunkText -notmatch '"common\.language\.russian":"') { $verifyErrors += 'chunk.no-russian-name' }
+  # The language name lives in the English core file (Patch-LocaleFile adds it
+  # there), not in the Russian chunk, so it must not be required here.
+  if ($chunkText -notmatch '"\w[\w.\-]*":') { $verifyErrors += 'chunk.no-entries' }
   $nodeCmd = Get-Command node -ErrorAction SilentlyContinue
   if ($nodeCmd) {
     & node --check $ruPath | Out-Null
