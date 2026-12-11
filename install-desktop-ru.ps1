@@ -915,8 +915,10 @@ Get-ChildItem -LiteralPath $assets -Filter 'ru-*.js' -ErrorAction SilentlyContin
 
 if ($appVersion -ne 'unknown') {
   # Hash of the source dictionaries, so the guard can tell when the repo ships
-  # a newer translation than the one currently installed.
-  $dictHash = Compute-ShortHash -content (($entries.Keys | Sort-Object) -join '|')
+  # a newer translation than the one currently installed. The keys are sorted
+  # case-sensitively so the hash does not depend on the PowerShell locale.
+  $sortedKeys = @($entries.Keys) | Sort-Object -CaseSensitive | ForEach-Object { [string]$_ }
+  $dictHash = Compute-ShortHash -content ($sortedKeys -join '|')
   $stampObj = [pscustomobject]@{
     appVersion = $appVersion
     chunk      = $ruFileName
