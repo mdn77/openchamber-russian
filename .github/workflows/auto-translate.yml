@@ -1,9 +1,9 @@
 name: Auto-translate OpenChamber / Автоперевод OpenChamber
 
-# RU: работает по расписанию и вручную. Подтягивает словари upstream, сливает
-#     ручные переводы, ищет новые ключи в последнем релизе и добавляет их.
-# EN: runs on a schedule and manually. Syncs upstream dictionaries, merges manual
-#     translations, finds new keys in the latest release and adds them.
+# RU: работает по расписанию и вручную. Сливает ручные переводы, находит новые
+#     ключи в последнем_canary-релизе OpenChamber и добавляет их. Без личных ключей.
+# EN: runs on a schedule and manually. Merges manual translations, finds new keys
+#     in the latest canary OpenChamber release and adds them. No personal secrets.
 on:
   schedule:
     - cron: "17 */6 * * *"
@@ -23,9 +23,6 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Sync upstream dictionaries / Синхронизация словарей upstream
-        run: python tools/sync_upstream.py
 
       - name: Merge manual translations / Слияние ручных переводов
         run: python tools/merge_translations.py
@@ -47,6 +44,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes / Изменений нет"
           else
-            git commit -m "chore: sync upstream + auto-translate new keys [RU/EN]"
+            git commit -m "chore: auto-translate new keys from canary [RU/EN]"
             git push
           fi

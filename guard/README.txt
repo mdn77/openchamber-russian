@@ -4,9 +4,9 @@ OpenChamber RU Guard — сохранение русского перевода 
 Почему перевод пропадал
 -----------------------
 Перевод не встроен в OpenChamber. Установщик из репозитория
-  https://github.com/kotobarsik/openchamber-ru-installer
+  https://github.com/mdn77/openchamber-russian
 патчит файлы в:
-  C:\Users\Dmitry\AppData\Local\Programs\@openchamberelectron\resources\web-dist\assets
+  %LOCALAPPDATA%\Programs\@openchamberelectron\resources\web-dist\assets
 и создаёт там чанк ru-<hash>.js и штамп .ru-patch.json.
 Автообновление OpenChamber перезаписывает эту папку — патч исчезает.
 
