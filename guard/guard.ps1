@@ -115,9 +115,10 @@ function Get-RemoteDictHash {
     $reader.Close()
     $resp.Close()
     $keys = ($body | ConvertFrom-Json)
-    # Sort ordinaly so the hash does not depend on the PowerShell locale.
-    $sorted = @($keys) | Sort-Object -CaseSensitive
-    $joined = ($sorted | ForEach-Object { [string]$_ }) -join '|'
+    # Sort ordinally so the hash does not depend on the PowerShell locale.
+    $sorted = [string[]]@($keys | ForEach-Object { [string]$_ })
+    [Array]::Sort($sorted, [System.StringComparer]::Ordinal)
+    $joined = $sorted -join '|'
     $sha = [System.Security.Cryptography.SHA256]::Create()
     $bytes = [System.Text.Encoding]::UTF8.GetBytes($joined)
     $hash = $sha.ComputeHash($bytes)

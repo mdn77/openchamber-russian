@@ -2,7 +2,7 @@
 
 [English below](#english)
 
-![OpenChamber 2.9.2-canary](https://img.shields.io/badge/OpenChamber-2.9.2--canary-blue)
+![OpenChamber 2.10.1-canary](https://img.shields.io/badge/OpenChamber-2.10.1--canary-blue)
 ![RU coverage](https://img.shields.io/badge/RU-100%25-success)
 ![Keys](https://img.shields.io/badge/keys-11%20728-blue)
 ![No personal secrets](https://img.shields.io/badge/secrets-none-green)
@@ -101,7 +101,15 @@ canary-релиза: там лежат несжатые веб-ассеты сб
 через публичный MyMemory API и память переводов (`translations/2.9.2-canary.json`),
 126 ключей кластера учётной записи и синхронизации переведены вручную
 (`translations/2.9.2-canary-manual.json`). Также исправлены 119 английских строк.
-Покрытие словарей сборки — **100 %** (11 728 ключей). Ключи, которых больше нет
+
+### OpenChamber 2.10.1-canary
+
+Для сборки **2.10.1-canary.20261212.55** добавлены 35 новых ключей (загрузка файлов,
+копирование ссылки на сессию, настройки машин и визуала, подтверждение отклонения
+заметки) — все переведены вручную в `translations/2.10.1-canary.json`. Три ключа,
+удалённых upstream, вычищены.
+
+Покрытие словарей сборки — **100 %** (11 761 ключ). Ключи, которых больше нет
 в сборке, автоматически вычищаются; проверка `tools/verify.py` следит за покрытием
 и за сохранностью `{плейсхолдеров}`.
 
@@ -115,6 +123,7 @@ canary-релиза: там лежат несжатые веб-ассеты сб
 | `translations/2.9.1-extra.json` | ручные переводы 2.9.1 / manual 2.9.1 translations |
 | `translations/2.9.2-canary.json` | переводы 2.9.2-canary / 2.9.2-canary translations |
 | `translations/2.9.2-canary-manual.json` | ручные переводы аккаунта и синхронизации / manual account & sync translations |
+| `translations/2.10.1-canary.json` | ручные переводы 2.10.1 / manual 2.10.1 translations |
 | `translations/auto.json` | машинные переводы (на проверку) / auto translations to review |
 | `translations/live_keys.json` | ключи текущей сборки / keys of the current build |
 | `tools/auto_translate.py` | поиск и перевод новых ключей / find + translate new keys |
@@ -195,8 +204,8 @@ translation changes, the app is moved to the new dictionary the next time it clo
   6. commits the result to `main`.
 
 Strings in `translations/auto.json` are machine-generated and should be reviewed by the
-owner. Manual translations live in `translations/2.9.1-extra.json` and
-`translations/2.9.2-canary*.json`.
+owner. Manual translations live in `translations/2.9.1-extra.json`,
+`translations/2.9.2-canary*.json` and `translations/2.10.1-canary.json`.
 
 The repository is fully self-contained: it does not sync from third-party dictionaries and
 makes no requests to other translation repositories.
@@ -225,6 +234,16 @@ inherited English strings were fixed. Dictionary coverage of the build is **100 
 (11 728 keys). Keys the build dropped are pruned automatically, and `tools/verify.py`
 guards both coverage and `{placeholder}` integrity.
 
+### OpenChamber 2.10.1-canary
+
+Build **2.10.1-canary.20261212.55** adds 35 new keys (file downloads, copying a session
+link, machine and visual settings, discard-and-decline confirmation) — all translated
+manually in `translations/2.10.1-canary.json`. Three keys removed upstream were pruned.
+
+Dictionary coverage of the build is **100 %** (11 761 keys). Keys the build dropped are
+pruned automatically, and `tools/verify.py` guards both coverage and `{placeholder}`
+integrity.
+
 ### Files
 
 | Path | What |
@@ -235,6 +254,7 @@ guards both coverage and `{placeholder}` integrity.
 | `translations/2.9.1-extra.json` | manual 2.9.1 translations |
 | `translations/2.9.2-canary.json` | 2.9.2-canary translations |
 | `translations/2.9.2-canary-manual.json` | manual account & sync translations |
+| `translations/2.10.1-canary.json` | manual 2.10.1 translations |
 | `translations/auto.json` | machine translations to review |
 | `translations/live_keys.json` | keys of the current build |
 | `tools/auto_translate.py` | find + translate new keys |

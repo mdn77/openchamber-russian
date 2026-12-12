@@ -4065,6 +4065,17 @@ export const settingsDict = {
   "settings.view.nav.libraryMachinePickerHint": "Редактирование библиотеки на {machine}. Нажмите, чтобы переключить устройство.",
   "settings.view.nav.machineOffline": "вне сети",
   "settings.view.nav.machinePickerHint": "Редактирование настроек OpenCode на {machine}. Нажмите, чтобы переключиться на другой машина.",
+  "settings.machines.devices.agents": "Разрешить инструменты и рабочие процессы агентов с {name}",
+  "settings.machines.devices.agentsHint": "Если выключено, инструменты и рабочие процессы агентов OpenChamber на {name} не смогут использовать этот компьютер. Уже запущенные сессии и расписания продолжат работу. Программы на {name} по-прежнему смогут действовать от имени пользователя. Чтобы полностью запретить доступ, отзовите разрешение.",
+  "settings.machines.removeFrom": "Удалить из {computer}",
+  "settings.machines.removeFromTitle": "Удалить {name} из {computer}?",
+  "settings.machines.window.remove": "Удалить соединение",
+  "settings.machines.window.removeDescription": "Это настольное приложение забудет, как подключаться. {name} останется в списке на {computer}.",
+  "settings.machines.window.removeTitle": "Удалить соединение с {name}?",
+  "settings.openchamber.keyboardShortcuts.action.toggle_session_goal.label": "Включить или выключить режим цели",
+  "settings.openchamber.visual.field.snippetPickerEnabled": "Предлагать фрагменты при вводе #",
+  "settings.openchamber.visual.field.snippetPickerEnabledInfo": "При вводе # открывается список ваших фрагментов. Если выключено, # остаётся обычным текстом, но имена введённых фрагментов по-прежнему разворачиваются при отправке.",
+  "settings.openchamber.visual.option.chatWidth.full.label": "На всю ширину",
 } as const;
 
 

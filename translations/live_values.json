@@ -1475,6 +1475,36 @@
  "sidebarFilesTree.contentSearch.failed": [
   "{message}"
  ],
+ "fileDownloads.toast.savingTitle": [
+  "{name}"
+ ],
+ "fileDownloads.toast.queuedTitle": [
+  "{name}"
+ ],
+ "fileDownloads.toast.progressKnown": [
+  "{percent}",
+  "{received}",
+  "{total}"
+ ],
+ "fileDownloads.toast.progressUnknown": [
+  "{received}"
+ ],
+ "fileDownloads.toast.savedTitle": [
+  "{name}"
+ ],
+ "fileDownloads.toast.failedTitle": [
+  "{name}"
+ ],
+ "fileDownloads.toast.interrupted": [
+  "{received}",
+  "{total}"
+ ],
+ "fileDownloads.toast.interruptedUnknown": [
+  "{received}"
+ ],
+ "fileDownloads.toast.httpError": [
+  "{status}"
+ ],
  "filesView.editor.importNotFound": [
   "{path}"
  ],
@@ -2303,6 +2333,12 @@
  "settings.machines.devices.revoke": [
   "{name}"
  ],
+ "settings.machines.devices.agents": [
+  "{name}"
+ ],
+ "settings.machines.devices.agentsHint": [
+  "{name}"
+ ],
  "settings.machines.satellite.readyMany": [
   "{count}"
  ],
@@ -2319,6 +2355,20 @@
   "{machine}"
  ],
  "settings.machines.updateForSessions": [
+  "{name}"
+ ],
+ "settings.machines.removeFrom": [
+  "{computer}"
+ ],
+ "settings.machines.removeFromTitle": [
+  "{computer}",
+  "{name}"
+ ],
+ "settings.machines.window.removeTitle": [
+  "{name}"
+ ],
+ "settings.machines.window.removeDescription": [
+  "{computer}",
   "{name}"
  ],
  "sessions.sidebar.sections.removeCondition": [
@@ -2468,10 +2518,6 @@
  ],
  "search.omni.result.moreMatchesAria": [
   "{title}"
- ],
- "overview.heavyRunSlots": [
-  "{total}",
-  "{used}"
  ],
  "overview.count.waitingMany": [
   "{count}"

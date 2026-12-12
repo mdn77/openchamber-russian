@@ -918,8 +918,9 @@ Get-ChildItem -LiteralPath $assets -Filter 'ru-*.js' -ErrorAction SilentlyContin
 if ($appVersion -ne 'unknown') {
   # Hash of the source dictionaries, so the guard can tell when the repo ships
   # a newer translation than the one currently installed. The keys are sorted
-  # case-sensitively so the hash does not depend on the PowerShell locale.
-  $sortedKeys = @($entries.Keys) | Sort-Object -CaseSensitive | ForEach-Object { [string]$_ }
+  # ordinally, exactly like in guard.ps1, so the hash never depends on the locale.
+  $sortedKeys = [string[]]@($entries.Keys | ForEach-Object { [string]$_ })
+  [Array]::Sort($sortedKeys, [System.StringComparer]::Ordinal)
   $dictHash = Compute-ShortHash -content ($sortedKeys -join '|')
   $stampObj = [pscustomobject]@{
     appVersion = $appVersion
