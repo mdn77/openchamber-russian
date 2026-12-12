@@ -104,16 +104,24 @@ function Get-RemoteDictHash {
   # Hash of the translation keys currently published in the repository. Used to
   # notice that the repo carries a newer translation than the installed one.
   try {
-    $url = "$sourceBase/translations/live_keys.json?$([DateTimeOffset]::UtcNow.ToUnixTimeSeconds())"
-    $req = [System.Net.HttpWebRequest]::Create($url)
-    $req.Method = 'GET'
-    $req.UserAgent = 'openchamber-ru-guard'
-    $req.Timeout = 20000
-    $resp = $req.GetResponse()
-    $reader = New-Object System.IO.StreamReader($resp.GetResponseStream(), [System.Text.Encoding]::UTF8)
-    $body = $reader.ReadToEnd()
-    $reader.Close()
-    $resp.Close()
+    $body = $null
+    if ($sourceBase -eq 'https://raw.githubusercontent.com/mdn77/openchamber-russian/main') {
+      # raw.githubusercontent.com is served through a cache that can keep an old
+      # live_keys.json for hours, even with a cache-buster. The GitHub contents API
+      # returns the current file, so use it for the official source.
+      $api = 'https://api.github.com/repos/mdn77/openchamber-russian/contents/translations/live_keys.json?ref=main&cb=' + [guid]::NewGuid().ToString('N')
+      $headers = @{ 'User-Agent' = 'openchamber-ru-guard'; 'Accept' = 'application/vnd.github+json' }
+      try {
+        $resp = Invoke-RestMethod -Uri $api -Headers $headers -TimeoutSec 20
+        $body = [System.Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($resp.content -replace '\s', '')))
+      } catch {
+        $body = $null
+      }
+    }
+    if (-not $body) {
+      $url = "$sourceBase/translations/live_keys.json?cb=$([guid]::NewGuid().ToString('N'))"
+      $body = (Invoke-WebRequest -Uri $url -UseBasicParsing -TimeoutSec 20 -Headers @{ 'Cache-Control' = 'no-cache' }).Content
+    }
     $keys = ($body | ConvertFrom-Json)
     # Sort ordinally so the hash does not depend on the PowerShell locale.
     $sorted = [string[]]@($keys | ForEach-Object { [string]$_ })
