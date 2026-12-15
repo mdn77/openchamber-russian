@@ -7334,7 +7334,6 @@ export const dict = {
   "chat.dispatchedSession.autoChoseMachine": "Наименее загруженный машина: {machine}",
   "chat.dispatchedSession.autoChoseThisComputer": "Наименее загруженная машина: этот компьютер",
   "chat.dispatchedSession.onMachine": "на {machine}",
-  "chat.dispatchedSession.onThisComputer": "На этом компьютере",
   "chat.draftAttachmentNote.machineBound": "{file} остался на другом компьютере: это файл на том компьютере",
   "chat.draftAttachmentNote.machineBoundUnnamed": "На другом устройстве осталось навесное оборудование: это файл на этом устройстве.",
   "chat.draftAttachmentNote.tooLarge": "{file} остался на другом устройстве: слишком большой для синхронизации",
@@ -7688,6 +7687,15 @@ export const dict = {
   "sessions.sidebar.session.copySessionLink.success": "Ссылка на сессию скопирована",
   "sessions.sidebar.session.menu.copySessionLink": "Копировать ссылку на сессию",
   "sessions.sidebar.session.menuHint.copySessionLink": "Ссылка откроет эту сессию в OpenChamber. Вставьте её в сообщение, чтобы упомянуть сессию.",
+  "chat.pendingSteer.action.delete": "Удалить",
+  "chat.pendingSteer.action.edit": "Редактировать",
+  "chat.pendingSteer.action.sendAfterReply": "Отправить после текущего ответа",
+  "chat.pendingSteer.toast.alreadyDelivered": "Агент уже получил это сообщение",
+  "chat.pendingSteer.toast.outcomeUnknown": "Не удалось подтвердить, получил ли агент сообщение. Его текст возвращён в поле ввода: проверьте чат перед повторной отправкой.",
+  "chat.pendingSteer.toast.queueFailed": "Не удалось добавить сообщение в очередь. Его текст возвращён в поле ввода.",
+  "chat.pendingSteer.toast.queueUnavailable": "Не удалось поставить сообщение в очередь: в этой сессии ещё не выбрана модель",
+  "chat.pendingSteer.toast.withdrawFailed": "Не удалось забрать сообщение обратно",
+  "contextPanel.plugin.tookKeyboard": "Это расширение было закрыто, потому что пыталось перехватить то, что вы печатаете.",
 } as const;
 
 

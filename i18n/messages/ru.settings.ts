@@ -4076,6 +4076,8 @@ export const settingsDict = {
   "settings.openchamber.visual.field.snippetPickerEnabled": "Предлагать фрагменты при вводе #",
   "settings.openchamber.visual.field.snippetPickerEnabledInfo": "При вводе # открывается список ваших фрагментов. Если выключено, # остаётся обычным текстом, но имена введённых фрагментов по-прежнему разворачиваются при отправке.",
   "settings.openchamber.visual.option.chatWidth.full.label": "На всю ширину",
+  "settings.machines.agents": "Агенты могут использовать эту машину",
+  "settings.machines.agentsInfo": "Агенты в этом OpenChamber могут запускать на ней сессии и агентов рабочих процессов.",
 } as const;
 
 
