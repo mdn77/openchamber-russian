@@ -220,6 +220,12 @@
  "settings.extensions.folders.remove.aria": [
   "{folder}"
  ],
+ "settings.extensions.opencodePlugin.options.secretClear.aria": [
+  "{label}"
+ ],
+ "settings.extensions.opencodePlugin.options.saveFailedReason": [
+  "{reason}"
+ ],
  "settings.integrations.guests.toast.connected": [
   "{name}"
  ],
@@ -387,6 +393,9 @@
  "settings.extensions.toast.updatedSome": [
   "{count}",
   "{total}"
+ ],
+ "settings.notifications.extensions.toggleAria": [
+  "{name}"
  ],
  "sessions.sidebar.session.guestMark.label": [
   "{name}",
@@ -975,6 +984,9 @@
  "settings.voice.page.stt.modelDownloadingProgress": [
   "{percent}"
  ],
+ "settings.voice.page.conversationHint": [
+  "{mode}"
+ ],
  "settings.voice.page.providerKey.needsApproval": [
   "{provider}",
   "{server}"
@@ -1385,6 +1397,9 @@
  "chat.chatInput.toast.guestNotOnPhone": [
   "{name}"
  ],
+ "guestPage.unsaved.description": [
+  "{name}"
+ ],
  "contextPanel.surface.canvasAria": [
   "{name}"
  ],
@@ -1468,6 +1483,17 @@
  "diffView.document.truncated": [
   "{shown}",
   "{total}"
+ ],
+ "chat.imageViewer.untitled": [
+  "{number}"
+ ],
+ "chat.imageViewer.position": [
+  "{count}",
+  "{name}",
+  "{position}"
+ ],
+ "chat.imageViewer.zoomLevel": [
+  "{percent}"
  ],
  "sidebarFilesTree.contentSearch.limit": [
   "{count}"
@@ -2185,6 +2211,15 @@
  "mobile.androidWidget.updated": [
   "{time}"
  ],
+ "settings.openchamber.visual.field.selectionQuickReplyPromptAria": [
+  "{index}"
+ ],
+ "settings.openchamber.visual.field.selectionQuickReplyIconAria": [
+  "{index}"
+ ],
+ "settings.openchamber.visual.field.selectionQuickReplyRemoveAria": [
+  "{index}"
+ ],
  "snippets.name.taken": [
   "{name}"
  ],
@@ -2241,6 +2276,10 @@
  ],
  "chat.draftTarget.drafts.triggerPlural": [
   "{count}"
+ ],
+ "machines.extension.chatAccess": [
+  "{extension}",
+  "{machine}"
  ],
  "sessions.sidebar.group.machineNamed": [
   "{machine}"
@@ -2374,6 +2413,9 @@
  "sessions.sidebar.sections.removeCondition": [
   "{name}"
  ],
+ "sessions.sidebar.sections.excludeCondition": [
+  "{name}"
+ ],
  "sessions.sidebar.sections.deletePinList": [
   "{name}"
  ],
@@ -2440,6 +2482,42 @@
  "sessions.operatorChildren.done.descriptionMany": [
   "{count}"
  ],
+ "lead.activeAgents": [
+  "{active}"
+ ],
+ "lead.totalAgents": [
+  "{sessions}"
+ ],
+ "lead.noStatus": [
+  "{sessions}"
+ ],
+ "lead.remote": [
+  "{count}"
+ ],
+ "lead.noTime": [
+  "{count}",
+  "{total}"
+ ],
+ "lead.noTokens": [
+  "{count}",
+  "{total}"
+ ],
+ "lead.noCache": [
+  "{sessions}"
+ ],
+ "lead.recorded": [
+  "{value}"
+ ],
+ "lead.allZero": [
+  "{sessions}"
+ ],
+ "lead.zero": [
+  "{sessions}"
+ ],
+ "lead.noCost": [
+  "{count}",
+  "{total}"
+ ],
  "chat.emptyState.leadDraftTitleWithProject": [
   "{project}"
  ],
@@ -2476,14 +2554,6 @@
  ],
  "chat.leadDigest.summary.done": [
   "{count}"
- ],
- "chat.message.context.leadReturn": [
-  "{count}",
-  "{duration}"
- ],
- "chat.message.context.leadReturnAtLeast": [
-  "{count}",
-  "{duration}"
  ],
  "sessions.sidebar.session.menu.handToNamedLead": [
   "{title}"
@@ -4172,6 +4242,9 @@
  "sessions.sidebar.session.restore.relocatedDescription": [
   "{project}"
  ],
+ "sessions.sidebar.sessionDialogs.worktree.unpushedSubmodulesWarning": [
+  "{paths}"
+ ],
  "gitView.branch.branchToMergeInto": [
   "{branch}"
  ],
@@ -4318,6 +4391,9 @@
  ],
  "gitView.stashes.confirm.drop": [
   "{name}"
+ ],
+ "gitView.stashes.hashActions.gitTooOld": [
+  "{version}"
  ],
  "gitView.stashes.fileCount": [
   "{count}"
