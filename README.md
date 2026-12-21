@@ -113,6 +113,14 @@ canary-релиза: там лежат несжатые веб-ассеты сб
 в сборке, автоматически вычищаются; проверка `tools/verify.py` следит за покрытием
 и за сохранностью `{плейсхолдеров}`.
 
+### OpenChamber 2.11.2-canary
+
+Для сборки **2.11.2-canary.20261221.66** добавлены 80 новых ключей (аннотации
+изображений, закреплённые сообщения, запросы секретов на других машинах,
+планировщик, настройки MCP и визуала) — все переведены вручную в
+`translations/2.11.2-canary.json`. Покрытие словарей — **100 %** (12 057 ключей),
+несовпадений `{плейсхолдеров}` нет.
+
 ### Файлы
 
 | Путь | Что |
@@ -124,6 +132,7 @@ canary-релиза: там лежат несжатые веб-ассеты сб
 | `translations/2.9.2-canary.json` | переводы 2.9.2-canary / 2.9.2-canary translations |
 | `translations/2.9.2-canary-manual.json` | ручные переводы аккаунта и синхронизации / manual account & sync translations |
 | `translations/2.10.1-canary.json` | ручные переводы 2.10.1 / manual 2.10.1 translations |
+| `translations/2.11.2-canary.json` | ручные переводы 2.11.2 / manual 2.11.2 translations |
 | `translations/auto.json` | машинные переводы (на проверку) / auto translations to review |
 | `translations/live_keys.json` | ключи текущей сборки / keys of the current build |
 | `tools/auto_translate.py` | поиск и перевод новых ключей / find + translate new keys |
@@ -244,6 +253,13 @@ Dictionary coverage of the build is **100 %** (11 761 keys). Keys the build drop
 pruned automatically, and `tools/verify.py` guards both coverage and `{placeholder}`
 integrity.
 
+### OpenChamber 2.11.2-canary
+
+Build **2.11.2-canary.20261221.66** adds 80 new keys (image annotations, pinned messages,
+secret requests on other machines, scheduled tasks, MCP and visual settings) — all
+translated manually in `translations/2.11.2-canary.json`. Dictionary coverage is
+**100 %** (12 057 keys), with no `{placeholder}` mismatches.
+
 ### Files
 
 | Path | What |
@@ -255,6 +271,7 @@ integrity.
 | `translations/2.9.2-canary.json` | 2.9.2-canary translations |
 | `translations/2.9.2-canary-manual.json` | manual account & sync translations |
 | `translations/2.10.1-canary.json` | manual 2.10.1 translations |
+| `translations/2.11.2-canary.json` | manual 2.11.2 translations |
 | `translations/auto.json` | machine translations to review |
 | `translations/live_keys.json` | keys of the current build |
 | `tools/auto_translate.py` | find + translate new keys |
