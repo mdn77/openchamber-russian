@@ -960,6 +960,9 @@
  "settings.github.page.avatarAlt.withLogin": [
   "{login}"
  ],
+ "settings.notifications.page.template.machineNameInfo": [
+  "{machine_name}"
+ ],
  "settings.notifications.page.template.defaults.completion.title": [
   "{agent_name}"
  ],
@@ -1716,6 +1719,21 @@
  "chat.secretRun.reused": [
   "{labels}"
  ],
+ "chat.secretRequest.machineNeedsUpdate": [
+  "{machine}"
+ ],
+ "chat.secretRequest.privacyOnMachine": [
+  "{machine}"
+ ],
+ "chat.secretRun.privacyOnMachine": [
+  "{machine}"
+ ],
+ "chat.secretRun.storedWarningOnMachine": [
+  "{machine}"
+ ],
+ "chat.secretForget.titleOnMachine": [
+  "{machine}"
+ ],
  "chat.container.readOnlyFolderMissingBannerOnMachine": [
   "{machine}",
   "{name}"
@@ -1891,6 +1909,9 @@
  "mobile.instances.heartbeat.latencyAria": [
   "{ms}"
  ],
+ "sessions.scheduledTasks.projects.taskCount": [
+  "{count}"
+ ],
  "settings.machineUnavailable.outdated.usageDescription": [
   "{machine}"
  ],
@@ -1911,6 +1932,12 @@
  ],
  "chat.workStatus.usageAccounts.sampledAt": [
   "{time}"
+ ],
+ "settings.openchamber.defaults.compaction.bufferUsed": [
+  "{percent}"
+ ],
+ "settings.openchamber.defaults.compaction.bufferTokens": [
+  "{count}"
  ],
  "settings.openchamber.defaults.compaction.keepDefault": [
   "{count}"
@@ -3549,6 +3576,18 @@
  "chat.activityGroup.showEarlier": [
   "{count}"
  ],
+ "chat.pinnedRow.count": [
+  "{count}"
+ ],
+ "chat.pinnedRow.revealAria": [
+  "{label}"
+ ],
+ "chat.pinnedRow.openNoteAria": [
+  "{label}"
+ ],
+ "chat.pinnedRow.unpinAria": [
+  "{label}"
+ ],
  "chat.workflow.report.completed": [
   "{name}"
  ],
@@ -4576,6 +4615,9 @@
  ],
  "walkthrough.toc.uncovered": [
   "{count}"
+ ],
+ "walkthrough.blocked.trustRequired.description": [
+  "{directory}"
  ],
  "walkthrough.blocked.contextTooSmall.description": [
   "{available}",
