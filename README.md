@@ -2,9 +2,9 @@
 
 [English below](#english)
 
-![OpenChamber 2.10.1-canary](https://img.shields.io/badge/OpenChamber-2.10.1--canary-blue)
+![OpenChamber 2.11.2](https://img.shields.io/badge/OpenChamber-2.11.2-blue)
 ![RU coverage](https://img.shields.io/badge/RU-100%25-success)
-![Keys](https://img.shields.io/badge/keys-11%20728-blue)
+![Keys](https://img.shields.io/badge/keys-12%20176-blue)
 ![No personal secrets](https://img.shields.io/badge/secrets-none-green)
 
 ## Русский
@@ -248,7 +248,7 @@ Build **2.9.2-canary.20261210.53** adds 849 new keys: 723 translated via the pub
 MyMemory API and translation memory (`translations/2.9.2-canary.json`), plus 126 account
 and sync keys translated manually (`translations/2.9.2-canary-manual.json`). Another 119
 inherited English strings were fixed. Dictionary coverage of the build is **100 %**
-(11 728 keys). Keys the build dropped are pruned automatically, and `tools/verify.py`
+(12 176 keys). Keys the build dropped are pruned automatically, and `tools/verify.py`
 guards both coverage and `{placeholder}` integrity.
 
 ### OpenChamber 2.10.1-canary
