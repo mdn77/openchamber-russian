@@ -4194,6 +4194,8 @@ export const settingsDict = {
   "settings.openchamber.visual.field.chatLineHeight": "Высота строк чата",
   "settings.openchamber.visual.field.chatLineHeightPercentageAria": "Процент высоты строк чата",
   "settings.providers.accounts.claudeSignedOut": "Вы не вошли в Claude Code. Выполните `claude auth login` в терминале.",
+  "settings.openchamber.visual.field.leadModelApproval": "Спрашивать перед выбором моделей в режиме Lead",
+  "settings.openchamber.visual.section.leads": "Ведущие",
 } as const;
 
 

@@ -1,4 +1,18 @@
 {
+ "tour.issues": [
+  "{catalog}",
+  "{pages}"
+ ],
+ "tour.board": [
+  "{board}"
+ ],
+ "tour.busy": [
+  "{busy}",
+  "{total}"
+ ],
+ "tour.available": [
+  "{count}"
+ ],
  "settings.account.machine.owner": [
   "{name}"
  ],
@@ -1599,11 +1613,17 @@
  "updateDialog.changelog.showMore": [
   "{count}"
  ],
+ "updateDialog.whatsNew": [
+  "{version}"
+ ],
  "updateDialog.idle.countingOne": [
   "{seconds}"
  ],
  "updateDialog.idle.counting": [
   "{seconds}"
+ ],
+ "updateDialog.restartIn": [
+  "{time}"
  ],
  "machineUpdate.actionNamed": [
   "{machine}"
@@ -1933,6 +1953,21 @@
  "chat.workStatus.usageAccounts.sampledAt": [
   "{time}"
  ],
+ "chat.workStatus.list.showMore": [
+  "{count}"
+ ],
+ "chat.workStatus.list.earlier": [
+  "{count}"
+ ],
+ "chat.workStatus.breakdown.memoryCountSingle": [
+  "{count}"
+ ],
+ "chat.workStatus.breakdown.memoryCountPlural": [
+  "{count}"
+ ],
+ "chat.workStatus.replyCacheShort": [
+  "{value}"
+ ],
  "settings.openchamber.defaults.compaction.bufferUsed": [
   "{percent}"
  ],
@@ -2047,14 +2082,8 @@
  "chat.sharedPage.chip.label": [
   "{host}"
  ],
- "chat.sharedPage.pin.digit": [
-  "{n}"
- ],
  "chat.sharedPage.pin.wrong": [
   "{count}"
- ],
- "chat.sharedPage.panel.answered": [
-  "{summary}"
  ],
  "chat.sharePage.account.resendConfirm.title": [
   "{label}"
@@ -2545,6 +2574,9 @@
   "{count}",
   "{total}"
  ],
+ "lead.shown": [
+  "{count}"
+ ],
  "chat.emptyState.leadDraftTitleWithProject": [
   "{project}"
  ],
@@ -2591,6 +2623,19 @@
  ],
  "chat.sessionNotice.leadHandover": [
   "{title}"
+ ],
+ "lead.squad.attempt": [
+  "{number}"
+ ],
+ "lead.squad.task": [
+  "{number}"
+ ],
+ "lead.squad.unnamed": [
+  "{number}"
+ ],
+ "lead.squad.progress": [
+  "{done}",
+  "{total}"
  ],
  "sessions.scheduledTasks.dialog.runsOn.device": [
   "{device}"
