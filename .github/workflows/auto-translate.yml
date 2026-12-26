@@ -33,6 +33,7 @@ jobs:
 
       - name: Find and translate new keys / Поиск и перевод новых ключей
         continue-on-error: true
+        timeout-minutes: 25
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python tools/auto_translate.py

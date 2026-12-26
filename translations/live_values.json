@@ -96,6 +96,11 @@
  "settings.account.storage.otherAccount": [
   "{email}"
  ],
+ "settings.account.storage.kit.fileText": [
+  "{date}",
+  "{email}",
+  "{kit}"
+ ],
  "settings.account.storage.code.expires": [
   "{time}"
  ],
@@ -112,6 +117,9 @@
   "{device}"
  ],
  "settings.account.storage.requests.finishThere": [
+  "{device}"
+ ],
+ "settings.account.storage.requests.finishThereHint": [
   "{device}"
  ],
  "settings.account.storage.kindState.error": [
@@ -165,6 +173,18 @@
  "settings.extensions.dialog.approveDescription": [
   "{name}",
   "{version}"
+ ],
+ "settings.extensions.capability.service.providesSourceControl": [
+  "{label}"
+ ],
+ "settings.extensions.capability.service.providesNotifications": [
+  "{label}"
+ ],
+ "settings.extensions.capability.service.providesTracker": [
+  "{label}"
+ ],
+ "settings.extensions.service.providesTracker": [
+  "{label}"
  ],
  "settings.extensions.service.providesQuota": [
   "{list}"
@@ -271,6 +291,9 @@
  "settings.integrations.channels.invalid.movedHint": [
   "{name}"
  ],
+ "settings.integrations.channels.toast.usernameInvalid": [
+  "{name}"
+ ],
  "settings.integrations.channels.toast.tokenRefused": [
   "{name}"
  ],
@@ -333,6 +356,9 @@
   "{provider}"
  ],
  "settings.integrations.tracker.toast.tokenRefused": [
+  "{provider}"
+ ],
+ "settings.integrations.tracker.toast.usernameInvalid": [
   "{provider}"
  ],
  "settings.integrations.tracker.toast.unsupportedInstance": [
@@ -535,6 +561,15 @@
  "settings.promptTemplates.sidebar.total": [
   "{count}"
  ],
+ "settings.promptTemplates.sidebar.toast.deleted": [
+  "{name}"
+ ],
+ "settings.promptTemplates.sidebar.dialog.deleteDescription": [
+  "{name}"
+ ],
+ "settings.promptTemplates.sidebar.renameDialog.description": [
+  "{name}"
+ ],
  "settings.openchamber.tunnel.note.startModeAndGenerateLink": [
   "{mode}"
  ],
@@ -569,6 +604,9 @@
  "settings.sourceControl.token.scopes": [
   "{scopes}"
  ],
+ "settings.remoteInstances.clientAuth.relayConflict.confirmMessage": [
+  "{action}"
+ ],
  "settings.remoteInstances.relay.status.clientsOne": [
   "{count}"
  ],
@@ -586,6 +624,9 @@
  ],
  "settings.common.status.saveFailedReason": [
   "{reason}"
+ ],
+ "settings.projects.actions.confirmDelete.title": [
+  "{name}"
  ],
  "settings.projects.appearance.colorSwatchAria": [
   "{color}"
@@ -668,6 +709,18 @@
  "settings.agents.sidebar.total": [
   "{count}"
  ],
+ "settings.agents.sidebar.dialog.deleteDescription": [
+  "{name}"
+ ],
+ "settings.agents.sidebar.renameDialog.description": [
+  "{name}"
+ ],
+ "settings.agents.sidebar.toast.agentDeleted": [
+  "{name}"
+ ],
+ "settings.agents.sidebar.toast.agentRenamed": [
+  "{name}"
+ ],
  "settings.agents.page.permissionsEditor.ruleCount": [
   "{count}"
  ],
@@ -692,6 +745,27 @@
  "settings.commands.sidebar.total": [
   "{count}"
  ],
+ "settings.commands.sidebar.dialog.deleteDescription": [
+  "{name}"
+ ],
+ "settings.commands.sidebar.dialog.resetDescription": [
+  "{name}"
+ ],
+ "settings.commands.sidebar.renameDialog.description": [
+  "{name}"
+ ],
+ "settings.commands.sidebar.toast.commandDeleted": [
+  "{name}"
+ ],
+ "settings.commands.sidebar.toast.commandReset": [
+  "{name}"
+ ],
+ "settings.gitIdentities.page.toast.profileDeleted": [
+  "{name}"
+ ],
+ "settings.gitIdentities.page.deleteDialog.description": [
+  "{name}"
+ ],
  "settings.skills.sidebar.total": [
   "{count}"
  ],
@@ -709,11 +783,41 @@
  "settings.skills.page.switch.keptOnByRuleNoFile": [
   "{rule}"
  ],
+ "settings.skills.sidebar.toast.skillDeleted": [
+  "{name}"
+ ],
+ "settings.skills.sidebar.toast.skillRenamed": [
+  "{name}"
+ ],
+ "settings.skills.sidebar.deleteDialog.description": [
+  "{name}"
+ ],
+ "settings.skills.sidebar.renameDialog.description": [
+  "{name}"
+ ],
  "settings.skills.page.subtitle.skillLocation": [
   "{location}"
  ],
  "settings.skills.page.subtitle.mcpSkill": [
   "{server}"
+ ],
+ "settings.skills.page.deleteFileDialog.description": [
+  "{path}"
+ ],
+ "settings.skills.page.toast.fileAdded": [
+  "{path}"
+ ],
+ "settings.skills.page.toast.fileCreated": [
+  "{path}"
+ ],
+ "settings.skills.page.toast.fileUpdated": [
+  "{path}"
+ ],
+ "settings.skills.page.toast.fileRemoved": [
+  "{path}"
+ ],
+ "settings.skills.page.toast.fileDeleted": [
+  "{path}"
  ],
  "settings.skills.catalog.shared.toast.foundSkills": [
   "{count}"
@@ -801,6 +905,12 @@
   "{count}"
  ],
  "settings.openchamber.tools.browserProvider.toast.reset": [
+  "{name}"
+ ],
+ "settings.plugins.sidebar.deleteDialog.description": [
+  "{name}"
+ ],
+ "settings.plugins.sidebar.toast.deleted": [
   "{name}"
  ],
  "settings.plugins.registry.banner.updateAvailable.description": [
@@ -932,6 +1042,15 @@
  "settings.mcp.page.connection.previewArgs": [
   "{count}"
  ],
+ "settings.mcp.page.deleteDialog.title": [
+  "{name}"
+ ],
+ "settings.mcp.page.toast.serverDeletedReloadFailed": [
+  "{name}"
+ ],
+ "settings.mcp.page.toast.serverDeleted": [
+  "{name}"
+ ],
  "settings.mcp.page.toast.authorizationCompletedFor": [
   "{name}"
  ],
@@ -1018,6 +1137,9 @@
  "settings.voice.page.preview.voiceLine": [
   "{voiceName}"
  ],
+ "settings.openchamber.visual.field.noThemesMatch": [
+  "{query}"
+ ],
  "settings.openchamber.visual.field.userMessageRenderingAria": [
   "{option}"
  ],
@@ -1055,6 +1177,10 @@
   "{option}"
  ],
  "settings.sourceControl.instance.label": [
+  "{provider}"
+ ],
+ "settings.sourceControl.instance.insecureHttp.message": [
+  "{origin}",
   "{provider}"
  ],
  "settings.sourceControl.instance.otherProvider": [
@@ -1191,6 +1317,22 @@
   "{machine}",
   "{repository}"
  ],
+ "machineWork.move.holderDirty": [
+  "{branch}",
+  "{directory}"
+ ],
+ "machineWork.move.holderDiverged": [
+  "{branch}",
+  "{directory}"
+ ],
+ "machineWork.move.branchDiverged": [
+  "{branch}",
+  "{machine}"
+ ],
+ "machineWork.move.branchClash": [
+  "{branch}",
+  "{machine}"
+ ],
  "machineWork.move.newFiles": [
   "{machine}"
  ],
@@ -1314,6 +1456,9 @@
   "{done}",
   "{total}"
  ],
+ "rightSidebar.contextNotesTodo.todo.actions.editAria": [
+  "{text}"
+ ],
  "rightSidebar.contextNotesTodo.todo.waitingFor": [
   "{todos}"
  ],
@@ -1419,6 +1564,9 @@
  ],
  "contextPanel.surface.canvasAria": [
   "{name}"
+ ],
+ "filesView.artifact.media.tooLarge": [
+  "{limit}"
  ],
  "filesView.artifact.image.previous": [
   "{name}"
@@ -1554,6 +1702,10 @@
  "filesView.editor.importLookupFailed": [
   "{path}"
  ],
+ "filesView.toast.unencodableCharacter": [
+  "{character}",
+  "{encoding}"
+ ],
  "chat.htmlRender.answered": [
   "{summary}"
  ],
@@ -1624,6 +1776,10 @@
  ],
  "updateDialog.restartIn": [
   "{time}"
+ ],
+ "connectLink.headers.confirmMessage": [
+  "{headers}",
+  "{origin}"
  ],
  "machineUpdate.actionNamed": [
   "{machine}"
@@ -1731,6 +1887,9 @@
   "{status}"
  ],
  "updateDialog.error.checkFailed": [
+  "{detail}"
+ ],
+ "updateDialog.error.checkRegistry": [
   "{detail}"
  ],
  "chat.secretRun.title": [
@@ -2031,6 +2190,9 @@
   "{spent}"
  ],
  "settings.openchamber.tools.imageModel.unavailable": [
+  "{model}"
+ ],
+ "settings.voice.opencode.unreadableResponse": [
   "{model}"
  ],
  "chat.sharePage.status.openedAt": [
@@ -2400,6 +2562,9 @@
   "{host}",
   "{machine}"
  ],
+ "settings.machines.window.linkHelp": [
+  "{name}"
+ ],
  "sessions.sidebar.group.empty.machineFolderFailed": [
   "{machine}"
  ],
@@ -2731,6 +2896,9 @@
  "overview.toast.removeFailed": [
   "{name}"
  ],
+ "overview.row.questions": [
+  "{count}"
+ ],
  "contextPanel.browser.spaceTunnelFailedHint": [
   "{url}"
  ],
@@ -2819,6 +2987,27 @@
  "spaces.actions.menuAria": [
   "{label}"
  ],
+ "spaces.delete.title": [
+  "{name}"
+ ],
+ "spaces.delete.chatsNotSaved": [
+  "{name}"
+ ],
+ "spaces.delete.chatTooLarge": [
+  "{title}"
+ ],
+ "spaces.archive.notice": [
+  "{name}"
+ ],
+ "spaces.archive.groupTitle": [
+  "{name}"
+ ],
+ "spaces.archive.readOnlyBanner": [
+  "{name}"
+ ],
+ "spaces.apply.title": [
+  "{name}"
+ ],
  "spaces.apply.summary.single": [
   "{size}"
  ],
@@ -2829,8 +3018,14 @@
  "spaces.apply.morePaths": [
   "{count}"
  ],
+ "spaces.apply.branch.exists": [
+  "{branch}"
+ ],
  "spaces.apply.changes.sinceLastPlural": [
   "{count}"
+ ],
+ "spaces.apply.keptChatsNotSaved": [
+  "{name}"
  ],
  "spaces.apply.refused.ignoredInTheWay": [
   "{path}"
@@ -2911,6 +3106,10 @@
  ],
  "settings.openchamber.spaces.turnOff.stopsPlural": [
   "{count}"
+ ],
+ "settings.openchamber.spaces.turnOff.stillRunning": [
+  "{name}",
+  "{reason}"
  ],
  "settings.openchamber.spaces.switchFailed": [
   "{reason}"
@@ -2996,6 +3195,10 @@
   "{count}",
   "{project}"
  ],
+ "spaces.close.stopFailed": [
+  "{name}",
+  "{reason}"
+ ],
  "sourceBoard.references.open": [
   "{reference}"
  ],
@@ -3057,6 +3260,26 @@
   "{base}"
  ],
  "sourceBoard.merge.method.rebase": [
+  "{base}"
+ ],
+ "sourceBoard.merge.bypass.confirmTitle": [
+  "{reference}"
+ ],
+ "sourceBoard.merge.bypass.despite": [
+  "{base}",
+  "{title}"
+ ],
+ "sourceBoard.merge.bypass.checks": [
+  "{names}"
+ ],
+ "sourceBoard.merge.bypass.checksMore": [
+  "{count}",
+  "{names}"
+ ],
+ "sourceBoard.merge.bypass.behind": [
+  "{base}"
+ ],
+ "sourceBoard.merge.bypass.queue": [
   "{base}"
  ],
  "sourceBoard.toast.merged": [
@@ -3359,11 +3582,20 @@
  "settings.environment.editor.removeAria": [
   "{name}"
  ],
+ "settings.environment.editor.nameTooLong": [
+  "{max}"
+ ],
+ "settings.environment.editor.valueTooLong": [
+  "{max}"
+ ],
  "settings.projects.environment.status.appliedPlural": [
   "{count}"
  ],
  "settings.projects.environment.status.exitCode": [
   "{code}"
+ ],
+ "settings.environment.secrets.alreadySaved": [
+  "{name}"
  ],
  "settings.projects.repository.shared": [
   "{projects}"
@@ -3379,6 +3611,9 @@
  ],
  "settings.providers.remove.confirm.title": [
   "{provider}"
+ ],
+ "settings.providers.remove.confirm.message": [
+  "{files}"
  ],
  "settings.providers.remove.toast.removed": [
   "{provider}"
@@ -3831,6 +4066,9 @@
  "contextTooltips.terminalBrowser.quickKeys.releaseModifier": [
   "{key}"
  ],
+ "contextTooltips.workspace.todo.reopenAria": [
+  "{text}"
+ ],
  "contextTooltips.chat.messageTime": [
   "{time}"
  ],
@@ -4021,6 +4259,12 @@
  "sessions.scheduledTasks.dialog.actions.deleteAria": [
   "{taskName}"
  ],
+ "sessions.scheduledTasks.dialog.confirm.deleteTask": [
+  "{taskName}"
+ ],
+ "sessions.scheduledTasks.dialog.confirm.deleteLoopFile": [
+  "{taskName}"
+ ],
  "sessions.scheduledTasks.dialog.schedule.daily": [
   "{time}"
  ],
@@ -4202,6 +4446,28 @@
  "sessions.sidebar.session.status.lastTurnDuration": [
   "{duration}"
  ],
+ "sessions.sidebar.dialogs.deleteSession.withOneSubtask": [
+  "{count}",
+  "{sessionTitle}"
+ ],
+ "sessions.sidebar.dialogs.deleteSession.withManySubtasks": [
+  "{count}",
+  "{sessionTitle}"
+ ],
+ "sessions.sidebar.dialogs.archiveSession.withOneSubtask": [
+  "{count}",
+  "{sessionTitle}"
+ ],
+ "sessions.sidebar.dialogs.archiveSession.withManySubtasks": [
+  "{count}",
+  "{sessionTitle}"
+ ],
+ "sessions.sidebar.dialogs.deleteSession.single": [
+  "{sessionTitle}"
+ ],
+ "sessions.sidebar.dialogs.archiveSession.single": [
+  "{sessionTitle}"
+ ],
  "sessions.sidebar.dialogs.deleteSessions.singleDescription": [
   "{count}"
  ],
@@ -4214,11 +4480,19 @@
  "sessions.sidebar.dialogs.archiveSessions.pluralDescription": [
   "{count}"
  ],
- "sessions.sidebar.dialogs.deleteResult.singleFailedToDelete": [
-  "{count}"
+ "sessions.sidebar.dialogs.deleteFolder.withOneSubfolder": [
+  "{count}",
+  "{folderName}"
  ],
- "sessions.sidebar.dialogs.deleteResult.manyFailedToDelete": [
-  "{count}"
+ "sessions.sidebar.dialogs.deleteFolder.withManySubfolders": [
+  "{count}",
+  "{folderName}"
+ ],
+ "sessions.sidebar.dialogs.deleteFolder.withContentsNoSubfolders": [
+  "{folderName}"
+ ],
+ "sessions.sidebar.dialogs.deleteFolder.single": [
+  "{folderName}"
  ],
  "sessions.sidebar.dialogs.deleteResult.removedFromDate": [
   "{dateLabel}"
@@ -4697,6 +4971,12 @@
  "contextPanel.iframe.sessionChatTitle": [
   "{sessionID}"
  ],
+ "contextPanel.preview.serverExitedWithLog": [
+  "{log}"
+ ],
+ "contextPanel.preview.noUrlDetectedWithLog": [
+  "{log}"
+ ],
  "sidebarFilesTree.toast.uploadFailedTooLarge": [
   "{limit}",
   "{name}"
@@ -4888,6 +5168,18 @@
  "diffView.hunk.discardTitle": [
   "{index}"
  ],
+ "rightSidebar.contextNotesTodo.search.noResults": [
+  "{query}"
+ ],
+ "rightSidebar.contextNotesTodo.todo.actions.markComplete": [
+  "{text}"
+ ],
+ "rightSidebar.contextNotesTodo.todo.actions.send": [
+  "{text}"
+ ],
+ "rightSidebar.contextNotesTodo.todo.actions.reorder": [
+  "{text}"
+ ],
  "inlineComment.range.lines": [
   "{end}",
   "{start}"
@@ -4920,6 +5212,10 @@
  "chat.goal.usage.turns": [
   "{turns}"
  ],
+ "terminalView.stream.processExitedMessage": [
+  "{exitCodeSegment}",
+  "{signalSegment}"
+ ],
  "terminalView.stream.processExitedWithCode": [
   "{exitCode}"
  ],
@@ -4931,6 +5227,12 @@
  ],
  "directoryExplorerDialog.actions.addSelected": [
   "{count}"
+ ],
+ "directoryExplorerDialog.actions.addNamed": [
+  "{name}"
+ ],
+ "directoryExplorerDialog.actions.createNamed": [
+  "{name}"
  ],
  "directoryExplorerDialog.browse.willCreate": [
   "{name}"
@@ -4980,8 +5282,17 @@
  "session.newWorktree.error.attachLinkedFailed": [
   "{item}"
  ],
+ "session.newWorktree.trust.confirmation": [
+  "{actions}"
+ ],
  "session.newWorktree.toast.worktreeCreatedDescription": [
   "{target}"
+ ],
+ "session.newWorktree.toast.startFolderMissing": [
+  "{folder}"
+ ],
+ "session.newWorktree.toast.startFolderUnverified": [
+  "{folder}"
  ],
  "session.newWorktree.toast.branchBackup": [
   "{backup}",
@@ -5042,6 +5353,9 @@
  "chat.questionCard.questionFallback": [
   "{index}"
  ],
+ "chat.textSelection.toast.addToNotesTooLong": [
+  "{limit}"
+ ],
  "chat.messageSelection.count": [
   "{count}"
  ],
@@ -5056,6 +5370,12 @@
  ],
  "chat.dictation.downloadingModelProgress": [
   "{percent}"
+ ],
+ "chat.chatInput.toast.agentUnavailable": [
+  "{agent}"
+ ],
+ "chat.chatInput.toast.skillLoadFailed": [
+  "{skill}"
  ],
  "chat.chatInput.toast.addedFileMentions": [
   "{count}"
@@ -5072,11 +5392,34 @@
   "{files}",
   "{model}"
  ],
+ "chat.chatInput.toast.videoOverDirectLimit": [
+  "{files}",
+  "{limit}",
+  "{model}"
+ ],
  "chat.chatInput.toast.textModelImageSaveFailed": [
   "{files}"
  ],
  "chat.chatInput.toast.imageCopySaveFailed": [
   "{files}"
+ ],
+ "chat.downscale.uploadLimit": [
+  "{limit}",
+  "{size}"
+ ],
+ "chat.downscale.directLimit": [
+  "{limit}",
+  "{size}"
+ ],
+ "chat.downscale.compress": [
+  "{resolution}",
+  "{size}"
+ ],
+ "chat.chatInput.toast.fileSaveFailed": [
+  "{files}"
+ ],
+ "chat.chatInput.toast.someFilesSkipped": [
+  "{summary}"
  ],
  "chat.toolOutputDialog.mermaid.readFileFailedWithStatus": [
   "{status}"
@@ -5116,6 +5459,12 @@
  ],
  "chat.modelControls.rememberedVariantTooltip": [
   "{variant}"
+ ],
+ "chat.modelControls.agentUnavailable": [
+  "{agent}"
+ ],
+ "chat.modelControls.modelUnavailable": [
+  "{model}"
  ],
  "chat.modelControls.favoriteAgentsCycleHint": [
   "{shortcut}"
@@ -5216,6 +5565,18 @@
  "desktopHostSwitcher.startup.connectingTo": [
   "{host}"
  ],
+ "desktopHostSwitcher.toast.sshConnected": [
+  "{host}"
+ ],
+ "desktopHostSwitcher.toast.sshFailedToConnect": [
+  "{host}"
+ ],
+ "desktopHostSwitcher.toast.instanceUnreachable": [
+  "{host}"
+ ],
+ "desktopHostSwitcher.toast.relayLimit": [
+  "{host}"
+ ],
  "goToLineDialog.helper.currentLineRange": [
   "{current}",
   "{max}"
@@ -5225,6 +5586,15 @@
  ],
  "onboarding.remoteConnection.status.connectedSuccessfully": [
   "{latencyMs}"
+ ],
+ "onboarding.desktopRecovery.remoteUnreachable.description": [
+  "{host}"
+ ],
+ "onboarding.desktopRecovery.incompatibleServer.description": [
+  "{host}"
+ ],
+ "onboarding.desktopRecovery.remoteIncompatible.description": [
+  "{host}"
  ],
  "startup.serverOutdated.description": [
   "{version}"
@@ -5239,6 +5609,9 @@
   "{directory}"
  ],
  "updateDialog.desktopHostInstall": [
+  "{version}"
+ ],
+ "updateDialog.containerInstall": [
   "{version}"
  ],
  "updateDialog.openCodeTooOld": [
@@ -5364,6 +5737,9 @@
   "{name}"
  ],
  "contextFileOpen.failure.unreadable": [
+  "{name}"
+ ],
+ "contextFileOpen.failure.ambiguous": [
   "{name}"
  ],
  "quota.reset.inDuration": [
