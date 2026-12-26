@@ -446,6 +446,37 @@ Stop-AppIfRunning -Force:$Force
 
 $appVersion = Get-AppVersion -InstallDir $install
 Write-Step "Версия приложения: $appVersion"
+
+# 2.12.x: бандл перешёл на backtick-строки, старые regex-якоря ниже его не видят.
+# Для 2.12+ используем tools/patch_desktop.py (Python 3), он поддерживает оба формата.
+if ($appVersion -match '^2\.(1[2-9]|[2-9]\d)\.') {
+  $py = Get-Command python -ErrorAction SilentlyContinue
+  if (-not $py) { $py = Get-Command py -ErrorAction SilentlyContinue }
+  if (-not $py) { throw "Для OpenChamber $appVersion нужен Python 3 (не найден в PATH)." }
+  $patchPy = $null
+  if ($scriptDir) {
+    $localPy = Join-Path $scriptDir 'tools\patch_desktop.py'
+    if (Test-Path -LiteralPath $localPy) { $patchPy = $localPy }
+  }
+  if (-not $patchPy) {
+    $toolsDir = Join-Path $env:TEMP 'openchamber-ru'
+    if (-not (Test-Path -LiteralPath $toolsDir)) { New-Item -ItemType Directory -Path $toolsDir -Force | Out-Null }
+    $patchPy = Join-Path $toolsDir 'patch_desktop.py'
+    Write-Step 'Скачиваю патчер tools/patch_desktop.py'
+    Invoke-WebRequest -Uri "$script:SourceBase/tools/patch_desktop.py?$([DateTimeOffset]::UtcNow.ToUnixTimeSeconds())" -OutFile $patchPy -UseBasicParsing -Headers @{ 'Cache-Control' = 'no-cache' }
+  }
+  $ruPathMsg = Get-MessagesFile 'ru.ts'
+  $null = Get-MessagesFile 'ru.settings.ts'
+  $msgDir = Split-Path -Parent $ruPathMsg
+  Write-Step 'Накладываю перевод (патчер Python)...'
+  & $py.Source $patchPy --install $install --messages $msgDir
+  if ($LASTEXITCODE -ne 0) { throw "Патчер завершился с ошибкой (код $LASTEXITCODE)." }
+  Write-Ok 'Русский перевод успешно установлен.'
+  Write-Host '  1. Полностью выйдите из OpenChamber (трей -> Quit).' -ForegroundColor White
+  Write-Host '  2. Запустите OpenChamber снова.' -ForegroundColor White
+  exit 0
+}
+
 $stampPath = Join-Path $assets '.ru-patch.json'
 $stamp = Read-PatchStamp -StampPath $stampPath
 

@@ -2,9 +2,9 @@
 
 [English below](#english)
 
-![OpenChamber 2.11.2](https://img.shields.io/badge/OpenChamber-2.11.2-blue)
+![OpenChamber 2.12.1](https://img.shields.io/badge/OpenChamber-2.12.1-blue)
 ![RU coverage](https://img.shields.io/badge/RU-100%25-success)
-![Keys](https://img.shields.io/badge/keys-12%20176-blue)
+![Keys](https://img.shields.io/badge/keys-12%20396-blue)
 ![No personal secrets](https://img.shields.io/badge/secrets-none-green)
 
 ## Русский
@@ -128,6 +128,14 @@ canary-релиза: там лежат несжатые веб-ассеты сб
 переведены вручную в `translations/2.11.2-canary.20261222.json`. Покрытие — **100 %**
 (12 176 ключей).
 
+### OpenChamber 2.12.1-canary
+
+Для сборки **2.12.1-canary.20261225.71** словарь синхронизирован с новой веб-сборкой
+(12 396 ключей, покрытие **100 %**). В 2.12.x минифицированный бандл перешёл на
+backtick-строки, поэтому установщик для 2.12+ использует `tools/patch_desktop.py`
+(поддерживает оба формата записи строк). Патч проверен на установленной сборке:
+чанк `ru-<hash>.js`, штамп `.ru-patch.json`, `node --check` — без ошибок.
+
 ### Файлы
 
 | Путь | Что |
@@ -146,6 +154,7 @@ canary-релиза: там лежат несжатые веб-ассеты сб
 | `tools/auto_translate.py` | поиск и перевод новых ключей / find + translate new keys |
 | `tools/merge_translations.py` | слияние JSON в TS и чистка / merge JSON into TS + prune |
 | `tools/verify.py` | проверка покрытия и плейсхолдеров / coverage + placeholder check |
+| `tools/patch_desktop.py` | патч установленного приложения (2.12+ и старый формат) / desktop patcher |
 | `guard/` | локальная защита от обновлений / local update guard |
 | `install*.ps1`, `uninstall*.ps1`, `*.cmd` | установщик / installer |
 
@@ -275,6 +284,14 @@ status breakdown, Lead/Squad, onboarding tour, update dialog) — all translated
 in `translations/2.11.2-canary.20261222.json`. Dictionary coverage is **100 %**
 (12 176 keys).
 
+### OpenChamber 2.12.1-canary
+
+Build **2.12.1-canary.20261225.71** syncs the dictionary with the new web bundle
+(12 396 keys, **100 %** coverage). The 2.12.x minified bundle switched to backtick
+template literals, so the installer uses `tools/patch_desktop.py` for 2.12+ (it
+supports both quote styles). The patch was verified on the installed build: chunk
+`ru-<hash>.js`, `.ru-patch.json` stamp, `node --check` all pass.
+
 ### Files
 
 | Path | What |
@@ -293,6 +310,7 @@ in `translations/2.11.2-canary.20261222.json`. Dictionary coverage is **100 %**
 | `tools/auto_translate.py` | find + translate new keys |
 | `tools/merge_translations.py` | merge JSON into TS + prune dead keys |
 | `tools/verify.py` | coverage + placeholder check |
+| `tools/patch_desktop.py` | desktop patcher (2.12+ and legacy layout) |
 | `guard/` | local update guard |
 | `install*.ps1`, `uninstall*.ps1`, `*.cmd` | installer |
 

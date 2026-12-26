@@ -74,9 +74,9 @@ function Get-PatchState {
   $core = Read-Text -Path (Join-Path $Assets $stamp.core)
   $markers = @(
     'common\.language\.russian',
-    ',"ru"\]',
-    'ru:"common\.language\.russian"',
-    'startsWith\("ru-"\)'
+    '(?:,"ru"\]|,`ru`\])',
+    '(?:ru:"common\.language\.russian"|ru:`common\.language\.russian`)',
+    'startsWith\((?:`ru-`|"ru-"\))'
   )
   if ($stamp.chunk) { $markers += [regex]::Escape($stamp.chunk) }
   foreach ($m in $markers) {
@@ -84,7 +84,7 @@ function Get-PatchState {
   }
   if ($stamp.intl) {
     $intl = Read-Text -Path (Join-Path $Assets $stamp.intl)
-    if ($intl -notmatch 'ru:"ru-RU"') { return @{ Healthy = $false; Reason = 'intl map lost' } }
+    if ($intl -notmatch 'ru:(?:"ru-RU"|`ru-RU`)') { return @{ Healthy = $false; Reason = 'intl map lost' } }
   }
   if ($stamp.tips) {
     $tips = Read-Text -Path (Join-Path $Assets $stamp.tips)
