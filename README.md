@@ -154,7 +154,8 @@ backtick-строки, поэтому установщик для 2.12+ испо
 | `tools/auto_translate.py` | поиск и перевод новых ключей / find + translate new keys |
 | `tools/merge_translations.py` | слияние JSON в TS и чистка / merge JSON into TS + prune |
 | `tools/verify.py` | проверка покрытия и плейсхолдеров / coverage + placeholder check |
-| `tools/patch_desktop.py` | патч установленного приложения (2.12+ и старый формат) / desktop patcher |
+| `tools/patch_desktop.py` | патч установленного приложения (2.12+ и старый формат, Python) / Python desktop patcher |
+| `tools/patch-desktop-212.ps1` | патч 2.12+ без Python (для брендированного установщика) / Python-free 2.12+ patcher |
 | `guard/` | локальная защита от обновлений / local update guard |
 | `install*.ps1`, `uninstall*.ps1`, `*.cmd` | установщик / installer |
 
@@ -310,7 +311,8 @@ supports both quote styles). The patch was verified on the installed build: chun
 | `tools/auto_translate.py` | find + translate new keys |
 | `tools/merge_translations.py` | merge JSON into TS + prune dead keys |
 | `tools/verify.py` | coverage + placeholder check |
-| `tools/patch_desktop.py` | desktop patcher (2.12+ and legacy layout) |
+| `tools/patch_desktop.py` | desktop patcher (2.12+ and legacy layout, Python) |
+| `tools/patch-desktop-212.ps1` | Python-free desktop patcher for 2.12+ (used by the branded installer) |
 | `guard/` | local update guard |
 | `install*.ps1`, `uninstall*.ps1`, `*.cmd` | installer |
 
