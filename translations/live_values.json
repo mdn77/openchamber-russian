@@ -513,15 +513,6 @@
  "settings.machineUnavailable.failed.description": [
   "{machine}"
  ],
- "settings.machines.route.direct": [
-  "{address}"
- ],
- "settings.machines.route.ssh": [
-  "{address}"
- ],
- "settings.machines.route.active": [
-  "{route}"
- ],
  "settings.machines.actions": [
   "{name}"
  ],
@@ -546,6 +537,18 @@
  "settings.providers.page.quotaCredentials.saved": [
   "{provider}"
  ],
+ "settings.providers.page.quotaCredentials.valid": [
+  "{provider}"
+ ],
+ "settings.providers.page.quotaCredentials.deleted": [
+  "{provider}"
+ ],
+ "settings.providers.page.quotaCredentials.validateFailed": [
+  "{provider}"
+ ],
+ "settings.providers.page.quotaCredentials.deleteFailed": [
+  "{provider}"
+ ],
  "settings.view.actions.closeSettingsWithShortcut": [
   "{shortcut}"
  ],
@@ -556,18 +559,6 @@
   "{name}"
  ],
  "settings.snippets.sidebar.dialog.deleteDescription": [
-  "{name}"
- ],
- "settings.promptTemplates.sidebar.total": [
-  "{count}"
- ],
- "settings.promptTemplates.sidebar.toast.deleted": [
-  "{name}"
- ],
- "settings.promptTemplates.sidebar.dialog.deleteDescription": [
-  "{name}"
- ],
- "settings.promptTemplates.sidebar.renameDialog.description": [
   "{name}"
  ],
  "settings.openchamber.tunnel.note.startModeAndGenerateLink": [
@@ -598,20 +589,11 @@
   "{invalidatedSessionCount}",
   "{revokedBootstrapCount}"
  ],
- "settings.remoteInstances.sidebar.total": [
-  "{count}"
- ],
  "settings.sourceControl.token.scopes": [
   "{scopes}"
  ],
  "settings.remoteInstances.clientAuth.relayConflict.confirmMessage": [
   "{action}"
- ],
- "settings.remoteInstances.relay.status.clientsOne": [
-  "{count}"
- ],
- "settings.remoteInstances.relay.status.clientsMany": [
-  "{count}"
  ],
  "settings.remoteInstances.page.patternDialog.descriptionWithHost": [
   "{host}"
@@ -733,12 +715,6 @@
  "settings.agents.page.permissionsEditor.patternActionAria": [
   "{key}"
  ],
- "settings.agents.page.permissions.globalSummary": [
-  "{summary}"
- ],
- "settings.agents.page.permissions.rulesSummary": [
-  "{summary}"
- ],
  "settings.behavior.page.warning.description": [
   "{path}"
  ],
@@ -758,6 +734,9 @@
   "{name}"
  ],
  "settings.commands.sidebar.toast.commandReset": [
+  "{name}"
+ ],
+ "settings.commands.sidebar.toast.commandRenamed": [
   "{name}"
  ],
  "settings.gitIdentities.page.toast.profileDeleted": [
@@ -835,16 +814,9 @@
  "settings.skills.catalog.add.scanResult": [
   "{count}"
  ],
- "settings.skills.catalog.installFromRepo.badge.installed": [
-  "{scope}",
-  "{source}"
- ],
  "settings.skills.catalog.installFromRepo.selectedCount": [
   "{selected}",
   "{total}"
- ],
- "settings.skills.catalog.installFromRepo.toast.installedCount": [
-  "{count}"
  ],
  "settings.skills.catalog.page.source.skillsCount": [
   "{count}"
@@ -935,9 +907,6 @@
  "settings.plugins.update.toast.failed": [
   "{name}"
  ],
- "settings.openchamber.keyboardShortcuts.warning.contextualPrefix": [
-  "{action}"
- ],
  "settings.openchamber.keyboardShortcuts.dialog.title": [
   "{action}"
  ],
@@ -973,26 +942,11 @@
  "settings.usage.page.window.giftResetExpires": [
   "{time}"
  ],
- "settings.usage.pace.predictionTooltip": [
-  "{prediction}"
- ],
- "settings.usage.pace.wait": [
-  "{duration}"
- ],
- "settings.usage.pace.prediction": [
-  "{prediction}"
- ],
- "settings.usage.pace.rate": [
-  "{rate}"
- ],
  "settings.usage.card.resetsAt": [
   "{time}"
  ],
  "settings.usage.card.resetsIn": [
   "{duration}"
- ],
- "settings.remoteInstances.page.empty.noInstancesWithImports": [
-  "{count}"
  ],
  "settings.openchamber.worktrees.list.deleteWorktreeAria": [
   "{name}"
@@ -1024,9 +978,6 @@
  "settings.providers.page.custom.discovery.outputValue": [
   "{value}"
  ],
- "settings.providers.page.auth.oauthMethodFallback": [
-  "{index}"
- ],
  "settings.providers.page.auth.oauth.promptRequired": [
   "{field}"
  ],
@@ -1051,13 +1002,7 @@
  "settings.mcp.page.toast.serverDeleted": [
   "{name}"
  ],
- "settings.mcp.page.toast.authorizationCompletedFor": [
-  "{name}"
- ],
  "settings.mcp.page.toast.importedVariablesCount": [
-  "{count}"
- ],
- "settings.mcp.page.toast.pastedArgumentsCount": [
   "{count}"
  ],
  "settings.openchamber.git.optionAria": [
@@ -1114,12 +1059,6 @@
  "settings.notifications.page.template.defaults.subtask.message": [
   "{model_name}"
  ],
- "settings.notifications.page.summary.maxLengthHint": [
-  "{last_message}"
- ],
- "settings.voice.page.stt.modelDownloadingProgress": [
-  "{percent}"
- ],
  "settings.voice.page.conversationHint": [
   "{mode}"
  ],
@@ -1139,18 +1078,6 @@
  ],
  "settings.openchamber.visual.field.noThemesMatch": [
   "{query}"
- ],
- "settings.openchamber.visual.field.userMessageRenderingAria": [
-  "{option}"
- ],
- "settings.openchamber.visual.field.mermaidRenderingAria": [
-  "{option}"
- ],
- "settings.openchamber.visual.field.diffLayoutAria": [
-  "{option}"
- ],
- "settings.openchamber.visual.field.queueMessagesByDefaultTooltip": [
-  "{modifier}"
  ],
  "settings.openchamber.visual.field.largeTextPasteOptionAria": [
   "{option}"
@@ -1172,9 +1099,6 @@
  ],
  "settings.magicPrompts.page.error.globalInvalid": [
   "{reason}"
- ],
- "settings.openchamber.visual.field.followUpBehaviorAria": [
-  "{option}"
  ],
  "settings.sourceControl.instance.label": [
   "{provider}"
@@ -1262,9 +1186,6 @@
  ],
  "machineWork.send.sending": [
   "{machine}"
- ],
- "settings.machines.route.relay": [
-  "{address}"
  ],
  "machineWork.accountMachines.refused": [
   "{name}"
@@ -1724,6 +1645,10 @@
  "contextPanel.browser.auth.title": [
   "{site}"
  ],
+ "sessionAuth.error.otherMachine": [
+  "{answering}",
+  "{expected}"
+ ],
  "sessionAuth.account.browser.expires": [
   "{time}"
  ],
@@ -2105,6 +2030,9 @@
  ],
  "opencode.proxy.unsupportedNode.description": [
   "{version}"
+ ],
+ "opencode.watchLimit.description": [
+  "{command}"
  ],
  "chat.workStatus.usageAccounts.cooldown": [
   "{time}"
@@ -2531,9 +2459,6 @@
   "{machine}",
   "{url}"
  ],
- "chat.chatInput.machines.currentBranch": [
-  "{branch}"
- ],
  "contextPanel.browser.machinePreviewOnlyOnHub.title": [
   "{machine}"
  ],
@@ -2577,9 +2502,6 @@
  ],
  "settings.machines.slots.idle": [
   "{total}"
- ],
- "settings.machines.slots.canRunMany": [
-  "{count}"
  ],
  "settings.machines.add.addressHelp": [
   "{machine}"
@@ -2761,22 +2683,7 @@
   "{elapsed}",
   "{minutes}"
  ],
- "chat.leadDigest.summary.asksYou": [
-  "{count}"
- ],
  "chat.leadDigest.summary.working": [
-  "{count}"
- ],
- "chat.leadDigest.summary.waiting": [
-  "{count}"
- ],
- "chat.leadDigest.summary.needsLead": [
-  "{count}"
- ],
- "chat.leadDigest.summary.failed": [
-  "{count}"
- ],
- "chat.leadDigest.summary.done": [
   "{count}"
  ],
  "sessions.sidebar.session.menu.handToNamedLead": [
@@ -3309,9 +3216,6 @@
  "sourceBoard.tracker.statusAria": [
   "{status}"
  ],
- "sourceBoard.reply.commentShortcut": [
-  "{shortcut}"
- ],
  "sourceBoard.reply.toast.commented": [
   "{reference}"
  ],
@@ -3739,9 +3643,6 @@
  "integrationsCatalog.plugin.confirm.description": [
   "{spec}"
  ],
- "integrationsCatalog.plugin.confirm.license": [
-  "{license}"
- ],
  "diffFind.countAria": [
   "{current}",
   "{total}"
@@ -4060,6 +3961,9 @@
  "contextTooltips.tracker.submitTo": [
   "{branch}"
  ],
+ "walkthrough.outdated.description": [
+  "{count}"
+ ],
  "contextTooltips.terminalBrowser.quickKeys.holdModifier": [
   "{key}"
  ],
@@ -4187,12 +4091,6 @@
  "mobile.instances.confirmDeleteAria": [
   "{label}"
  ],
- "mobile.sessions.newChatCta": [
-  "{project}"
- ],
- "mobile.sessions.showArchived": [
-  "{count}"
- ],
  "mobile.sessions.editProjectAria": [
   "{label}"
  ],
@@ -4200,12 +4098,6 @@
   "{label}"
  ],
  "mobile.sessions.dragHandleAria": [
-  "{label}"
- ],
- "mobile.sessions.moveUpAria": [
-  "{label}"
- ],
- "mobile.sessions.moveDownAria": [
   "{label}"
  ],
  "mobile.sessions.removeProjectAria": [
@@ -4218,9 +4110,6 @@
   "{label}"
  ],
  "mobile.sessions.archiveSessionAria": [
-  "{title}"
- ],
- "mobile.sessions.cancelArchiveAria": [
   "{title}"
  ],
  "mobile.sessions.renameSessionAria": [
@@ -4241,17 +4130,11 @@
  "mobile.projectEdit.deleteWorktreeArchiveNote": [
   "{count}"
  ],
- "mobile.sessions.showMore": [
-  "{count}"
- ],
  "mobile.sessions.project.sessionsPlural": [
   "{count}"
  ],
  "mobile.files.backToParentAria": [
   "{name}"
- ],
- "mobile.changes.branchLabel": [
-  "{branch}"
  ],
  "sessions.scheduledTasks.dialog.actions.editAria": [
   "{taskName}"
@@ -4326,13 +4209,6 @@
  ],
  "multirun.launcher.toast.partialFailure": [
   "{failed}"
- ],
- "multirun.modelMultiSelect.validation.minOnly": [
-  "{min}"
- ],
- "multirun.modelMultiSelect.validation.minToMax": [
-  "{max}",
-  "{min}"
  ],
  "sessions.sidebar.header.search.matchCountSingle": [
   "{count}"
@@ -4494,24 +4370,14 @@
  "sessions.sidebar.dialogs.deleteFolder.single": [
   "{folderName}"
  ],
- "sessions.sidebar.dialogs.deleteResult.removedFromDate": [
-  "{dateLabel}"
- ],
  "sessions.sidebar.dialogs.worktreeDelete.descriptionOneLinked": [
   "{count}"
  ],
  "sessions.sidebar.dialogs.worktreeDelete.descriptionManyLinked": [
   "{count}"
  ],
- "sessions.sidebar.dialogs.sessionDelete.descriptionOneWithDate": [
-  "{dateLabel}"
- ],
  "sessions.sidebar.dialogs.sessionDelete.descriptionMany": [
   "{count}"
- ],
- "sessions.sidebar.dialogs.sessionDelete.descriptionManyWithDate": [
-  "{count}",
-  "{dateLabel}"
  ],
  "sessions.sidebar.dialogs.sessionList.more": [
   "{count}"
@@ -4527,25 +4393,6 @@
  "sessions.sidebar.session.action.upstreamError": [
   "{message}",
   "{status}"
- ],
- "sessions.sidebar.group.pr.checksPassed": [
-  "{success}",
-  "{total}"
- ],
- "sessions.sidebar.group.pr.failingCount": [
-  "{count}"
- ],
- "sessions.sidebar.group.pr.pendingCount": [
-  "{count}"
- ],
- "sessions.sidebar.group.pr.mergeState": [
-  "{state}"
- ],
- "sessions.sidebar.group.showMoreSingle": [
-  "{count}"
- ],
- "sessions.sidebar.group.showMorePlural": [
-  "{count}"
  ],
  "sessions.sidebar.group.expandAria": [
   "{label}"
@@ -4572,9 +4419,6 @@
   "{folderName}"
  ],
  "sessions.sidebar.folderItem.draftDestination": [
-  "{folderName}"
- ],
- "sessions.sidebar.folderItem.newSubfolderAria": [
   "{folderName}"
  ],
  "sessions.sidebar.folderItem.renameAria": [
@@ -4632,16 +4476,10 @@
  "gitView.changes.revertFileAria": [
   "{path}"
  ],
- "gitView.changes.selectFileAria": [
-  "{path}"
- ],
  "gitView.changes.stageDirectoryAria": [
   "{path}"
  ],
  "gitView.changes.stageFileAria": [
-  "{path}"
- ],
- "gitView.changes.toggleDirectorySelectionAria": [
   "{path}"
  ],
  "gitView.changes.unstageDirectoryAria": [
@@ -4675,12 +4513,6 @@
  "gitView.conflict.errorLoadingDetails": [
   "{message}"
  ],
- "gitView.empty.pullBehindPlural": [
-  "{count}"
- ],
- "gitView.empty.pullBehindSingle": [
-  "{count}"
- ],
  "gitView.identity.unavailableHost": [
   "{host}"
  ],
@@ -4702,9 +4534,6 @@
  ],
  "gitView.history.actions.conflictToastDescription": [
   "{files}"
- ],
- "gitView.history.largeDiffTitle": [
-  "{count}"
  ],
  "gitView.integrate.commitsMovedDescriptionPlural": [
   "{branch}",
@@ -4762,17 +4591,7 @@
  "gitView.sync.fetchFromRemote": [
   "{name}"
  ],
- "gitView.sync.pullTooltipBehind": [
-  "{count}"
- ],
- "gitView.sync.pushTooltipAhead": [
-  "{count}"
- ],
  "gitView.sync.syncChangesTooltip": [
-  "{ahead}",
-  "{behind}"
- ],
- "gitView.sync.syncChangesWithCounts": [
   "{ahead}",
   "{behind}"
  ],
@@ -4971,12 +4790,6 @@
  "contextPanel.iframe.sessionChatTitle": [
   "{sessionID}"
  ],
- "contextPanel.preview.serverExitedWithLog": [
-  "{log}"
- ],
- "contextPanel.preview.noUrlDetectedWithLog": [
-  "{log}"
- ],
  "sidebarFilesTree.toast.uploadFailedTooLarge": [
   "{limit}",
   "{name}"
@@ -5086,9 +4899,6 @@
  "contextSidebar.context.percentUsed": [
   "{percent}"
  ],
- "planView.error.writePlanFileFailed": [
-  "{status}"
- ],
  "diffView.change.renamedFrom": [
   "{from}"
  ],
@@ -5187,6 +4997,9 @@
  "inlineComment.input.placeholder": [
   "{shortcut}"
  ],
+ "inlineComment.toast.emptyEdit": [
+  "{file}"
+ ],
  "header.services.openWithCurrent": [
   "{current}"
  ],
@@ -5195,12 +5008,6 @@
  ],
  "header.services.remoteUpdate.available": [
   "{version}"
- ],
- "header.actions.planWithShortcut": [
-  "{shortcut}"
- ],
- "header.actions.terminalPanelWithShortcut": [
-  "{shortcut}"
  ],
  "chat.goal.usage.tokens": [
   "{used}"
@@ -5243,9 +5050,6 @@
  "directoryExplorerDialog.toast.addedProjects": [
   "{count}"
  ],
- "aboutDialog.versionLabel": [
-  "{version}"
- ],
  "aboutDialog.openChamberVersionLabel": [
   "{version}"
  ],
@@ -5258,13 +5062,7 @@
  "helpDialog.proTips.commandPalette": [
   "{shortcut}"
  ],
- "header.actions.rightSidebarWithShortcut": [
-  "{shortcut}"
- ],
  "header.actions.openSessionsWithShortcut": [
-  "{shortcut}"
- ],
- "header.actions.newSessionWithShortcut": [
   "{shortcut}"
  ],
  "session.newWorktree.actions.startFromRepository.pullRequest": [
@@ -5298,10 +5096,6 @@
   "{backup}",
   "{branch}"
  ],
- "chat.fileAttachment.toast.tooLarge": [
-  "{name}",
-  "{size}"
- ],
  "chat.fileAttachment.toast.overSendLimit": [
   "{name}",
   "{size}"
@@ -5321,22 +5115,9 @@
  "chat.emptyState.draftTitleWithProject": [
   "{project}"
  ],
- "chat.timeline.relative.minutesAgo": [
-  "{count}"
- ],
- "chat.timeline.relative.hoursAgo": [
-  "{count}"
- ],
- "chat.timeline.relative.daysAgo": [
-  "{count}"
- ],
  "chat.statusRow.modelStatus": [
   "{model}",
   "{status}"
- ],
- "chat.statusRow.summary.activeLeft": [
-  "{active}",
-  "{left}"
  ],
  "chat.revert.toast.undo": [
   "{preview}"
@@ -5445,15 +5226,6 @@
  "chat.toolPart.openSubtask": [
   "{type}"
  ],
- "chat.permissionToast.actions.approveOnceAriaWithSession": [
-  "{session}"
- ],
- "chat.permissionToast.actions.approveAlwaysAriaWithSession": [
-  "{session}"
- ],
- "chat.permissionToast.actions.denyAriaWithSession": [
-  "{session}"
- ],
  "chat.modelControls.inheritedVariantTooltip": [
   "{variant}"
  ],
@@ -5485,9 +5257,6 @@
  "commandPalette.messages.indexing": [
   "{done}",
   "{total}"
- ],
- "branchPickerDialog.description.localBranchesForProject": [
-  "{project}"
  ],
  "openInApp.actions.openInAria": [
   "{app}"
@@ -5561,9 +5330,6 @@
  ],
  "desktopHostSwitcher.error.pairingFailed": [
   "{status}"
- ],
- "desktopHostSwitcher.startup.connectingTo": [
-  "{host}"
  ],
  "desktopHostSwitcher.toast.sshConnected": [
   "{host}"
@@ -5667,9 +5433,6 @@
  ],
  "markdownRenderer.code.run.failed": [
   "{code}"
- ],
- "markdownRenderer.table.toast.downloadedAsFormat": [
-  "{format}"
  ],
  "common.date.yesterdayWithTime": [
   "{time}"
