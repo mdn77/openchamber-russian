@@ -154,10 +154,10 @@ if ($core.Contains($chunkName) -and $core -match '===`ru`\?await\s+\w+\(\(\)=>im
 if ($core -match 'restoreLocale:\(\)=>\{[^{}]*?[`"]ru[`"],`startup`') {
   $states['init'] = 'already'
 } else {
-  $m = [regex]::Match($core, '(restoreLocale:\(\)=>\{[^{}]*?\b[A-Za-z_$][\w$]*\()ne\(\),(`|")startup\2')
+  $m = [regex]::Match($core, '(restoreLocale:\(\)=>\{[^{}]*?\b[A-Za-z_$][\w$]*\()([A-Za-z_$][\w$]*)\(\)(,\s*(?:`|")startup)')
   if ($m.Success) {
-    $q = $m.Groups[2].Value
-    $repl = $m.Groups[1].Value + $q + 'ru' + $q + ',' + $q + 'startup' + $q
+    $q = if ($m.Groups[3].Value.Contains('`')) { '`' } else { '"' }
+    $repl = $m.Groups[1].Value + $q + 'ru' + $q + $m.Groups[3].Value
     $core = $core.Substring(0, $m.Index) + $repl + $core.Substring($m.Index + $m.Length)
     $states['init'] = 'patched'
   } else {

@@ -199,7 +199,7 @@ def patch_core(text: str, chunk_name: str) -> tuple[str, dict[str, str]]:
         else:
             states["import"] = "FAILED"
 
-    # 6. startup locale: restoreLocale uses ne() -> force `ru`
+    # 6. startup locale: restoreLocale calls a locale getter -> force `ru`
     if re.search(
         r'restoreLocale:\(\)=>\{[^{}]*?[`"]ru[`"],`startup`|restoreLocale:\(\)=>\{[^{}]*?[`"]ru[`"],"startup"',
         text,
@@ -207,12 +207,12 @@ def patch_core(text: str, chunk_name: str) -> tuple[str, dict[str, str]]:
         states["init"] = "already"
     else:
         m = re.search(
-            r'(restoreLocale:\(\)=>\{[^{}]*?\b[A-Za-z_$][\w$]*\()ne\(\),(`|")startup\2',
+            r'(restoreLocale:\(\)=>\{[^{}]*?\b[A-Za-z_$][\w$]*\()([A-Za-z_$][\w$]*)\(\)(,\s*(?:`|")startup)',
             text,
         )
         if m:
-            q = m.group(2)
-            repl = m.group(1) + q + "ru" + q + "," + q + "startup" + q
+            q = "`" if "`" in m.group(3) else '"'
+            repl = m.group(1) + q + "ru" + q + m.group(3)
             text = text[: m.start()] + repl + text[m.end() :]
             states["init"] = "patched"
         else:
