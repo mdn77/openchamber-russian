@@ -2,9 +2,9 @@
 
 [English below](#english)
 
-![OpenChamber 2.12.1](https://img.shields.io/badge/OpenChamber-2.12.1-blue)
+![OpenChamber 2.12.2](https://img.shields.io/badge/OpenChamber-2.12.2-blue)
 ![RU coverage](https://img.shields.io/badge/RU-100%25-success)
-![Keys](https://img.shields.io/badge/keys-12%20396-blue)
+![Keys](https://img.shields.io/badge/keys-11%20544-blue)
 ![No personal secrets](https://img.shields.io/badge/secrets-none-green)
 
 ## Русский
@@ -127,6 +127,14 @@ canary-релиза: там лежат несжатые веб-ассеты сб
 и входящие, сводка работы, Lead/Squad, стартовый обзор, диалог обновления) — все
 переведены вручную в `translations/2.11.2-canary.20261222.json`. Покрытие — **100 %**
 (12 176 ключей).
+
+### OpenChamber 2.12.2-canary
+
+Для сборки **2.12.2-canary.20261227.73** словарь синхронизирован с актуальной
+веб-сборкой: **11 544 ключа**, покрытие **100 %**, несовпадений плейсхолдеров нет.
+В этой сборке переименована внутренняя функция выбора локали, поэтому патчеры
+`tools/patch-desktop-212.ps1` и `tools/patch_desktop.py` обновлены — патч снова
+накладывается и сторож видит его как здоровый.
 
 ### OpenChamber 2.12.1-canary
 
@@ -284,6 +292,14 @@ Build **2.11.2-canary.20261222.67** adds 129 new keys (shared pages and inbox, w
 status breakdown, Lead/Squad, onboarding tour, update dialog) — all translated manually
 in `translations/2.11.2-canary.20261222.json`. Dictionary coverage is **100 %**
 (12 176 keys).
+
+### OpenChamber 2.12.2-canary
+
+Build **2.12.2-canary.20261227.73** syncs the dictionary with the current web
+bundle: **11 544 keys**, **100 %** coverage, no `{placeholder}` mismatches. The
+internal locale getter was renamed in this build, so `tools/patch-desktop-212.ps1`
+and `tools/patch_desktop.py` were updated — the patch applies again and the guard
+reports it healthy.
 
 ### OpenChamber 2.12.1-canary
 
