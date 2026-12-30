@@ -2625,44 +2625,8 @@
  "sessions.operatorChildren.done.descriptionMany": [
   "{count}"
  ],
- "lead.activeAgents": [
-  "{active}"
- ],
- "lead.totalAgents": [
-  "{sessions}"
- ],
- "lead.noStatus": [
-  "{sessions}"
- ],
- "lead.remote": [
-  "{count}"
- ],
- "lead.noTime": [
-  "{count}",
-  "{total}"
- ],
- "lead.noTokens": [
-  "{count}",
-  "{total}"
- ],
- "lead.noCache": [
-  "{sessions}"
- ],
- "lead.recorded": [
-  "{value}"
- ],
- "lead.allZero": [
-  "{sessions}"
- ],
- "lead.zero": [
-  "{sessions}"
- ],
- "lead.noCost": [
-  "{count}",
-  "{total}"
- ],
- "lead.shown": [
-  "{count}"
+ "lead.reviewLast": [
+  "{date}"
  ],
  "chat.emptyState.leadDraftTitleWithProject": [
   "{project}"
@@ -2686,6 +2650,9 @@
  "chat.leadDigest.summary.working": [
   "{count}"
  ],
+ "chat.leadDigest.summary.remoteSettings": [
+  "{machine}"
+ ],
  "sessions.sidebar.session.menu.handToNamedLead": [
   "{title}"
  ],
@@ -2695,6 +2662,85 @@
  ],
  "chat.sessionNotice.leadHandover": [
   "{title}"
+ ],
+ "lead.board.stuckCount": [
+  "{count}"
+ ],
+ "lead.board.old": [
+  "{time}"
+ ],
+ "lead.board.unread": [
+  "{sources}"
+ ],
+ "lead.board.asksUnseen": [
+  "{name}"
+ ],
+ "lead.board.wait": [
+  "{count}"
+ ],
+ "lead.board.waits": [
+  "{count}"
+ ],
+ "lead.board.issues": [
+  "{count}"
+ ],
+ "lead.board.squad": [
+  "{count}"
+ ],
+ "lead.board.squads": [
+  "{count}"
+ ],
+ "lead.board.task": [
+  "{done}",
+  "{total}"
+ ],
+ "lead.board.tasks": [
+  "{done}",
+  "{total}"
+ ],
+ "lead.board.agent": [
+  "{count}"
+ ],
+ "lead.board.agents": [
+  "{count}"
+ ],
+ "lead.board.run": [
+  "{count}"
+ ],
+ "lead.board.runs": [
+  "{count}"
+ ],
+ "lead.board.showAgent": [
+  "{count}"
+ ],
+ "lead.board.showAgents": [
+  "{count}"
+ ],
+ "lead.board.total": [
+  "{count}"
+ ],
+ "lead.board.minimum": [
+  "{count}"
+ ],
+ "lead.board.own": [
+  "{count}"
+ ],
+ "lead.board.cause.silent": [
+  "{time}"
+ ],
+ "lead.board.cause.noSlot": [
+  "{count}",
+  "{of}"
+ ],
+ "lead.board.cause.agents": [
+  "{count}",
+  "{of}"
+ ],
+ "lead.board.cause.after": [
+  "{name}"
+ ],
+ "lead.board.cause.lockHeld": [
+  "{name}"
  ],
  "lead.squad.attempt": [
   "{number}"
@@ -3975,6 +4021,12 @@
  ],
  "contextTooltips.chat.messageTime": [
   "{time}"
+ ],
+ "chat.activity.queue": [
+  "{count}"
+ ],
+ "chat.activity.jobs": [
+  "{count}"
  ],
  "quota.value.requests": [
   "{count}"
