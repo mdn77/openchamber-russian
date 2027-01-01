@@ -7640,7 +7640,6 @@ export const dict = {
   "lead.board.cause.machineSilent": "Его устройство не отвечает",
   "lead.board.cause.needsLead": "Ожидает решения лида",
   "lead.board.cause.noResult": "Прекращено без результата",
-  "lead.board.cause.noSlot": "Нет свободных мест: занято {count} из {of}",
   "lead.board.cause.notStarted": "Еще не начато",
   "lead.board.cause.ready": "Готовность к пуску",
   "lead.board.cause.silent": "Нет прогресса для {time}",
@@ -7712,6 +7711,16 @@ export const dict = {
   "walkthrough.story": "История",
   "walkthrough.tooLarge": "Слишком много контекста для быстрого ответа. Задайте вопрос в чате.",
   "walkthrough.updateLink": "Обновление по той же ссылке",
+  "chat.activity.status": "данные статуса",
+  "chat.activity.titleMore": "Активность сессии, еще {count}",
+  "chat.prWatch.actions.stopOne": "Прекратить отслеживание {reference}",
+  "chat.prWatch.status.open": "Проверить результаты",
+  "chat.prWatch.status.unknown": "ожидание первого результата",
+  "chat.tool.readSkill": "Навык чтения",
+  "lead.board.cause.agentLimit": "Достигнут лимит агентов: {count}/{of}",
+  "lead.squad.met": "Цель достигнута",
+  "lead.squad.partly": "Цель частично достигнута",
+  "lead.squad.unmet": "Цель не достигнута",
 } as const;
 
 

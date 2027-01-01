@@ -516,6 +516,9 @@
  "settings.machines.actions": [
   "{name}"
  ],
+ "settings.machines.disk": [
+  "{gb}"
+ ],
  "settings.machines.removeTitle": [
   "{name}"
  ],
@@ -1808,6 +1811,12 @@
  "settings.themePackage.export": [
   "{name}"
  ],
+ "settings.themePackage.publish.label": [
+  "{name}"
+ ],
+ "settings.themePackage.publish.title": [
+  "{name}"
+ ],
  "updateDialog.error.checkServerError": [
   "{status}"
  ],
@@ -2474,9 +2483,6 @@
  "sessions.sidebar.session.fromHub": [
   "{hub}"
  ],
- "settings.machines.slotsEditTitle": [
-  "{name}"
- ],
  "chat.chatInput.machines.autoPicked": [
   "{machine}"
  ],
@@ -2493,15 +2499,11 @@
  "sessions.sidebar.group.empty.machineFolderFailed": [
   "{machine}"
  ],
- "settings.machines.slotsEditInfo": [
-  "{name}"
+ "settings.machines.runningOne": [
+  "{count}"
  ],
- "settings.machines.slots.running": [
-  "{busy}",
-  "{total}"
- ],
- "settings.machines.slots.idle": [
-  "{total}"
+ "settings.machines.running": [
+  "{count}"
  ],
  "settings.machines.add.addressHelp": [
   "{machine}"
@@ -2728,7 +2730,7 @@
  "lead.board.cause.silent": [
   "{time}"
  ],
- "lead.board.cause.noSlot": [
+ "lead.board.cause.agentLimit": [
   "{count}",
   "{of}"
  ],
@@ -4022,6 +4024,9 @@
  "contextTooltips.chat.messageTime": [
   "{time}"
  ],
+ "chat.activity.titleMore": [
+  "{count}"
+ ],
  "chat.activity.queue": [
   "{count}"
  ],
@@ -5017,6 +5022,9 @@
  ],
  "chat.prWatch.change.count": [
   "{count}"
+ ],
+ "chat.prWatch.actions.stopOne": [
+  "{reference}"
  ],
  "chat.extensionWait.title": [
   "{title}"
